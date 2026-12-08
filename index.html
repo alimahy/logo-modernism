@@ -24,6 +24,7 @@
   nav .tile svg { width:100%; height:100%; display:block; }
   nav .tile i { position:absolute; right:4px; top:4px; width:7px; height:7px; border-radius:50%; background:#c9c5bc; }
   nav .tile i.confirmed { background:#1c9a4b; }
+  nav .gh { display:block; margin-top:10px; color:#fff; font-size:11px; letter-spacing:.08em; text-transform:uppercase; }
   nav .rlink { display:block; margin-top:26px; color:#fff; font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
   nav .credit { margin-top:auto; padding-top:28px; font-size:11.5px; line-height:1.5; }
   nav .credit b { font-weight:700; }
@@ -110,9 +111,9 @@
 <body>
 <nav>
   <h1>Logo Modernism<span>Constructed with lines &amp; math</span></h1>
+  <a class="gh" href="https://github.com/alimahy/logo-modernism">Source &amp; download on GitHub →</a>
   <div id="list"></div>
   <a class="rlink" href="research.html">Research notebook →</a>
-  <a class="rlink" style="margin-top:10px" href="https://github.com/alimahy/logo-modernism">Source &amp; download on GitHub →</a>
   <p class="credit">A tribute to <b>Logo Modernism</b> by <b>Jens Müller</b>, edited by Julius Wiedemann, with an essay by R. Roger Remington (TASCHEN, 2015) — the book that taught generations of designers how to see a mark.<br><br>Every mark belongs to its owner and its original designer. Redrawn here from geometry, for study.</p>
 </nav>
 <main>
@@ -348,7 +349,7 @@ function applyScan(s) {                                   // scan crops are loca
 }
 $('tScan').style.display = 'none';
 { const first = SHAPES.find(x => x.scan), probe = new Image();
-  probe.onload = () => { scansOK = true; $('tScan').style.display = ''; if (shape) { applyScan(shape); draw(); } };
+  probe.onload = () => { scansOK = true; $('tScan').style.display = ''; showScan = $('tScan').getAttribute('aria-pressed') === 'true'; if (shape) { applyScan(shape); draw(); } };
   probe.onerror = () => { showScan = false; $('tScan').setAttribute('aria-pressed', false); if (shape) draw(); };
   if (first) probe.src = first.scan; }
 

@@ -55,6 +55,9 @@ To change a mark, edit its builder (or its JSON), run `python tools/build_index.
 The book, the photos of its pages and the crops of each mark are not published here, because they are
 copyrighted. The measuring and verifying tools read those files (`pages/`, `shapes/**/*.scan.png`), so to run them
 you need your own copy of the book. The viewer's Scan button appears only when the crops are present locally.
+Rebuilding `shapes/shapes.js` without the crops drops the `scan` paths from it; that is expected and harmless.
+Working logs, review notes, backups and the reference logo files (`logs/`, `reviews/`, `backup/`, `sources/`) are
+also kept out, so some briefs in `agents/` mention files you will not find here.
 
 ## Credits and licence
 
