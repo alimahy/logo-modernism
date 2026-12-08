@@ -1,0 +1,1023 @@
+{
+ "id": "p035-06",
+ "page": 35,
+ "pdf_image": "pages/p017.jpeg",
+ "crop": [
+  724,
+  386,
+  806,
+  468
+ ],
+ "index": 6,
+ "name": "AT&T globe (flat study)",
+ "caption": "Three-dimensional logos, used chiefly or almost exclusively in color applications. Flat single-colour study of the symbol's silhouette; the logo itself is shaded and full-colour, and the wordmark is left out.",
+ "family": "flat study of a shaded colour logo (tangent arcs)",
+ "symmetry": 1,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "kind": "flat study of a shaded colour logo, rebuilt as tangent arcs (DESIGN-RULES pilot)",
+  "prep": "tools/builderD_silhouette.py pages/p017.jpeg 724 386 806 468 shapes/p035/p035-06 chroma 18 fitcircle",
+  "arcfit": "tools/arcfit.py shapes/p035/p035-06.mask.png --tol 1|2|3.5|7",
+  "photo_pixel_R": 0.0325,
+  "system": "none within the guard; free arc fit kept",
+  "measured_numbers": 46,
+  "edges": [
+   {
+    "y0": -0.588,
+    "cx": -0.054,
+    "R": 1.691,
+    "xj": 0.299,
+    "rc": 0.583
+   },
+   {
+    "y0": -0.401,
+    "cx": -0.18,
+    "R": 1.496,
+    "xj": -0.495,
+    "rc": 0.343
+   },
+   {
+    "y0": -0.211,
+    "cx": 0.098,
+    "R": 2.329,
+    "xj": 0.519,
+    "rc": 0.511
+   },
+   {
+    "y0": 0.033,
+    "cx": -0.162,
+    "R": 1.606,
+    "xj": -0.657,
+    "rc": 0.431
+   },
+   {
+    "y0": 0.219,
+    "cx": 0.12,
+    "R": 2.175,
+    "xj": 0.502,
+    "rc": 0.757
+   },
+   {
+    "y0": 0.428,
+    "cx": -0.168,
+    "R": 1.805,
+    "xj": -0.488,
+    "rc": 0.714
+   },
+   {
+    "y0": 0.601,
+    "cx": 0.125,
+    "R": 1.97,
+    "xj": 0.291,
+    "rc": 1.058
+   },
+   {
+    "y0": 0.739,
+    "cx": -0.141,
+    "R": 1.818,
+    "xj": -0.286,
+    "rc": 0.95
+   },
+   {
+    "y0": 0.89,
+    "cx": 0.076,
+    "R": 1.798,
+    "xj": 0.295,
+    "rc": null
+   },
+   {
+    "y0": 0.943,
+    "cx": 0.014,
+    "R": 1.605,
+    "xj": -0.299,
+    "rc": null
+   }
+  ],
+  "latitude_step_deg": 12.0,
+  "latitude_worst_R": 0.033,
+  "latitude_mean_R": 0.012,
+  "arcs": 28,
+  "bands": 5,
+  "before": "3 steps, 15 items, 5 polygons, 143 points",
+  "scores": {
+   "old traced polygons (143 points)": {
+    "iou": 0.9753,
+    "edge_pct": 0.072,
+    "iou_pose_search": 0.9753,
+    "edge_pose_search": 0.072
+   },
+   "arcfit.py free, tol 1 frame px (52 pieces)": {
+    "iou": 0.9638,
+    "edge_pct": 0.131,
+    "iou_pose_search": null,
+    "edge_pose_search": null
+   },
+   "arcfit.py free, tol 7 frame px = 1 photo px (28 pieces)": {
+    "iou": 0.9242,
+    "edge_pct": 0.336,
+    "iou_pose_search": null,
+    "edge_pose_search": null
+   },
+   "one circle per edge (30 numbers)": {
+    "iou": 0.8655,
+    "edge_pct": 0.754,
+    "iou_pose_search": null,
+    "edge_pose_search": null
+   },
+   "free arc fit, two tangent arcs per edge (46 numbers) = DRAWN": {
+    "iou": 0.9213,
+    "edge_pct": 0.375,
+    "iou_pose_search": 0.9213,
+    "edge_pose_search": 0.375
+   },
+   "crossings on 12 deg latitudes, arcs free (37 numbers)": {
+    "iou": 0.8602,
+    "edge_pct": 0.846,
+    "iou_pose_search": 0.8663,
+    "edge_pose_search": 0.798
+   },
+   "12 deg + six shared numbers, best continuous": {
+    "iou": 0.7917,
+    "edge_pct": 1.341,
+    "iou_pose_search": 0.8006,
+    "edge_pose_search": 1.275
+   },
+   "S1 quarters + eighths": {
+    "iou": 0.7437,
+    "edge_pct": 1.834,
+    "iou_pose_search": 0.7562,
+    "edge_pose_search": 1.722
+   },
+   "S2 thirds + sixths": {
+    "iou": 0.7541,
+    "edge_pct": 1.73,
+    "iou_pose_search": 0.7784,
+    "edge_pose_search": 1.519
+   },
+   "S3 module n = 10": {
+    "iou": 0.7767,
+    "edge_pct": 1.5,
+    "iou_pose_search": 0.7958,
+    "edge_pose_search": 1.346
+   },
+   "S4 root-2": {
+    "iou": 0.7559,
+    "edge_pct": 1.669,
+    "iou_pose_search": 0.7796,
+    "edge_pose_search": 1.462
+   },
+   "S5 root-3": {
+    "iou": 0.7613,
+    "edge_pct": 1.61,
+    "iou_pose_search": 0.7816,
+    "edge_pose_search": 1.439
+   },
+   "S6 golden": {
+    "iou": 0.7436,
+    "edge_pct": 1.827,
+    "iou_pose_search": 0.757,
+    "edge_pose_search": 1.691
+   },
+   "S7 sevenths (control)": {
+    "iou": 0.7548,
+    "edge_pct": 1.708,
+    "iou_pose_search": 0.7657,
+    "edge_pose_search": 1.609
+   }
+  },
+  "crossing_models_worst_mean_R": {
+   "latitudes 12 deg": [
+    0.033,
+    0.012
+   ],
+   "equal pitch": [
+    0.126,
+    0.049
+   ],
+   "latitudes 10 deg": [
+    0.11,
+    0.069
+   ],
+   "latitudes 11.25 deg": [
+    0.049,
+    0.027
+   ],
+   "latitudes 15 deg": [
+    0.124,
+    0.078
+   ],
+   "k/7": [
+    0.068,
+    0.036
+   ],
+   "k/8": [
+    0.057,
+    0.032
+   ],
+   "k/12": [
+    0.039,
+    0.022
+   ],
+   "k/16": [
+    0.031,
+    0.02
+   ],
+   "golden cuts": [
+    0.046,
+    0.025
+   ]
+  },
+  "mirror_symmetry": "none (best mirror IoU 0.56)"
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Frame circle and centre lines",
+   "note": "The frame is the sphere's circle (R = 1), with its centre and both centre lines. System chosen: NONE of the proportional systems - the bands are drawn from a free fit of tangent arcs (46 measured numbers; IoU 0.921, edge 0.38 % R against the blue-pixel mask; the old traced polygons scored 0.975 / 0.07, a free arc fit at one frame pixel 0.964 / 0.13). Tried and scored the same way: the ten band edges on 12-degree latitudes with free arcs (0.860 / 0.85); then, on top of that rule, six shared numbers taken from quarters, thirds, a ten-part module, root-2, root-3 and golden values (0.74-0.78; a control built on sevenths scored 0.75, inside that range, so the photo cannot tell these systems apart). None is within the guard (IoU at most 0.01 lower, edge at most 0.15 % R higher than the free arc fit). What the photo does show: on the centre line the ten edges sit at -0.588, -0.401, -0.211, +0.033, +0.219, +0.428, +0.601, +0.739, +0.890, +0.943 R, and sin(k x 12 degrees) gives -0.588, -0.407, -0.208, +0.000, +0.208, +0.407, +0.588, +0.743, +0.866, +0.951 - every edge within 0.033 R (mean 0.012; one photo pixel = 0.0325 R), better on the mean than equal pitch (0.049), steps of 11.25 or 15 degrees (0.027, 0.078), sixteenths of R (0.020) or golden cuts (0.025). So the bands read as drawn on 12-degree parallels of a globe (ink and gap 12 degrees each); the scan cannot tell 12 from anything between 11.6 and 12.6 degrees, and it is not used for the ink.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -1
+     ],
+     "b": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1,
+      0
+     ],
+     "b": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Flat arcs, one per band edge",
+   "note": "Each of the ten band edges is mostly one flat arc of a large circle through its measured crossing of the centre line. Radii, top to bottom, measured: upper edges 1.69, 2.33, 2.17, 1.97, 1.80 R, lower edges 1.50, 1.61, 1.80, 1.82, 1.60 R. Such flat arcs fix their radius only loosely (one photo pixel of sag changes it by several tenths of R), so no ratio is read from them. Their centres lie 0.66 to 2.54 R above the globe's centre, 7 of the ten outside this view, so the arcs are shown and the centre dots only where they fit: upper-edge centres -0.05 to +0.12 R right of the centre line, lower-edge centres +0.01 to -0.18 R (left) - the two families lean opposite ways, which is why every band is thick on the left and thin on the right.",
+   "items": [
+    {
+     "t": "arc",
+     "c": [
+      -0.054,
+      -2.27814
+     ],
+     "r": 1.691,
+     "a0": 50.1305,
+     "a1": 125.252
+    },
+    {
+     "t": "arc",
+     "c": [
+      -0.18,
+      -1.88613
+     ],
+     "r": 1.496,
+     "a0": 36.0189,
+     "a1": 124.6235
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.098,
+      -2.53794
+     ],
+     "r": 2.329,
+     "a0": 66.4111,
+     "a1": 118.9685
+    },
+    {
+     "t": "arc",
+     "c": [
+      -0.162,
+      -1.56481
+     ],
+     "r": 1.606,
+     "a0": 42.0794,
+     "a1": 122.7159
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.12,
+      -1.95269
+     ],
+     "r": 2.175,
+     "a0": 65.267,
+     "a1": 121.9201
+    },
+    {
+     "t": "arc",
+     "c": [
+      -0.168,
+      -1.36916
+     ],
+     "r": 1.805,
+     "a0": 48.4164,
+     "a1": 118.5263
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.125,
+      -1.36503
+     ],
+     "r": 1.97,
+     "a0": 62.6522,
+     "a1": 125.8945
+    },
+    {
+     "t": "arc",
+     "c": [
+      -0.141,
+      -1.07352
+     ],
+     "r": 1.818,
+     "a0": 49.9007,
+     "a1": 119.2748
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.076,
+      -0.90639
+     ],
+     "r": 1.798,
+     "a0": 57.9547,
+     "a1": 127.9612
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.014,
+      -0.66194
+     ],
+     "r": 1.605,
+     "a0": 50.7266,
+     "a1": 130.5768
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.054,
+      -2.27814
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.18,
+      -1.88613
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.098,
+      -2.53794
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.162,
+      -1.56481
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.12,
+      -1.95269
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.168,
+      -1.36916
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.125,
+      -1.36503
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.141,
+      -1.07352
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.076,
+      -0.90639
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.014,
+      -0.66194
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Curl circles of the upper edges, tangent to the flat arcs",
+   "note": "Toward its right end each upper edge bends more sharply. A smaller circle takes over at a joint where it is tangent to the flat arc - rule: its centre lies on the line from the joint to the flat arc's centre (the short radius drawn here). Curl radii, measured, top to bottom: 0.58, 0.51, 0.76, 1.06 R; joints at x = +0.30, +0.52, +0.50, +0.29 R. No kit of radii fits the eight curls within the guard, so they stay measured.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.1773,
+      -1.19455
+     ],
+     "r": 0.583
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.42663,
+      -0.74989
+     ],
+     "r": 0.511
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.36905,
+      -0.55673
+     ],
+     "r": 0.757
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.20185,
+      -0.45627
+     ],
+     "r": 1.058
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.1773,
+      -1.19455
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.42663,
+      -0.74989
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.36905,
+      -0.55673
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.20185,
+      -0.45627
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.299,
+      -0.62439
+     ],
+     "b": [
+      0.1773,
+      -1.19455
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.519,
+      -0.2473
+     ],
+     "b": [
+      0.42663,
+      -0.74989
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.502,
+      0.1885
+     ],
+     "b": [
+      0.36905,
+      -0.55673
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.291,
+      0.59796
+     ],
+     "b": [
+      0.20185,
+      -0.45627
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Curl circles of the lower edges, tangent to the flat arcs",
+   "note": "Toward its left end each lower edge bends more sharply. A smaller circle takes over at a joint where it is tangent to the flat arc - rule: its centre lies on the line from the joint to the flat arc's centre (the short radius drawn here). Curl radii, measured, top to bottom: 0.34, 0.43, 0.71, 0.95 R; joints at x = -0.49, -0.66, -0.49, -0.29 R. The lowest band is too short to show a curl: its two edges are single arcs.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      -0.42278,
+      -0.75898
+     ],
+     "r": 0.343
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.52416,
+      -0.44701
+     ],
+     "r": 0.431
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.36142,
+      -0.29545
+     ],
+     "r": 0.714
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.21023,
+      -0.20829
+     ],
+     "r": 0.95
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.42278,
+      -0.75898
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.52416,
+      -0.44701
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.36142,
+      -0.29545
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.21023,
+      -0.20829
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.495,
+      -0.42367
+     ],
+     "b": [
+      -0.42278,
+      -0.75898
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.657,
+      -0.037
+     ],
+     "b": [
+      -0.52416,
+      -0.44701
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.488,
+      0.40724
+     ],
+     "b": [
+      -0.36142,
+      -0.29545
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.286,
+      0.73868
+     ],
+     "b": [
+      -0.21023,
+      -0.20829
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Five bands, closed paths of arcs",
+   "note": "Flat single-colour study of the symbol; the logo itself is shaded and full-colour, and the wordmark is left out. Only the blue bands are ink; the sphere's own outline is shading and is not drawn. Each band is a slice of the frame circle between two edges: flat arc and curl along the top, the frame circle down the right end, flat arc and curl back along the bottom, the frame circle up the left end (28 arcs in all, every joint computed). Where two edges meet before the frame circle the band ends in a point. On the centre line the bands are 0.19, 0.24, 0.21, 0.14, 0.05 R thick and the gaps 0.19, 0.19, 0.17, 0.15 R, measured: neither equal nor an arithmetic or geometric series - they thin toward the bottom as equal steps of latitude do on a sphere. Band tips in the photo are rounded and slightly hooked by the shading; the arcs do not follow that.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.054,
+        -2.27814
+       ],
+       "r": 1.691,
+       "a0": 112.426,
+       "a1": 77.9508,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.1773,
+        -1.19455
+       ],
+       "r": 0.583,
+       "a0": 77.9508,
+       "a1": 42.9775,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 1,
+       "a0": -52.8551,
+       "a1": -43.8147
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.18,
+        -1.88613
+       ],
+       "r": 1.496,
+       "a0": 52.9392,
+       "a1": 102.1553
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.42278,
+        -0.75898
+       ],
+       "r": 0.343,
+       "a0": 102.1553,
+       "a1": 163.2392
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 1,
+       "a0": -138.6949,
+       "a1": -134.3549
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.098,
+        -2.53794
+       ],
+       "r": 2.329,
+       "a0": 115.3976,
+       "a1": 79.5857,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.42663,
+        -0.74989
+       ],
+       "r": 0.511,
+       "a0": 79.5857,
+       "a1": 29.9916,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 1,
+       "a0": -29.6335,
+       "a1": -22.449
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.162,
+        -1.56481
+       ],
+       "r": 1.606,
+       "a0": 47.4409,
+       "a1": 107.9519
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.52416,
+        -0.44701
+       ],
+       "r": 0.431,
+       "a0": 107.9519,
+       "a1": 165.3496
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 1,
+       "a0": -160.2447,
+       "a1": -154.2766
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.12,
+        -1.95269
+       ],
+       "r": 2.175,
+       "a0": 120.8798,
+       "a1": 79.8846,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.36905,
+        -0.55673
+       ],
+       "r": 0.757,
+       "a0": 79.8846,
+       "a1": 34.6271,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 1,
+       "a0": -7.2718,
+       "a1": 0.4017
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.168,
+        -1.36916
+       ],
+       "r": 1.805,
+       "a0": 49.6784,
+       "a1": 100.2117
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.36142,
+        -0.29545
+       ],
+       "r": 0.714,
+       "a0": 100.2117,
+       "a1": 153.3739
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 1,
+       "a0": 178.5936,
+       "a1": 184.9337
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.125,
+        -1.36503
+       ],
+       "r": 1.97,
+       "a0": 123.4286,
+       "a1": 85.1663,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.20185,
+        -0.45627
+       ],
+       "r": 1.058,
+       "a0": 85.1663,
+       "a1": 44.2809,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 1,
+       "a0": 16.4034,
+       "a1": 24.0585
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.141,
+        -1.07352
+       ],
+       "r": 1.818,
+       "a0": 54.5615,
+       "a1": 94.5747
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.21023,
+        -0.20829
+       ],
+       "r": 0.95,
+       "a0": 94.5747,
+       "a1": 135.7451
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 1,
+       "a0": 152.9563,
+       "a1": 163.7948
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.076,
+        -0.90639
+       ],
+       "r": 1.798,
+       "a0": 115.4705,
+       "a1": 74.1154,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 1,
+       "a0": 55.3812,
+       "a1": 60.4331
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.014,
+        -0.66194
+       ],
+       "r": 1.605,
+       "a0": 72.6195,
+       "a1": 109.8038
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 1,
+       "a0": 121.9902,
+       "a1": 134.2047
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "scale": 1.0,
+  "tilt": 0.0,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "iou": 0.9213,
+  "edge_pct": 0.375,
+  "against": "blue-pixel mask (<id>.mask.png), fixed pose; the frame circle and the mask are builderD's"
+ }
+}

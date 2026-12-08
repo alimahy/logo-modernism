@@ -1,0 +1,542 @@
+{
+ "id": "p035-01",
+ "page": 35,
+ "pdf_image": "pages/p017.jpeg",
+ "crop": [
+  578,
+  88,
+  648,
+  151
+ ],
+ "index": 1,
+ "name": "Unitymedia flower (flat study)",
+ "caption": "Three-dimensional logos, used chiefly or almost exclusively in color applications. Flat single-colour study of the symbol's silhouette; the logo itself is shaded and full-colour, and the wordmark is left out.",
+ "family": "flat study of a shaded colour logo (traced)",
+ "symmetry": 1,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "kind": "flat study of a shaded colour logo",
+  "prep": "tools/builderD_silhouette.py pages/p017.jpeg 578 88 648 151 shapes/p035/p035-01 any 9 fill",
+  "trace": "tools/trace.py <id>.mask.png 1.5 150",
+  "box_w": 1.7045,
+  "box_h": 1.7181,
+  "outline_points": 92,
+  "ink_outlines": 1,
+  "paper_outlines": 0
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Enclosing circle and axes",
+   "note": "The circle is the smallest circle that encloses the silhouette. It only sets the scale (R = 1); nothing in the logo is claimed to be drawn on it. Its centre is marked and both axes are ruled through it.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -1
+     ],
+     "b": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1,
+      0
+     ],
+     "b": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Frame",
+   "note": "The box that just holds the silhouette, measured from the scan: 1.70 R wide and 1.72 R high (width : height = 0.99), with its own centre lines. This is a frame for the tracing, not a construction: the form is a free, shaded drawing.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.8545,
+      -0.9736
+     ],
+     "b": [
+      -0.8545,
+      0.8645
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.85,
+      -0.9736
+     ],
+     "b": [
+      0.85,
+      0.8645
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.9145,
+      -0.9136
+     ],
+     "b": [
+      0.91,
+      -0.9136
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.9145,
+      0.8045
+     ],
+     "b": [
+      0.91,
+      0.8045
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0023,
+      -0.9736
+     ],
+     "b": [
+      -0.0023,
+      0.8645
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.9145,
+      -0.0545
+     ],
+     "b": [
+      0.91,
+      -0.0545
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Outline, traced from the scan",
+   "note": "Flat single-colour study of the symbol's silhouette; the logo itself is shaded and full-colour, and the wordmark is left out. The outline of the lotus-like flower of Unitymedia is traced from the scan as 1 ink outline (92 points, corners every 1.5 px of the 512 px scan or more). Holes are closed: only the outer silhouette of the flower is kept, the petals inside are shading and are not drawn. The crop ends just above the cast shadow, so the foot of the silhouette is where the shadow begins, not a drawn edge.",
+   "items": [
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.5682,
+       -0.8227
+      ],
+      [
+       -0.6364,
+       -0.7136
+      ],
+      [
+       -0.6818,
+       -0.5818
+      ],
+      [
+       -0.7182,
+       -0.4091
+      ],
+      [
+       -0.7273,
+       -0.2545
+      ],
+      [
+       -0.7364,
+       -0.2545
+      ],
+      [
+       -0.7409,
+       -0.3409
+      ],
+      [
+       -0.75,
+       -0.3455
+      ],
+      [
+       -0.75,
+       -0.2727
+      ],
+      [
+       -0.7364,
+       -0.2364
+      ],
+      [
+       -0.7545,
+       -0.2409
+      ],
+      [
+       -0.7727,
+       -0.3318
+      ],
+      [
+       -0.8091,
+       -0.4091
+      ],
+      [
+       -0.8227,
+       -0.4136
+      ],
+      [
+       -0.8409,
+       -0.4
+      ],
+      [
+       -0.8545,
+       -0.3455
+      ],
+      [
+       -0.8364,
+       -0.0864
+      ],
+      [
+       -0.7818,
+       0.0818
+      ],
+      [
+       -0.7909,
+       0.1045
+      ],
+      [
+       -0.8182,
+       0.0682
+      ],
+      [
+       -0.8318,
+       0.0682
+      ],
+      [
+       -0.85,
+       0.0909
+      ],
+      [
+       -0.8318,
+       0.2045
+      ],
+      [
+       -0.7591,
+       0.3727
+      ],
+      [
+       -0.7909,
+       0.3909
+      ],
+      [
+       -0.8,
+       0.4318
+      ],
+      [
+       -0.7636,
+       0.5
+      ],
+      [
+       -0.6273,
+       0.6227
+      ],
+      [
+       -0.6591,
+       0.6545
+      ],
+      [
+       -0.6591,
+       0.6818
+      ],
+      [
+       -0.6455,
+       0.7091
+      ],
+      [
+       -0.6,
+       0.7409
+      ],
+      [
+       -0.5909,
+       0.8045
+      ],
+      [
+       0.5909,
+       0.8045
+      ],
+      [
+       0.6,
+       0.7818
+      ],
+      [
+       0.6727,
+       0.7045
+      ],
+      [
+       0.6636,
+       0.6727
+      ],
+      [
+       0.6409,
+       0.65
+      ],
+      [
+       0.7318,
+       0.5773
+      ],
+      [
+       0.7955,
+       0.4955
+      ],
+      [
+       0.8045,
+       0.4409
+      ],
+      [
+       0.7818,
+       0.4136
+      ],
+      [
+       0.7864,
+       0.3864
+      ],
+      [
+       0.7773,
+       0.3636
+      ],
+      [
+       0.8227,
+       0.2591
+      ],
+      [
+       0.85,
+       0.1364
+      ],
+      [
+       0.8364,
+       0.1045
+      ],
+      [
+       0.7955,
+       0.1091
+      ],
+      [
+       0.7773,
+       0.1273
+      ],
+      [
+       0.7727,
+       0.1136
+      ],
+      [
+       0.8045,
+       0.0591
+      ],
+      [
+       0.8,
+       0.0136
+      ],
+      [
+       0.8227,
+       -0.0727
+      ],
+      [
+       0.8364,
+       -0.0818
+      ],
+      [
+       0.8273,
+       -0.3182
+      ],
+      [
+       0.8409,
+       -0.3409
+      ],
+      [
+       0.8091,
+       -0.3682
+      ],
+      [
+       0.7864,
+       -0.3727
+      ],
+      [
+       0.7591,
+       -0.35
+      ],
+      [
+       0.7409,
+       -0.3
+      ],
+      [
+       0.7227,
+       -0.3364
+      ],
+      [
+       0.7136,
+       -0.2864
+      ],
+      [
+       0.7,
+       -0.2818
+      ],
+      [
+       0.6773,
+       -0.4455
+      ],
+      [
+       0.6136,
+       -0.65
+      ],
+      [
+       0.55,
+       -0.7682
+      ],
+      [
+       0.5091,
+       -0.8
+      ],
+      [
+       0.4909,
+       -0.8
+      ],
+      [
+       0.4773,
+       -0.7864
+      ],
+      [
+       0.4727,
+       -0.4136
+      ],
+      [
+       0.4636,
+       -0.4045
+      ],
+      [
+       0.4182,
+       -0.4045
+      ],
+      [
+       0.3773,
+       -0.5227
+      ],
+      [
+       0.2864,
+       -0.6727
+      ],
+      [
+       0.25,
+       -0.7045
+      ],
+      [
+       0.1955,
+       -0.7091
+      ],
+      [
+       0.1591,
+       -0.7727
+      ],
+      [
+       0.0545,
+       -0.8864
+      ],
+      [
+       -0.0045,
+       -0.9136
+      ],
+      [
+       -0.0682,
+       -0.9091
+      ],
+      [
+       -0.1682,
+       -0.8227
+      ],
+      [
+       -0.2318,
+       -0.7182
+      ],
+      [
+       -0.2909,
+       -0.7182
+      ],
+      [
+       -0.3409,
+       -0.6727
+      ],
+      [
+       -0.3909,
+       -0.5864
+      ],
+      [
+       -0.4182,
+       -0.5182
+      ],
+      [
+       -0.4318,
+       -0.4455
+      ],
+      [
+       -0.4455,
+       -0.4318
+      ],
+      [
+       -0.4773,
+       -0.4318
+      ],
+      [
+       -0.5045,
+       -0.4545
+      ],
+      [
+       -0.5136,
+       -0.7955
+      ],
+      [
+       -0.5273,
+       -0.8227
+      ]
+     ],
+     "fill": "ink"
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "scale": 1.0,
+  "tilt": 0.0,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "iou": 0.9944,
+  "edge_pct": 0.067,
+  "against": "silhouette mask (<id>.mask.png) the outline was traced from"
+ }
+}

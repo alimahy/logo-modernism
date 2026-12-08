@@ -1,0 +1,8 @@
+import math, sys, os, json
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+from geom import *
+CAP = "Example of Japanese mon — family crests dating back to the 12th century"
+def meta(i, name, crop, fam, sym, p, steps, fill=True, sw=0.008):
+    return {"id": f"p021-{i:02d}", "page": 21, "pdf_image": "pages/p010.jpeg", "crop": crop, "index": i, "name": name, "caption": CAP, "family": fam,
+            "symmetry": sym, "style": {"stroke": sw, "fill": fill}, "status": "pending", "params": p, "steps": steps}
+

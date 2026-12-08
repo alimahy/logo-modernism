@@ -1,0 +1,476 @@
+{
+ "id": "p021-08",
+ "page": 21,
+ "pdf_image": "pages/p010.jpeg",
+ "crop": [
+  642,
+  244,
+  739,
+  341
+ ],
+ "index": 8,
+ "name": "Four-point star in a disc (shippo)",
+ "caption": "Example of Japanese mon — family crests dating back to the 12th century",
+ "family": "circles",
+ "symmetry": 4,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "confirmed",
+ "params": {
+  "g": 0.028,
+  "corner_radius": 0.986
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Outer circle",
+   "note": "R = 1, with its centre marked.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Axes",
+   "note": "A vertical through the centre and the horizontal square to it. They cut the circle at four points: the points of the star.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0,
+      -1
+     ],
+     "b": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1,
+      0
+     ],
+     "b": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      -1.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      1.0,
+      -0.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Square around the circle",
+   "note": "Through each of the four points draw a line square to its axis. The four lines touch the circle and meet at four corners.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -1.0,
+      -1.0
+     ],
+     "b": [
+      1.0,
+      -1.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      1.0,
+      -1.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      1.0,
+      -1.0
+     ],
+     "b": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      1.0,
+      1.0
+     ],
+     "b": [
+      -1.0,
+      1.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -1.0,
+      1.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1.0,
+      1.0
+     ],
+     "b": [
+      -1.0,
+      -1.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -1.0,
+      -1.0
+     ]
+    }
+   ],
+   "unit": 2,
+   "repeat": {
+    "n": 4
+   }
+  },
+  {
+   "role": "grid",
+   "label": "Corner arcs, radius R",
+   "note": "Compass on a corner, opened to the radius of the circle: a quarter arc from one axis point to the next. Four such arcs meet exactly on the axes.",
+   "items": [
+    {
+     "t": "arc",
+     "c": [
+      1.0,
+      -1.0
+     ],
+     "r": 1,
+     "a0": 90,
+     "a1": 180
+    },
+    {
+     "t": "arc",
+     "c": [
+      1.0,
+      1.0
+     ],
+     "r": 1,
+     "a0": 180,
+     "a1": 270
+    },
+    {
+     "t": "arc",
+     "c": [
+      -1.0,
+      1.0
+     ],
+     "r": 1,
+     "a0": 270,
+     "a1": 360
+    },
+    {
+     "t": "arc",
+     "c": [
+      -1.0,
+      -1.0
+     ],
+     "r": 1,
+     "a0": 360,
+     "a1": 450
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "n": 4
+   }
+  },
+  {
+   "role": "grid",
+   "label": "Close the compass by half a hairline",
+   "note": "Measured from the scan: a white hairline 0.028 R wide separates the lenses at the star's points (no simple rule tested better; with no hairline the fit is worse). So strike the arcs again 0.014 R tighter, radius 0.986 R; each cuts the outer circle twice.",
+   "items": [
+    {
+     "t": "arc",
+     "c": [
+      1.0,
+      -1.0
+     ],
+     "r": 0.986,
+     "a0": 90,
+     "a1": 180
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.014,
+      -0.9999
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.9999,
+      -0.014
+     ]
+    },
+    {
+     "t": "arc",
+     "c": [
+      1.0,
+      1.0
+     ],
+     "r": 0.986,
+     "a0": 180,
+     "a1": 270
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.9999,
+      0.014
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.014,
+      0.9999
+     ]
+    },
+    {
+     "t": "arc",
+     "c": [
+      -1.0,
+      1.0
+     ],
+     "r": 0.986,
+     "a0": 270,
+     "a1": 360
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.014,
+      0.9999
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.9999,
+      0.014
+     ]
+    },
+    {
+     "t": "arc",
+     "c": [
+      -1.0,
+      -1.0
+     ],
+     "r": 0.986,
+     "a0": 360,
+     "a1": 450
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.9999,
+      -0.014
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.014,
+      -0.9999
+     ]
+    }
+   ],
+   "unit": 3,
+   "repeat": {
+    "n": 4
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Four lenses",
+   "note": "Each is the overlap of the disc and one corner arc: rim arc out, corner arc back. One lens, turned four times.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 1,
+       "a0": -89.1978,
+       "a1": -0.8022
+      },
+      {
+       "t": "arc",
+       "c": [
+        1.0,
+        -1.0
+       ],
+       "r": 0.986,
+       "a0": 90.0057,
+       "a1": 179.9943
+      }
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 1,
+       "a0": 0.8022,
+       "a1": 89.1978
+      },
+      {
+       "t": "arc",
+       "c": [
+        1.0,
+        1.0
+       ],
+       "r": 0.986,
+       "a0": 180.0057,
+       "a1": 269.9943
+      }
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.0,
+        0.0
+       ],
+       "r": 1,
+       "a0": 90.8022,
+       "a1": 179.1978
+      },
+      {
+       "t": "arc",
+       "c": [
+        -1.0,
+        1.0
+       ],
+       "r": 0.986,
+       "a0": 270.0057,
+       "a1": 359.9943
+      }
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        -0.0
+       ],
+       "r": 1,
+       "a0": 180.8022,
+       "a1": 269.1978
+      },
+      {
+       "t": "arc",
+       "c": [
+        -1.0,
+        -1.0
+       ],
+       "r": 0.986,
+       "a0": 360.0057,
+       "a1": 449.9943
+      }
+     ],
+     "fill": "ink"
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "n": 4
+   }
+  }
+ ],
+ "fit": {
+  "scale": 0.998,
+  "tilt": -1.04,
+  "shift": [
+   0.3,
+   -1.9
+  ],
+  "iou": 0.9584,
+  "edge_pct": 0.454
+ }
+}

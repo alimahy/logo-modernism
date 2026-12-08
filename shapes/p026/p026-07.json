@@ -1,0 +1,1139 @@
+{
+ "id": "p026-07",
+ "page": 26,
+ "pdf_image": "pages/p013.jpeg",
+ "crop": [
+  335,
+  158,
+  406,
+  233
+ ],
+ "index": 7,
+ "name": "Stripes round a half-disc (Molzahn)",
+ "caption": "Designs from the 1920s by German logo pioneers Karl Schulpig (left), Johannes Molzahn (center) and Wilhelm Deffke (right)",
+ "family": "equal-pitch circles on three centres, common tangents",
+ "symmetry": 1,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "rebuilt": "fixer2 2026-12-06, DESIGN-RULES",
+  "pose": "1,0,0,0",
+  "shear_deg": -3.0,
+  "photo_pixel_R": 0.024,
+  "D": [
+   -0.2412,
+   0.2727
+  ],
+  "E": [
+   0.7837,
+   -0.0107
+  ],
+  "F": [
+   -0.7793,
+   0.2495
+  ],
+  "phi_deg": 30.1365,
+  "radii_D": [
+   0.1335,
+   0.2012,
+   0.2658,
+   0.3344,
+   0.4043,
+   0.4712,
+   0.5361,
+   0.6081
+  ],
+  "pitch": 0.0677,
+  "radii_E": [
+   0.6106,
+   0.5429,
+   0.4783,
+   0.4097,
+   0.3398,
+   0.2729,
+   0.208,
+   0.136
+  ],
+  "radii_F": [
+   0.1674,
+   0.2362,
+   0.2953,
+   0.3613
+  ],
+  "connecting_radius": 0.4271,
+  "frame": [
+   -0.7793,
+   -0.6213,
+   0.7837,
+   0.8808
+  ],
+  "before": {
+   "points": 219,
+   "iou": 0.9674,
+   "edge": 0.057
+  },
+  "scores": {
+   "free": {
+    "iou": 0.8969,
+    "edge_pct": 0.283
+   },
+   "kit": {
+    "iou": 0.8727,
+    "edge_pct": 0.384
+   },
+   "kit2": {
+    "iou": 0.8596,
+    "edge_pct": 0.408
+   },
+   "S1 quarters + eighths": {
+    "iou": 0.2624,
+    "edge_pct": 1.398
+   },
+   "S2 thirds + sixths": {
+    "iou": 0.3636,
+    "edge_pct": 2.527
+   },
+   "S4 root-2": {
+    "iou": 0.2745,
+    "edge_pct": 1.673
+   },
+   "S5 root-3": {
+    "iou": 0.307,
+    "edge_pct": 2.286
+   },
+   "S6 golden": {
+    "iou": 0.2634,
+    "edge_pct": 1.45
+   },
+   "S7 sevenths (control)": {
+    "iou": 0.3385,
+    "edge_pct": 2.802
+   }
+  },
+  "drawn": "free",
+  "passed_guard": false,
+  "numbers": {
+   "kit": [
+    -0.2401,
+    0.2835,
+    0.125,
+    0.0673,
+    30.3934,
+    0.7857,
+    -0.0184,
+    0.0904
+   ],
+   "kit2": [
+    -0.2389,
+    0.2815,
+    0.1475,
+    0.066,
+    35.0627,
+    0.7783,
+    -0.0237,
+    0.1019
+   ],
+   "free": [
+    -0.2412,
+    0.2727,
+    30.1365,
+    0.7837,
+    -0.0107,
+    -0.7793,
+    0.2495,
+    0.1335,
+    0.2012,
+    0.2658,
+    0.3344,
+    0.4043,
+    0.4712,
+    0.5361,
+    0.6081,
+    0.1674,
+    0.2362,
+    0.2953,
+    0.3613,
+    0.4271
+   ]
+  }
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Frame and the three uprights",
+   "note": "The frame: the upright through E (right) on which the stripes are cut, the upright on which the tails are cut (left), the top of the stripe ends and the bottom of the lowest stripe - 1.56 by 1.50 R. The third upright is the disc's diameter through D. System chosen: a CONSTRUCTION, not a proportion - eight circles of equal pitch on D, the stripe edges as their common tangents with eight circles on E, the tails on four circles of the same pitch about F. Drawn with every radius measured on its own (20 numbers); equal pitch did not pass the guard. Scores against the scan (IoU / edge % R, fixed pose): old traced outline 0.967 / 0.06; this construction with every radius free (20 numbers) 0.897 / 0.28; equal pitch, free first radius and angle (8 numbers) 0.873 / 0.38; first radius = two pitches and 30 degrees (6 numbers) 0.860 / 0.41. Drawn: the simplest of these inside the guard (IoU at most 0.01 lower, edge at most 0.15 higher than the free fit). Then the centres were tried on divisions of the frame (D sits 0.344 across and 0.595 down, E 0.406 down): quarters + eighths 0.262 / 1.40 (worst move 2.8 photo px); thirds + sixths 0.364 / 2.53 (worst move 5.0 photo px); root-2 0.275 / 1.67 (worst move 3.3 photo px); root-3 0.307 / 2.29 (worst move 3.6 photo px); golden 0.263 / 1.45 (worst move 2.5 photo px); sevenths (control) 0.339 / 2.80 (worst move 3.8 photo px). A module was not tried (frame / stripe = 23, over 12). None comes near the drawing, the control included: with stripes this thin a centre moved by two photo pixels ruins the fit, so the centres stay measured. The scan's level is itself an estimate (the page was sheared about 3 degrees; this mark has no straight horizontal), so angles here carry a degree or two.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.7793,
+      -0.6213
+     ],
+     "b": [
+      0.7837,
+      -0.6213
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.7837,
+      -0.6213
+     ],
+     "b": [
+      0.7837,
+      0.8808
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.7837,
+      0.8808
+     ],
+     "b": [
+      -0.7793,
+      0.8808
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.7793,
+      0.8808
+     ],
+     "b": [
+      -0.7793,
+      -0.6213
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.2412,
+      -0.6213
+     ],
+     "b": [
+      -0.2412,
+      0.8808
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.2412,
+      0.2727
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.7837,
+      -0.0107
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.7793,
+      0.2495
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Eight circles of equal pitch on the disc centre",
+   "note": "Compass on D. Eight circles, radii 0.134, 0.201, 0.266, 0.334, 0.404, 0.471, 0.536, 0.608 R: equal steps of p = 0.0677 R (under three photo pixels) - ink and gap the same width; the first radius is 1.97 pitches. Fitted one by one, the eight radii come out at 0.134, 0.201, 0.266, 0.334, 0.404, 0.471, 0.536, 0.608 R: steps between 0.065 and 0.072, every radius within 0.000 R of its place (one photo pixel = 0.024 R). So: drawn as equal pitch (the fit with a free first radius gives 1.86 pitches for it; whether the scan can tell that from 2 is in the scores of the frame note). The fourth circle is the disc itself.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      -0.2412,
+      0.2727
+     ],
+     "r": 0.1335
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.2412,
+      0.2727
+     ],
+     "r": 0.2012
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.2412,
+      0.2727
+     ],
+     "r": 0.2658
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.2412,
+      0.2727
+     ],
+     "r": 0.3344
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.2412,
+      0.2727
+     ],
+     "r": 0.4043
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.2412,
+      0.2727
+     ],
+     "r": 0.4712
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.2412,
+      0.2727
+     ],
+     "r": 0.5361
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.2412,
+      0.2727
+     ],
+     "r": 0.6081
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Stripe direction: one normal, eight tangents",
+   "note": "A radius is drawn from D at 30.1 degrees below the level, to the right (30 is the set-square angle; fitted freely it comes out at 30.4 degrees). Where it cuts the eight circles, the eight stripe edges leave as tangents, square to it - rule: tangent = perpendicular to the radius at the point of contact. A parallel radius through E, on the far side, receives them. The innermost and outermost tangents are drawn.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.2412,
+      0.2727
+     ],
+     "b": [
+      0.3366,
+      0.6081
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.7837,
+      -0.0107
+     ],
+     "b": [
+      0.2038,
+      -0.3474
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.1257,
+      0.3397
+     ],
+     "b": [
+      0.2556,
+      -0.3172
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.2847,
+      0.578
+     ],
+     "b": [
+      0.6661,
+      -0.079
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Right centre E: eight arcs tangent to the same lines",
+   "note": "Compass on E, 0.744 R from D measured across the stripes. Each stripe edge that left D's circle of radius r meets E's circle of radius 0.744 - r: 0.611, 0.543, 0.478, 0.410, 0.340, 0.273, 0.208, 0.136 R (rule: two circles on opposite sides of a common tangent - the radii add up to the distance between the normals). The arcs turn the stripes level and stop on the upright through E, the frame's right side.",
+   "items": [
+    {
+     "t": "arc",
+     "c": [
+      0.7837,
+      -0.0107
+     ],
+     "r": 0.61058,
+     "a0": 204.1365,
+     "a1": 276
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.7837,
+      -0.0107
+     ],
+     "r": 0.54288,
+     "a0": 204.1365,
+     "a1": 276
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.7837,
+      -0.0107
+     ],
+     "r": 0.47828,
+     "a0": 204.1365,
+     "a1": 276
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.7837,
+      -0.0107
+     ],
+     "r": 0.40968,
+     "a0": 204.1365,
+     "a1": 276
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.7837,
+      -0.0107
+     ],
+     "r": 0.33978,
+     "a0": 204.1365,
+     "a1": 276
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.7837,
+      -0.0107
+     ],
+     "r": 0.27288,
+     "a0": 204.1365,
+     "a1": 276
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.7837,
+      -0.0107
+     ],
+     "r": 0.20798,
+     "a0": 204.1365,
+     "a1": 276
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.7837,
+      -0.0107
+     ],
+     "r": 0.13598,
+     "a0": 204.1365,
+     "a1": 276
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Left centre F: four tail circles of the same pitch",
+   "note": "F lies on D's level, 0.538 R to the left. Four circles about F, one pitch apart: 0.167, 0.236, 0.295, 0.361 R (first radius measured). The first is tangent to the disc's circle - rule: the radii add up to the distance D-F, which is how F is placed - so the upper tail's upper edge flows out of the disc in an S. First and second circle bound the upper tail, third and fourth the lower one: tail, gap and tail are one pitch each. One more circle, of the disc's own radius 0.427 R, is placed tangent to the inner ring (inside) and to the 0.295 circle (outside): its centre is where arcs of 0.226 R about D and 0.722 R about F cross. It leads the inner ring out into the lower tail.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.7793,
+      0.2495
+     ],
+     "b": [
+      -0.2412,
+      0.2727
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.7793,
+      0.2495
+     ],
+     "r": 0.1674
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.7793,
+      0.2495
+     ],
+     "r": 0.2362
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.7793,
+      0.2495
+     ],
+     "r": 0.2953
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.7793,
+      0.2495
+     ],
+     "r": 0.3613
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.08008,
+      0.43104
+     ],
+     "r": 0.4271
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.08008,
+      0.43104
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Two stripes under the disc",
+   "note": "Each is a closed path: from the cut on D's upright, round D's circle to the tangent point, straight up the tangent, round E's circle to the cut on E's upright, and back along the next circle and tangent. Six arcs and lines each, every joint a computed tangent point.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.2412,
+        0.2727
+       ],
+       "r": 0.4043,
+       "a0": 90.0,
+       "a1": 30.1365,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.10845,
+        0.47568
+       ],
+       "b": [
+        0.48985,
+        -0.18129
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.7837,
+        -0.0107
+       ],
+       "r": 0.33978,
+       "a0": -149.8635,
+       "a1": -90.0
+      },
+      {
+       "t": "line",
+       "a": [
+        0.7837,
+        -0.35048
+       ],
+       "b": [
+        0.7837,
+        -0.28358
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.7837,
+        -0.0107
+       ],
+       "r": 0.27288,
+       "a0": -90.0,
+       "a1": -149.8635,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.5477,
+        -0.1477
+       ],
+       "b": [
+        0.16631,
+        0.50927
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.2412,
+        0.2727
+       ],
+       "r": 0.4712,
+       "a0": 30.1365,
+       "a1": 90.0
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.2412,
+        0.7439
+       ],
+       "b": [
+        -0.2412,
+        0.677
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.2412,
+        0.2727
+       ],
+       "r": 0.5361,
+       "a0": 90.0,
+       "a1": 30.1365,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.22244,
+        0.54186
+       ],
+       "b": [
+        0.60383,
+        -0.11512
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.7837,
+        -0.0107
+       ],
+       "r": 0.20798,
+       "a0": -149.8635,
+       "a1": -90.0
+      },
+      {
+       "t": "line",
+       "a": [
+        0.7837,
+        -0.21868
+       ],
+       "b": [
+        0.7837,
+        -0.14668
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.7837,
+        -0.0107
+       ],
+       "r": 0.13598,
+       "a0": -90.0,
+       "a1": -149.8635,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.6661,
+        -0.07897
+       ],
+       "b": [
+        0.2847,
+        0.578
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.2412,
+        0.2727
+       ],
+       "r": 0.6081,
+       "a0": 30.1365,
+       "a1": 90.0
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.2412,
+        0.8808
+       ],
+       "b": [
+        -0.2412,
+        0.8088
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Two stripes into the disc",
+   "note": "The upper two stripes, from their cuts on E's upright down their tangents to the points where they touch D's four inner circles - inside the solid half of the disc.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.12574,
+        0.33973
+       ],
+       "b": [
+        0.25565,
+        -0.31725
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.7837,
+        -0.0107
+       ],
+       "r": 0.61058,
+       "a0": -149.8635,
+       "a1": -90.0
+      },
+      {
+       "t": "line",
+       "a": [
+        0.7837,
+        -0.62128
+       ],
+       "b": [
+        0.7837,
+        -0.55358
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.7837,
+        -0.0107
+       ],
+       "r": 0.54288,
+       "a0": -90.0,
+       "a1": -149.8635,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.3142,
+        -0.28326
+       ],
+       "b": [
+        -0.0672,
+        0.37371
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.0672,
+        0.37371
+       ],
+       "b": [
+        -0.12574,
+        0.33973
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.01133,
+        0.40615
+       ],
+       "b": [
+        0.37007,
+        -0.25083
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.7837,
+        -0.0107
+       ],
+       "r": 0.47828,
+       "a0": -149.8635,
+       "a1": -90.0
+      },
+      {
+       "t": "line",
+       "a": [
+        0.7837,
+        -0.48898
+       ],
+       "b": [
+        0.7837,
+        -0.42038
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.7837,
+        -0.0107
+       ],
+       "r": 0.40968,
+       "a0": -90.0,
+       "a1": -149.8635,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.42939,
+        -0.21639
+       ],
+       "b": [
+        0.048,
+        0.44059
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.048,
+        0.44059
+       ],
+       "b": [
+        -0.01133,
+        0.40615
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Disc: solid half and two rings",
+   "note": "Right of the diameter the disc is solid (0.334 R). Left of it the two stripes show again as half rings between the first and second, and the third and fourth circle; the white between them is paper.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.2412,
+        0.2727
+       ],
+       "r": 0.3344,
+       "a0": -90.0,
+       "a1": 90.0
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.2412,
+        0.6071
+       ],
+       "b": [
+        -0.2412,
+        -0.0617
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.2412,
+        0.2727
+       ],
+       "r": 0.2012,
+       "a0": 90.0,
+       "a1": 270.0
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.2412,
+        0.0715
+       ],
+       "b": [
+        -0.2412,
+        0.1392
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.2412,
+        0.2727
+       ],
+       "r": 0.1335,
+       "a0": -90.0,
+       "a1": -270.0,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.2412,
+        0.4062
+       ],
+       "b": [
+        -0.2412,
+        0.4739
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.2412,
+        0.2727
+       ],
+       "r": 0.3344,
+       "a0": 90.0,
+       "a1": 270.0
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.2412,
+        -0.0617
+       ],
+       "b": [
+        -0.2412,
+        0.0069
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.2412,
+        0.2727
+       ],
+       "r": 0.2658,
+       "a0": -90.0,
+       "a1": -270.0,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.2412,
+        0.5385
+       ],
+       "b": [
+        -0.2412,
+        0.6071
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Two tails",
+   "note": "Upper tail: between the first and second F circle, from the disc's circle to the cut on F's upright; its upper edge flows out of the disc's circle (S-junction on the line D-F). Lower tail: between the third and fourth F circle; it crosses the outer ring, its lower edge ends on the inner ring's outer circle (computed crossing) and its upper edge joins that ring by the connecting arc - so the inner ring runs out into the lower tail and the outer ring into the upper one.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.7793,
+        0.2495
+       ],
+       "r": 0.2362,
+       "a0": 90.0,
+       "a1": 25.5558,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.2412,
+        0.2727
+       ],
+       "r": 0.3344,
+       "a0": 166.3889,
+       "a1": 182.4688
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.57529,
+        0.2583
+       ],
+       "b": [
+        -0.61206,
+        0.25671
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.7793,
+        0.2495
+       ],
+       "r": 0.1674,
+       "a0": 2.4688,
+       "a1": 90.0
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.7793,
+        0.4169
+       ],
+       "b": [
+        -0.7793,
+        0.4857
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.7793,
+        0.2495
+       ],
+       "r": 0.3613,
+       "a0": 90.0,
+       "a1": 14.8463,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.2412,
+        0.2727
+       ],
+       "r": 0.2012,
+       "a0": 159.8302,
+       "a1": 224.5023
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.08008,
+        0.43104
+       ],
+       "r": 0.4271,
+       "a0": -135.4977,
+       "a1": -165.4453,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.7793,
+        0.2495
+       ],
+       "r": 0.2953,
+       "a0": 14.5547,
+       "a1": 90.0
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.7793,
+        0.5448
+       ],
+       "b": [
+        -0.7793,
+        0.6108
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "scale": 1.0,
+  "tilt": 0.0,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "iou": 0.8969,
+  "edge_pct": 0.283,
+  "against": "the levelled scan, fixed pose"
+ }
+}

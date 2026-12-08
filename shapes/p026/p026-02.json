@@ -1,0 +1,1298 @@
+{
+ "id": "p026-02",
+ "page": 26,
+ "pdf_image": "pages/p013.jpeg",
+ "crop": [
+  247,
+  185,
+  297,
+  272
+ ],
+ "index": 2,
+ "name": "BOLLE with ring O and bell (Schulpig)",
+ "caption": "Designs from the 1920s by German logo pioneers Karl Schulpig (left), Johannes Molzahn (center) and Wilhelm Deffke (right)",
+ "family": "lettering + ring, lines and tangent arcs",
+ "symmetry": 1,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "kind": "rebuilt as lines and tangent arcs (DESIGN-RULES)",
+  "photo_pixel_R": 0.025,
+  "system": "logic, but the two L on their measured level",
+  "passed_guard": true,
+  "logic_full_within_guard": false,
+  "systems_within_guard": [],
+  "o_centre": [
+   -0.0314,
+   0.1811
+  ],
+  "o_outer": 0.3706,
+  "o_inner": 0.229,
+  "logic": {
+   "H": 0.436,
+   "s": 0.134,
+   "ro": 0.3706,
+   "ri": 0.229,
+   "xB": -0.1555,
+   "xu": 0.0902,
+   "ru": 0.1146,
+   "xl": 0.0777,
+   "rl": 0.1401,
+   "hc": 0.025,
+   "xT": -0.5125,
+   "xL1": -0.246,
+   "wL1": 0.251,
+   "xL2": 0.031,
+   "wL2": 0.282,
+   "xE": 0.301,
+   "yE": 0.318,
+   "wE": 0.3225,
+   "g": 0.0445
+  },
+  "free": {
+   "B": {
+    "x0": -0.1555,
+    "top": -0.628,
+    "bot": -0.187,
+    "xu": 0.0902,
+    "ru": 0.1146,
+    "xl": 0.0777,
+    "rl": 0.1401,
+    "cu": [
+     -0.035,
+     -0.527,
+     0.083,
+     -0.475
+    ],
+    "cl": [
+     -0.014,
+     -0.358,
+     0.09,
+     -0.31
+    ]
+   },
+   "T": {
+    "x0": -0.5125,
+    "x1": -0.38,
+    "top": -0.619,
+    "yo": -0.305,
+    "yi": -0.355
+   },
+   "L1": {
+    "x0": -0.246,
+    "top": 0.543,
+    "x1": -0.1155,
+    "fy": 0.845,
+    "xr": 0.005,
+    "bot": 0.975
+   },
+   "L2": {
+    "x0": 0.031,
+    "top": 0.543,
+    "x1": 0.1625,
+    "fy": 0.841,
+    "xr": 0.313,
+    "bot": 0.972
+   },
+   "E": {
+    "x0": 0.301,
+    "x1": 0.437,
+    "xr": 0.6235,
+    "ys": [
+     0.318,
+     0.4315,
+     0.4755,
+     0.592,
+     0.637,
+     0.754
+    ]
+   }
+  },
+  "bell": {
+   "crown_c": [
+    -0.2914,
+    -0.7125
+   ],
+   "crown_r": 0.1229,
+   "mouth_dist": 0.233,
+   "mouth_half": 0.1612,
+   "side_r": 0.5124,
+   "rms": 0.0032
+  },
+  "clapper": {
+   "c": [
+    0.0033,
+    -0.8819
+   ],
+   "r": 0.0782
+  },
+  "scores": {
+   "free fit (lines and arcs, every edge measured)": {
+    "iou": 0.9487,
+    "edge_pct": 0.197
+   },
+   "logic: one cap height, one stem, tangent levels": {
+    "iou": 0.9335,
+    "edge_pct": 0.269
+   },
+   "logic, but the two L on their measured level": {
+    "iou": 0.9409,
+    "edge_pct": 0.233
+   },
+   "S1 quarters and eighths": {
+    "iou": 0.8468,
+    "edge_pct": 0.793
+   },
+   "S2 thirds and sixths": {
+    "iou": 0.886,
+    "edge_pct": 0.57
+   },
+   "S4 root-2": {
+    "iou": 0.7369,
+    "edge_pct": 1.6
+   },
+   "S5 root-3": {
+    "iou": 0.8841,
+    "edge_pct": 0.567
+   },
+   "S6 golden": {
+    "iou": 0.6847,
+    "edge_pct": 2.247
+   },
+   "S7 sevenths (control)": {
+    "iou": 0.8763,
+    "edge_pct": 0.61
+   }
+  },
+  "snapped": {
+   "S1 quarters and eighths": {
+    "s": 0.25,
+    "ro": 0.875,
+    "ri": 0.5,
+    "ru": 0.25,
+    "rl": 0.375,
+    "g": 0.125,
+    "wL1": 0.625,
+    "wL2": 0.625,
+    "wE": 0.75
+   },
+   "S2 thirds and sixths": {
+    "s": 0.3333,
+    "ro": 0.8333,
+    "ri": 0.5,
+    "ru": 0.3333,
+    "rl": 0.3333,
+    "g": 0.1667,
+    "wL1": 0.5,
+    "wL2": 0.6667,
+    "wE": 0.6667
+   },
+   "S4 root-2": {
+    "s": 0.2929,
+    "ro": 0.7071,
+    "ri": 0.5,
+    "ru": 0.2929,
+    "rl": 0.2929,
+    "g": 0.1464,
+    "wL1": 0.5,
+    "wL2": 0.7071,
+    "wE": 0.7071
+   },
+   "S5 root-3": {
+    "s": 0.2887,
+    "ro": 0.866,
+    "ri": 0.5,
+    "ru": 0.2887,
+    "rl": 0.2887,
+    "g": 0.134,
+    "wL1": 0.5774,
+    "wL2": 0.5774,
+    "wE": 0.866
+   },
+   "S6 golden": {
+    "s": 0.2361,
+    "ro": 1,
+    "ri": 0.5,
+    "ru": 0.2361,
+    "rl": 0.382,
+    "g": 0.0902,
+    "wL1": 0.618,
+    "wL2": 0.618,
+    "wE": 0.618
+   },
+   "S7 sevenths (control)": {
+    "s": 0.2857,
+    "ro": 0.8571,
+    "ri": 0.5714,
+    "ru": 0.2857,
+    "rl": 0.2857,
+    "g": 0.1429,
+    "wL1": 0.5714,
+    "wL2": 0.7143,
+    "wE": 0.7143
+   }
+  },
+  "before": "7 steps, 134 traced points; IoU 0.9658, edge 0.122",
+  "arcs": 10,
+  "lines": 40,
+  "traced_points_left": 0
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Frame, and the O's centre lines",
+   "note": "The box of the whole mark, 1.14 R wide and 1.98 R high (ratio 1.74; the scan's stretch is borrowed, so about 3 % loose - root-3, 1.73, and 7 : 4 both fit). Everything hangs on the O: its centre is marked with a plumb line and a level through it. System chosen: the designer logic below (one cap height, one stem weight, the B on the level touching the O, 45-degree lines) with MEASURED sizes; no proportional system passes the guard. Scores (IoU / edge % R against the scan, fixed pose): free fit, every edge measured, 0.949 / 0.20; full logic model 0.933 / 0.27 (outside the guard); the same with the two L left on their measured level 0.941 / 0.23 (inside - this is drawn); then five systems and a control, each snapping nine lengths (as fractions of the cap height) to its own values: S1 quarters and eighths 0.847 / 0.79; S2 thirds and sixths 0.886 / 0.57; S4 root-2 0.737 / 1.60; S5 root-3 0.884 / 0.57; S6 golden 0.685 / 2.25; S7 sevenths 0.876 / 0.61. A module was not tried: cap height / stem = 3.25 and frame / stem = 8.5 are not whole numbers. The sevenths control scores inside the range of the five systems (0.68-0.89), so the scan does not single one out. The old traced outline scored 0.966 / 0.12 against the scan it was traced from. One photo pixel = 0.025 R.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.5125,
+      -1.00124
+     ],
+     "b": [
+      0.6235,
+      -1.00124
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.6235,
+      -1.00124
+     ],
+     "b": [
+      0.6235,
+      0.979
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.6235,
+      0.979
+     ],
+     "b": [
+      -0.5125,
+      0.979
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.5125,
+      0.979
+     ],
+     "b": [
+      -0.5125,
+      -1.00124
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0314,
+      -1.00124
+     ],
+     "b": [
+      -0.0314,
+      0.979
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.5125,
+      0.1811
+     ],
+     "b": [
+      0.6235,
+      0.1811
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.0314,
+      0.1811
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "The O, and the level the B stands on",
+   "note": "Two circles on one centre: outer 0.371 R, inner 0.229 R, measured (least-squares circles; their centres agree within 0.002 R). The ring is 0.142 R thick; the stems are 0.134 - a third of a pixel apart, so the ring is drawn as measured and read as the same weight. A level touching the O on top, and (not drawn here, because the ink does not use it) one touching it below: the B stands on the first (measured foot -0.187, level -0.189), the two L hang from the second (measured tops +0.543, level +0.552; 0.3 pixel). For the ink the upper level is used as a rule; the two L are drawn on their measured level, because with them moved onto the lower tangent the drawing falls outside the guard.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      -0.0314,
+      0.1811
+     ],
+     "r": 0.3706
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.0314,
+      0.1811
+     ],
+     "r": 0.229
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.5125,
+      -0.1895
+     ],
+     "b": [
+      0.6235,
+      -0.1895
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.0314,
+      -0.1895
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "One cap height, one stem weight",
+   "note": "Cap height H = 0.436 R (about 17 photo pixels): measured B 0.441, L 0.432 and 0.429, E 0.436. Stepped up from the upper level it gives the top of the B and of the top L; stepped down from the measured level of their heads (+0.543 R, the second line drawn here), the foot of the two L. The E keeps its own measured place (+0.318 to +0.754). Stem weight s = 0.134 R (5.4 pixels) for every upright and for the feet of the L (measured 0.132-0.137; feet 0.131). The plumb lines mark the left edge of each letter, measured. The O's inner circle is 0.458 R across, the cap height 0.436: within a pixel, not used.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.5125,
+      -0.6255
+     ],
+     "b": [
+      0.6235,
+      -0.6255
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.5125,
+      0.979
+     ],
+     "b": [
+      0.6235,
+      0.979
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.5125,
+      0.543
+     ],
+     "b": [
+      0.6235,
+      0.543
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.301,
+      0.318
+     ],
+     "b": [
+      0.6735,
+      0.318
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.301,
+      0.754
+     ],
+     "b": [
+      0.6735,
+      0.754
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.5125,
+      -0.6255
+     ],
+     "b": [
+      -0.5125,
+      -0.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.1555,
+      -0.6255
+     ],
+     "b": [
+      -0.1555,
+      -0.1895
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.246,
+      0.543
+     ],
+     "b": [
+      -0.246,
+      0.979
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.031,
+      0.543
+     ],
+     "b": [
+      0.031,
+      0.979
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.301,
+      0.318
+     ],
+     "b": [
+      0.301,
+      0.754
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Forty-five degrees through the O's centre",
+   "note": "The diagonal of a square: a line at 45 degrees through the O's centre. The slanted arm of the top L lies on it - the arm's lower edge meets the stem's outer edge at -0.300 R by this rule; measured -0.305. A parallel one stem (0.134 R, square across) above it is the arm's upper edge: it meets the stem's inner edge at -0.356; measured -0.355. Both edges measure 44-45 degrees. The bell's axis is a third parallel, through the centre of the bell's crown; its mouth is square to it.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.6678,
+      -0.4553
+     ],
+     "b": [
+      0.14538,
+      0.35788
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.51992,
+      -0.49693
+     ],
+     "b": [
+      -0.0603,
+      -0.03731
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.0314,
+      0.1811
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.5125,
+      -0.3
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.3785,
+      -0.3555
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.43282,
+      -0.57108
+     ],
+     "b": [
+      0.0268,
+      -1.0307
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.01266,
+      -0.76327
+     ],
+     "b": [
+      -0.24063,
+      -0.99124
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Circles of the B and of the bell",
+   "note": "B: two circles standing on the top and foot levels, radii 0.115 and 0.140 R (measured; centres +0.090 and +0.078 R). Their right halves are the bowls; they cross at the waist. Bell: a crown circle of radius 0.123 R on the 45-degree axis, and two equal circles of radius 0.51 R outside it, one each side, each touching the crown (rule: centres and touching point on one line) and passing through a corner of the mouth. The mouth is 0.322 R wide, 0.233 R from the crown's centre. Six numbers fitted to the scan's edge points, which they leave by 0.003 R (0.1 pixel); the side radius is loose (a flat arc), no ratio is read from it. Clapper: a disc of radius 0.078 R, measured.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.0902,
+      -0.5109
+     ],
+     "r": 0.1146
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.0777,
+      -0.3296
+     ],
+     "r": 0.1401
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0902,
+      -0.5109
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0777,
+      -0.3296
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.2914,
+      -0.7125
+     ],
+     "r": 0.1229
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.2914,
+      -0.7125
+     ]
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.18265,
+      -0.28955
+     ],
+     "r": 0.5124,
+     "a0": -146.2604,
+     "a1": -104.4055
+    },
+    {
+     "t": "arc",
+     "c": [
+      -0.71435,
+      -1.18655
+     ],
+     "r": 0.5124,
+     "a0": 14.4055,
+     "a1": 56.2604
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.2914,
+      -0.7125
+     ],
+     "b": [
+      -0.19969,
+      -0.63068
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.2914,
+      -0.7125
+     ],
+     "b": [
+      -0.37322,
+      -0.80421
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.0033,
+      -0.8819
+     ],
+     "r": 0.0782
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0033,
+      -0.8819
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Top L and B",
+   "note": "Top L: stem one stem wide from the top level down, then the slanted arm between the two 45-degree lines, running into the O. B: stem, top and foot on the levels, two half circles for the bowls. The two counters are slots 0.05 R high (two photo pixels) on the bowls' centre levels, round at the right end: at that size their shape is read loosely - drawn as slots, not measured arcs.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.5125,
+        -0.6255
+       ],
+       "b": [
+        -0.3785,
+        -0.6255
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.3785,
+        -0.6255
+       ],
+       "b": [
+        -0.3785,
+        -0.3555
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.3785,
+        -0.3555
+       ],
+       "b": [
+        -0.12536,
+        -0.10236
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.12536,
+        -0.10236
+       ],
+       "b": [
+        -0.24239,
+        -0.02989
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.24239,
+        -0.02989
+       ],
+       "b": [
+        -0.5125,
+        -0.3
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.5125,
+        -0.3
+       ],
+       "b": [
+        -0.5125,
+        -0.6255
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.1555,
+        -0.6255
+       ],
+       "b": [
+        0.0902,
+        -0.6255
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0902,
+        -0.5109
+       ],
+       "r": 0.1146,
+       "a0": -90.0,
+       "a1": 43.5097
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0777,
+        -0.3296
+       ],
+       "r": 0.1401,
+       "a0": -46.9627,
+       "a1": 90.0
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0777,
+        -0.1895
+       ],
+       "b": [
+        -0.1555,
+        -0.1895
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.1555,
+        -0.1895
+       ],
+       "b": [
+        -0.1555,
+        -0.6255
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.0215,
+        -0.5359
+       ],
+       "b": [
+        0.0652,
+        -0.5359
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0652,
+        -0.5109
+       ],
+       "r": 0.025,
+       "a0": -90.0,
+       "a1": 90.0
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0652,
+        -0.4859
+       ],
+       "b": [
+        -0.0215,
+        -0.4859
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.0215,
+        -0.4859
+       ],
+       "b": [
+        -0.0215,
+        -0.5359
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.0215,
+        -0.3546
+       ],
+       "b": [
+        0.0527,
+        -0.3546
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0527,
+        -0.3296
+       ],
+       "r": 0.025,
+       "a0": -90.0,
+       "a1": 90.0
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0527,
+        -0.3046
+       ],
+       "b": [
+        -0.0215,
+        -0.3046
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.0215,
+        -0.3046
+       ],
+       "b": [
+        -0.0215,
+        -0.3546
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "The O",
+   "note": "Solid between the two circles. Drawn after the slanted arm, which runs into the ring and ends inside it.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      -0.0314,
+      0.1811
+     ],
+     "r": 0.3706,
+     "fill": "ink"
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.0314,
+      0.1811
+     ],
+     "r": 0.229,
+     "fill": "paper"
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "L, L and E",
+   "note": "Straight outlines on the levels and plumb lines: each L is a stem and a foot of one stem weight (0.251 and 0.282 R wide, measured - they differ by a pixel); the E is a stem with three arms 0.116 R thick and two gaps of 0.044 R (measured; under two pixels, so the arm-to-gap ratio is not read).",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.246,
+        0.543
+       ],
+       "b": [
+        -0.112,
+        0.543
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.112,
+        0.543
+       ],
+       "b": [
+        -0.112,
+        0.845
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.112,
+        0.845
+       ],
+       "b": [
+        0.005,
+        0.845
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.005,
+        0.845
+       ],
+       "b": [
+        0.005,
+        0.979
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.005,
+        0.979
+       ],
+       "b": [
+        -0.246,
+        0.979
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.246,
+        0.979
+       ],
+       "b": [
+        -0.246,
+        0.543
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.031,
+        0.543
+       ],
+       "b": [
+        0.165,
+        0.543
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.165,
+        0.543
+       ],
+       "b": [
+        0.165,
+        0.845
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.165,
+        0.845
+       ],
+       "b": [
+        0.313,
+        0.845
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.313,
+        0.845
+       ],
+       "b": [
+        0.313,
+        0.979
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.313,
+        0.979
+       ],
+       "b": [
+        0.031,
+        0.979
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.031,
+        0.979
+       ],
+       "b": [
+        0.031,
+        0.543
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.301,
+        0.318
+       ],
+       "b": [
+        0.6235,
+        0.318
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.6235,
+        0.318
+       ],
+       "b": [
+        0.6235,
+        0.43367
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.6235,
+        0.43367
+       ],
+       "b": [
+        0.435,
+        0.43367
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.435,
+        0.43367
+       ],
+       "b": [
+        0.435,
+        0.47817
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.435,
+        0.47817
+       ],
+       "b": [
+        0.6235,
+        0.47817
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.6235,
+        0.47817
+       ],
+       "b": [
+        0.6235,
+        0.59383
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.6235,
+        0.59383
+       ],
+       "b": [
+        0.435,
+        0.59383
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.435,
+        0.59383
+       ],
+       "b": [
+        0.435,
+        0.63833
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.435,
+        0.63833
+       ],
+       "b": [
+        0.6235,
+        0.63833
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.6235,
+        0.63833
+       ],
+       "b": [
+        0.6235,
+        0.754
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.6235,
+        0.754
+       ],
+       "b": [
+        0.301,
+        0.754
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.301,
+        0.754
+       ],
+       "b": [
+        0.301,
+        0.318
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Bell and clapper",
+   "note": "One closed path: hollow side arc, crown arc (187 degrees), hollow side arc, straight mouth. The joints lie on the lines of centres. The clapper is the small disc.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.18265,
+        -0.28955
+       ],
+       "r": 0.5124,
+       "a0": -112.4055,
+       "a1": -138.2604,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.2914,
+        -0.7125
+       ],
+       "r": 0.1229,
+       "a0": 41.7396,
+       "a1": 228.2604
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.71435,
+        -1.18655
+       ],
+       "r": 0.5124,
+       "a0": 48.2604,
+       "a1": 22.4055,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.24063,
+        -0.99124
+       ],
+       "b": [
+        -0.01266,
+        -0.76327
+       ]
+      }
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.0033,
+      -0.8819
+     ],
+     "r": 0.0782,
+     "fill": "ink"
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "scale": 1.0,
+  "tilt": 0.0,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "iou": 0.9409,
+  "edge_pct": 0.233,
+  "against": "the scan on disk, fixed pose 1,0,0,0"
+ }
+}

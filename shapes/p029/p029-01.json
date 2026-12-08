@@ -1,0 +1,841 @@
+{
+ "id": "p029-01",
+ "page": 29,
+ "pdf_image": "pages/p014.jpeg",
+ "crop": [
+  548,
+  186,
+  856,
+  492
+ ],
+ "index": 1,
+ "name": "33rd Venice Biennale poster: three 3s",
+ "caption": "Poster for the 33rd Venice Biennale, created by the Dutch designer Bob Noorda in 1966 for the Milan office of Unimark International",
+ "family": "arcs in panels",
+ "symmetry": 1,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "xb": 0.034,
+  "rb1": 0.8245,
+  "rs1": 0.611,
+  "t1": -5.2,
+  "rs2": 0.768,
+  "t2": 24.9,
+  "xc": -0.091,
+  "yc1": 0.832,
+  "rc1": 0.3365,
+  "yc2": 2.088,
+  "rc2": 0.425,
+  "rb2": 0.966,
+  "yb1": 0.8245,
+  "yb2": 2.034,
+  "panel_a": 0.6,
+  "waist": [
+   0.4419,
+   1.3841
+  ],
+  "inner_centres": [
+   [
+    0.2466,
+    0.8051
+   ],
+   [
+    0.2136,
+    2.1174
+   ]
+  ],
+  "units": "panel widths"
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Square and three panels",
+   "note": "A square, divided into three equal upright panels (width a). The photo gives height : width = 1.007; drawn as a square. Each panel will hold the same 3, cut off by the panel's left edge.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.9,
+      -0.9
+     ],
+     "b": [
+      0.9,
+      -0.9
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.9,
+      -0.9
+     ],
+     "b": [
+      0.9,
+      0.9
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.9,
+      0.9
+     ],
+     "b": [
+      -0.9,
+      0.9
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.9,
+      0.9
+     ],
+     "b": [
+      -0.9,
+      -0.9
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.3,
+      -0.9
+     ],
+     "b": [
+      -0.3,
+      0.9
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.3,
+      -0.9
+     ],
+     "b": [
+      0.3,
+      0.9
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Lower bowl circle",
+   "note": "Radius 0.97 a, sitting in the bottom corner of the panel: drawn as touching the bottom edge and the next panel's edge (the fit lands within 0.01 a of both). Its centre is 0.03 a inside the cut edge (measured from the scan).",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      -0.8796,
+      0.3204
+     ],
+     "r": 0.5796
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.8796,
+      0.3204
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Upper bowl circle",
+   "note": "Radius 0.825 a (measured from the scan), centre straight above the first, drawn as touching the top edge.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      -0.8796,
+      -0.4053
+     ],
+     "r": 0.4947
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.8796,
+      -0.4053
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Two inner circles",
+   "note": "Towards the waist each bowl tightens: a circle of 0.611 a inside the upper one, touching it 5.2 deg above its horizontal, and one of 0.768 a inside the lower one, touching it 25 deg below. They cross at the waist. All four numbers measured from the scan (two tangent arcs fit each bowl to 0.003 a; one circle does not). An ellipse per bowl fits about as well: the 3 is probably an enlarged letterform, so these arcs describe the outline - they are not a known construction.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      -0.75203,
+      -0.41691
+     ],
+     "r": 0.3666
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.75203,
+      -0.41691
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.77184,
+      0.37042
+     ],
+     "r": 0.4608
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.77184,
+      0.37042
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Counter circles",
+   "note": "Radii 0.337 a and 0.425 a, centres 0.09 a OUTSIDE the cut edge, so each counter is a little less than a half disc. Measured from the scan (clean circles, rms 0.0015 a).",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      -0.9546,
+      -0.4008
+     ],
+     "r": 0.2019
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.9546,
+      -0.4008
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.9546,
+      0.3528
+     ],
+     "r": 0.255
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.9546,
+      0.3528
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Same circles in panels two and three",
+   "note": "Shift everything one and two panel widths to the right.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      -0.2796,
+      0.3204
+     ],
+     "r": 0.5796
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.2796,
+      0.3204
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.2796,
+      -0.4053
+     ],
+     "r": 0.4947
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.2796,
+      -0.4053
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.15203,
+      -0.41691
+     ],
+     "r": 0.3666
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.15203,
+      -0.41691
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.17184,
+      0.37042
+     ],
+     "r": 0.4608
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.17184,
+      0.37042
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.3546,
+      -0.4008
+     ],
+     "r": 0.2019
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.3546,
+      -0.4008
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.3546,
+      0.3528
+     ],
+     "r": 0.255
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.3546,
+      0.3528
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.3204,
+      0.3204
+     ],
+     "r": 0.5796
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.3204,
+      0.3204
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.3204,
+      -0.4053
+     ],
+     "r": 0.4947
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.3204,
+      -0.4053
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.44797,
+      -0.41691
+     ],
+     "r": 0.3666
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.44797,
+      -0.41691
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.42816,
+      0.37042
+     ],
+     "r": 0.4608
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.42816,
+      0.37042
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.2454,
+      -0.4008
+     ],
+     "r": 0.2019
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.2454,
+      -0.4008
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.2454,
+      0.3528
+     ],
+     "r": 0.255
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.2454,
+      0.3528
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "First 3",
+   "note": "Black. Down the outline: big arc, inner arc, waist, inner arc, big arc, then straight back up the cut edge. The two counters are cut out.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.8796,
+        -0.4053
+       ],
+       "r": 0.4947,
+       "a0": -92.3634,
+       "a1": -5.2005
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.75203,
+        -0.41691
+       ],
+       "r": 0.3666,
+       "a0": -5.2007,
+       "a1": 71.3575
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.77184,
+        0.37042
+       ],
+       "r": 0.4608,
+       "a0": -72.7038,
+       "a1": 24.8999
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.8796,
+        0.3204
+       ],
+       "r": 0.5796,
+       "a0": 24.8999,
+       "a1": 92.017
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.9,
+        0.89964
+       ],
+       "b": [
+        -0.9,
+        -0.89958
+       ]
+      }
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.9546,
+        -0.4008
+       ],
+       "r": 0.2019,
+       "a0": -74.3103,
+       "a1": 74.3103
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.9,
+        -0.20642
+       ],
+       "b": [
+        -0.9,
+        -0.59518
+       ]
+      }
+     ],
+     "fill": "paper"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.9546,
+        0.3528
+       ],
+       "r": 0.255,
+       "a0": -77.6364,
+       "a1": 77.6364
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.9,
+        0.60189
+       ],
+       "b": [
+        -0.9,
+        0.10371
+       ]
+      }
+     ],
+     "fill": "paper"
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Second 3",
+   "note": "The same in the second panel.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.2796,
+        -0.4053
+       ],
+       "r": 0.4947,
+       "a0": -92.3634,
+       "a1": -5.2005
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.15203,
+        -0.41691
+       ],
+       "r": 0.3666,
+       "a0": -5.2007,
+       "a1": 71.3575
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.17184,
+        0.37042
+       ],
+       "r": 0.4608,
+       "a0": -72.7038,
+       "a1": 24.8999
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.2796,
+        0.3204
+       ],
+       "r": 0.5796,
+       "a0": 24.8999,
+       "a1": 92.017
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.3,
+        0.89964
+       ],
+       "b": [
+        -0.3,
+        -0.89958
+       ]
+      }
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.3546,
+        -0.4008
+       ],
+       "r": 0.2019,
+       "a0": -74.3103,
+       "a1": 74.3103
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.3,
+        -0.20642
+       ],
+       "b": [
+        -0.3,
+        -0.59518
+       ]
+      }
+     ],
+     "fill": "paper"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.3546,
+        0.3528
+       ],
+       "r": 0.255,
+       "a0": -77.6364,
+       "a1": 77.6364
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.3,
+        0.60189
+       ],
+       "b": [
+        -0.3,
+        0.10371
+       ]
+      }
+     ],
+     "fill": "paper"
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Third panel, reversed",
+   "note": "Here the ground is black and the 3 is left white; its counters are black.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.3204,
+        -0.9
+       ],
+       "b": [
+        0.9,
+        -0.9
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.9,
+        -0.9
+       ],
+       "b": [
+        0.9,
+        0.9
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.9,
+        0.9
+       ],
+       "b": [
+        0.3204,
+        0.9
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.3204,
+        0.3204
+       ],
+       "r": 0.5796,
+       "a0": 90.0,
+       "a1": 24.8999,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.42816,
+        0.37042
+       ],
+       "r": 0.4608,
+       "a0": 24.8999,
+       "a1": -72.7038,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.44797,
+        -0.41691
+       ],
+       "r": 0.3666,
+       "a0": 71.3575,
+       "a1": -5.2007,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.3204,
+        -0.4053
+       ],
+       "r": 0.4947,
+       "a0": -5.2005,
+       "a1": -90.0,
+       "ccw": true
+      }
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.2454,
+        -0.4008
+       ],
+       "r": 0.2019,
+       "a0": -74.3103,
+       "a1": 74.3103
+      },
+      {
+       "t": "line",
+       "a": [
+        0.3,
+        -0.20642
+       ],
+       "b": [
+        0.3,
+        -0.59518
+       ]
+      }
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.2454,
+        0.3528
+       ],
+       "r": 0.255,
+       "a0": -77.6364,
+       "a1": 77.6364
+      },
+      {
+       "t": "line",
+       "a": [
+        0.3,
+        0.60189
+       ],
+       "b": [
+        0.3,
+        0.10371
+       ]
+      }
+     ],
+     "fill": "ink"
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "tool": "verify_fill",
+  "iou": 0.9559,
+  "edge_pct": 0.275,
+  "scale": 1.0,
+  "tilt": 0.0,
+  "shift": [
+   0,
+   1
+  ],
+  "note": "scan = perspective-rectified crop (four fitted edges of the figure), y rescaled by 1/1.007 to a square"
+ }
+}

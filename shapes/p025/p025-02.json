@@ -1,0 +1,1071 @@
+{
+ "id": "p025-02",
+ "page": 25,
+ "pdf_image": "pages/p012.jpeg",
+ "crop": [
+  636,
+  328,
+  876,
+  570
+ ],
+ "index": 2,
+ "name": "Bauhaus signet (Schlemmer profile)",
+ "caption": "Logo of the Bauhaus in Weimar, designed by Oskar Schlemmer in 1922",
+ "family": "ring + bars",
+ "symmetry": 1,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "h": 0.0186,
+  "ey0": -0.6618,
+  "lb": 0.2255,
+  "mx0": 0.1112,
+  "mw": 0.0878,
+  "cx0": -0.262,
+  "s": 0.3125,
+  "q": 0.1875,
+  "lw": 0.0521,
+  "k": 0.1172,
+  "cb": 0.7656,
+  "ut": 0.0439,
+  "ct": 0.0279,
+  "uy0": 0.413,
+  "lx0": 0.1875,
+  "ex1": -0.0312,
+  "bl": -0.5312,
+  "hb": -0.1618,
+  "ri": 0.9814,
+  "ex0": -0.3438,
+  "ey1": -0.3493,
+  "lx1": 0.2396,
+  "mx1": 0.199,
+  "nx": 0.0234
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Circle and axes",
+   "note": "R = 1 with its centre marked; a vertical and a horizontal axis through the centre.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -1
+     ],
+     "b": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1,
+      0
+     ],
+     "b": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "A ruler on the axis",
+   "note": "The radius on the horizontal axis is halved four times (1/2, 1/4, 1/8, 1/16) and the sixteenth is stepped to its third and fifth mark; the third is also carried to the left of the centre, and the fifth is halved. These marks are our ruler, not a proven module: tested against the scan, the mark's edges fit no common unit better than chance, and only the eye (side 5/16, centre line) and one opening (3/16) are drawn on them.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0.5,
+      -0.05
+     ],
+     "b": [
+      0.5,
+      0.05
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.25,
+      -0.05
+     ],
+     "b": [
+      0.25,
+      0.05
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.125,
+      -0.05
+     ],
+     "b": [
+      0.125,
+      0.05
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0625,
+      -0.025
+     ],
+     "b": [
+      0.0625,
+      0.025
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.1875,
+      -0.025
+     ],
+     "b": [
+      0.1875,
+      0.025
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.3125,
+      -0.025
+     ],
+     "b": [
+      0.3125,
+      0.025
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.15625,
+      -0.015
+     ],
+     "b": [
+      0.15625,
+      0.015
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.1875,
+      -0.025
+     ],
+     "b": [
+      -0.1875,
+      0.025
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.1875,
+      0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.3125,
+      0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.1875,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Ring weight",
+   "note": "One hairline weight, measured from the scan: 0.019 R (1/50 tested: the fit is worse), set in from the circle on the axis gives a second circle of 0.981 R. Brow, eye line and nose line have this weight.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.9814,
+      -0.03
+     ],
+     "b": [
+      -0.9814,
+      0.03
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 0.9814
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Eye square",
+   "note": "Its top is a horizontal above the centre, measured from the scan: 0.662 R (2/3 tested: the fit is worse). Its side is drawn as 5/16 R; the scan cannot tell 5/16 from 0.313. It is drawn centred on the vertical through the third mark left of the axis - a choice, the mirror of the long bar's left edge: half the side stepped to either side puts its right side 1/32 R from the axis, and the scan cannot tell 1/32 from 0.030. The side stepped down from the top closes the square.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.1875,
+      -0.7218
+     ],
+     "b": [
+      -0.1875,
+      0.03
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.03,
+      -0.6618
+     ],
+     "b": [
+      0.03,
+      -0.6618
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.74968,
+      -0.6618
+     ],
+     "b": [
+      0.74968,
+      -0.6618
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.34375,
+      -0.6918
+     ],
+     "b": [
+      -0.34375,
+      -0.6318
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.03125,
+      -0.6918
+     ],
+     "b": [
+      -0.03125,
+      -0.6318
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.06125,
+      -0.3493
+     ],
+     "b": [
+      -0.00125,
+      -0.3493
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.34375,
+      -0.7218
+     ],
+     "b": [
+      -0.34375,
+      -0.2893
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.03125,
+      -0.7218
+     ],
+     "b": [
+      -0.03125,
+      -0.2893
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.40375,
+      -0.3493
+     ],
+     "b": [
+      0.02875,
+      -0.3493
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Brow and eye line",
+   "note": "One opening, drawn as 3/16 R; the scan cannot tell 3/16 from 0.188 - the third mark of the ruler -, is stepped left from the square's top left corner and down from its bottom right corner: there the brow and the eye line are drawn to end (their ends read 0.180 and 0.186 R from the square in the scan, which cannot place a hairline's end closer than that). Each is one ring weight thick, inside the square's top line and right side.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.53125,
+      -0.7068
+     ],
+     "b": [
+      -0.53125,
+      -0.6168
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.07625,
+      -0.1618
+     ],
+     "b": [
+      0.01375,
+      -0.1618
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.53125,
+      -0.6432
+     ],
+     "b": [
+      -0.34375,
+      -0.6432
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.04985,
+      -0.3493
+     ],
+     "b": [
+      -0.04985,
+      -0.1618
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Long bar",
+   "note": "Its left edge is drawn on the third mark right of the axis: drawn as 3/16 R; the scan cannot tell 3/16 from 0.189. Its width is drawn as one sixth of the eye side (the left side of the square cut in three, one third halved) - a way to draw it, not a finding; the scan cannot tell 0.052 from 0.052. Both verticals run up to the ring, and the bar stands on a foot line below the centre, measured from the scan: 0.226 R (twice the lower bar's offset, 0.222, tested: the scan cannot rule it out, but nothing constructs it, so it is not used).",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.36175,
+      -0.60972
+     ],
+     "b": [
+      -0.32575,
+      -0.60972
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.36175,
+      -0.55763
+     ],
+     "b": [
+      -0.32575,
+      -0.55763
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.36175,
+      -0.45347
+     ],
+     "b": [
+      -0.32575,
+      -0.45347
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.1875,
+      -0.03
+     ],
+     "b": [
+      0.1875,
+      0.03
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.23958,
+      -0.03
+     ],
+     "b": [
+      0.23958,
+      0.03
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.1875,
+      -0.96332
+     ],
+     "b": [
+      0.1875,
+      0.2855
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.23958,
+      -0.95171
+     ],
+     "b": [
+      0.23958,
+      0.2855
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.03,
+      0.2255
+     ],
+     "b": [
+      0.03,
+      0.2255
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0366,
+      0.2255
+     ],
+     "b": [
+      0.29958,
+      0.2255
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Lower bar, nose and mouth",
+   "note": "The lower bar's left edge is right of the axis, measured from the scan: 0.111 R (the neck's edge tested: the fit is worse, the print steps from 0.115 to 0.111); its width is measured from the scan: 0.088 R (five ring weights, 0.093, tested: fits only with a thinner ring, not used). Nose line and mouth line begin where that width is stepped back to the left of the bar: drawn as that step; the scan cannot tell 0.023 from 0.024 (nose) and 0.019 (mouth). The nose line, one ring weight, lies on the foot line. The mouth line's top is drawn as foot line + the 3/16 opening; the scan cannot tell 0.413 from 0.416. Its thickness is drawn as half the bar width; the scan cannot tell 0.044 from 0.044.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0.1112,
+      0.1955
+     ],
+     "b": [
+      0.1112,
+      0.2555
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.199,
+      0.1955
+     ],
+     "b": [
+      0.199,
+      0.2555
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0234,
+      0.1955
+     ],
+     "b": [
+      0.0234,
+      0.2555
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.1112,
+      0.1655
+     ],
+     "b": [
+      0.1112,
+      0.82563
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.199,
+      0.1655
+     ],
+     "b": [
+      0.199,
+      0.82563
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0234,
+      0.1655
+     ],
+     "b": [
+      0.0234,
+      0.5169
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0234,
+      0.2069
+     ],
+     "b": [
+      0.1875,
+      0.2069
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0066,
+      0.413
+     ],
+     "b": [
+      0.0534,
+      0.413
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0166,
+      0.413
+     ],
+     "b": [
+      0.1112,
+      0.413
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0166,
+      0.4569
+     ],
+     "b": [
+      0.1112,
+      0.4569
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Neck and chin",
+   "note": "The neck is drawn centred on the axis, its half-width drawn as three eighths of the eye side (the bottom side of the square halved three times) - again a way to draw it, not a finding; the scan cannot tell 0.117 from 0.117 (its edges read -0.119 and +0.115). The neck's width stepped up the axis from the bottom of the circle gives the chin line: drawn as 1 - neck width; the scan cannot tell 0.766 from 0.767. The chin line's thickness is drawn as one and a half ring weights; the scan cannot tell 0.028 from 0.027. Its left end is measured from the scan: 0.262 R (1/4 tested: the edge reads 0.263).",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.30469,
+      -0.3673
+     ],
+     "b": [
+      -0.30469,
+      -0.3313
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.26562,
+      -0.3673
+     ],
+     "b": [
+      -0.26562,
+      -0.3313
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.22656,
+      -0.3673
+     ],
+     "b": [
+      -0.22656,
+      -0.3313
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.1875,
+      -0.3673
+     ],
+     "b": [
+      -0.1875,
+      -0.3313
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.11719,
+      0.91
+     ],
+     "b": [
+      -0.11719,
+      1.01
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.11719,
+      0.91
+     ],
+     "b": [
+      0.11719,
+      1.01
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.11719,
+      0.70562
+     ],
+     "b": [
+      -0.11719,
+      0.97438
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.11719,
+      0.70562
+     ],
+     "b": [
+      0.11719,
+      0.97438
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.03,
+      0.76562
+     ],
+     "b": [
+      0.03,
+      0.76562
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.64329,
+      0.76562
+     ],
+     "b": [
+      0.64329,
+      0.76562
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.262,
+      0.73772
+     ],
+     "b": [
+      0.199,
+      0.73772
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.262,
+      0.72062
+     ],
+     "b": [
+      -0.262,
+      0.81063
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Ring",
+   "note": "Solid between the two circles.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 1,
+     "fill": "ink"
+    },
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 0.9814,
+     "fill": "paper"
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Eye",
+   "note": "The square, the brow line running left from its top edge, and the hairline hanging from its right edge.",
+   "items": [
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.34375,
+       -0.6618
+      ],
+      [
+       -0.03125,
+       -0.6618
+      ],
+      [
+       -0.03125,
+       -0.3493
+      ],
+      [
+       -0.34375,
+       -0.3493
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.53125,
+       -0.6618
+      ],
+      [
+       -0.34375,
+       -0.6618
+      ],
+      [
+       -0.34375,
+       -0.6432
+      ],
+      [
+       -0.53125,
+       -0.6432
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.04985,
+       -0.3493
+      ],
+      [
+       -0.03125,
+       -0.3493
+      ],
+      [
+       -0.03125,
+       -0.1618
+      ],
+      [
+       -0.04985,
+       -0.1618
+      ]
+     ],
+     "fill": "ink"
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Forehead and nose",
+   "note": "The long bar from the ring down to its foot line, its top cut by the ring's inner circle; the nose line runs left from its foot.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.1875,
+        0.2255
+       ],
+       "b": [
+        0.1875,
+        -0.96332
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0,
+        0
+       ],
+       "r": 0.9814,
+       "a0": -78.9857,
+       "a1": -75.8699
+      },
+      {
+       "t": "line",
+       "a": [
+        0.23958,
+        -0.95171
+       ],
+       "b": [
+        0.23958333333333334,
+        0.2255
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.23958333333333334,
+        0.2255
+       ],
+       "b": [
+        0.1875,
+        0.2255
+       ]
+      }
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.0234,
+       0.2069
+      ],
+      [
+       0.1875,
+       0.2069
+      ],
+      [
+       0.1875,
+       0.2255
+      ],
+      [
+       0.0234,
+       0.2255
+      ]
+     ],
+     "fill": "ink"
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Mouth and chin",
+   "note": "The lower bar from the nose line down to the chin line, with the mouth line; the chin line ends flush with the bar's right edge.",
+   "items": [
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.1112,
+       0.2069
+      ],
+      [
+       0.199,
+       0.2069
+      ],
+      [
+       0.199,
+       0.76562
+      ],
+      [
+       0.1112,
+       0.76562
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.0234,
+       0.413
+      ],
+      [
+       0.1112,
+       0.413
+      ],
+      [
+       0.1112,
+       0.4569
+      ],
+      [
+       0.0234,
+       0.4569
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.262,
+       0.73772
+      ],
+      [
+       0.199,
+       0.73772
+      ],
+      [
+       0.199,
+       0.76562
+      ],
+      [
+       -0.262,
+       0.76562
+      ]
+     ],
+     "fill": "ink"
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Neck",
+   "note": "The block from the chin line down to the ring, its foot cut by the ring's inner circle.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.1171875,
+        0.765625
+       ],
+       "b": [
+        0.11719,
+        0.97438
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0,
+        0
+       ],
+       "r": 0.9814,
+       "a0": 83.142,
+       "a1": 96.858
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.11719,
+        0.97438
+       ],
+       "b": [
+        -0.1171875,
+        0.765625
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.1171875,
+        0.765625
+       ],
+       "b": [
+        0.1171875,
+        0.765625
+       ]
+      }
+     ],
+     "fill": "ink"
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "scale": 0.998,
+  "tilt": -1.15,
+  "shift": [
+   0.0,
+   -0.1
+  ],
+  "iou": 0.9227,
+  "edge_pct": 0.078
+ }
+}

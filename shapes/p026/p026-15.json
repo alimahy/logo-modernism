@@ -1,0 +1,1105 @@
+{
+ "id": "p026-15",
+ "page": 26,
+ "pdf_image": "pages/p013.jpeg",
+ "crop": [
+  438,
+  428,
+  516,
+  576
+ ],
+ "index": 15,
+ "name": "VOX head (Deffke)",
+ "caption": "Designs from the 1920s by German logo pioneers Karl Schulpig (left), Johannes Molzahn (center) and Wilhelm Deffke (right)",
+ "family": "pictorial, straight cuts",
+ "symmetry": 1,
+ "style": {
+  "stroke": 0.012,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "kind": "straight cuts on ruled lines + circles (DESIGN-RULES rebuild by fixer3)",
+  "system": "none within the guard; free construction drawn, with 15-degree cuts 'drawn as'",
+  "passed_guard": false,
+  "pose": "1,-1.64,0.0,0.0",
+  "scan_pixel_R": 0.0145,
+  "geometry": {
+   "xb": 0.0835,
+   "xt": 0.399019403034957,
+   "y0": -0.9208286844791296,
+   "p": 0.258,
+   "a_up": 15.0,
+   "a_lo": 47.5,
+   "fore": 105.0,
+   "fore_pt": [
+    -0.39779442131797366,
+    -0.48458316971217485
+   ],
+   "f": 38.5,
+   "nose_top": [
+    -0.49313207729012304,
+    -0.15967859702392215
+   ],
+   "nose_front": [
+    -0.5459969352928985,
+    -0.14768665021173208
+   ],
+   "nose_under": [
+    -0.485513683108973,
+    -0.04141211796032349
+   ],
+   "lip": [
+    -0.47798219331172404,
+    0.09736027360743013
+   ],
+   "chin": [
+    -0.5156888000578268,
+    0.22633396010081822
+   ],
+   "chin_ret": [
+    -0.45240083771941647,
+    0.23464863526296129
+   ],
+   "jaw": [
+    -0.4031368060806292,
+    0.26106936929312335
+   ],
+   "neck_top": [
+    -0.34085052594024917,
+    0.3043697077014327
+   ],
+   "neck_bot": [
+    -0.4074579693506471,
+    0.883700743019178
+   ],
+   "yb": 0.9233269475067929,
+   "eye": [
+    -0.258,
+    -0.4215
+   ],
+   "ea": 0.079,
+   "eb": 0.1,
+   "er": null
+  },
+  "arcs": 6,
+  "lines": 32,
+  "traced_points": 0,
+  "letters": "schematic strokes, measured sizes",
+  "before": "4 steps, 6 polygons, 102 points; IoU 0.9698 edge 0.171 (circular)",
+  "scores": {
+   "free construction = DRAWN": [
+    0.96,
+    0.224
+   ],
+   "root-3": [
+    0.9429,
+    0.347
+   ],
+   "twenty-eighths (control)": [
+    0.9372,
+    0.439
+   ],
+   "sixteenths": [
+    0.9083,
+    0.734
+   ],
+   "module of 7": [
+    0.9083,
+    0.714
+   ],
+   "twenty-fourths": [
+    0.9073,
+    0.733
+   ],
+   "root-2": [
+    0.8958,
+    0.856
+   ],
+   "twentieths (control)": [
+    0.8859,
+    0.963
+   ],
+   "golden": [
+    0.8684,
+    1.156
+   ],
+   "module of 8 (control)": [
+    0.8598,
+    1.244
+   ],
+   "module of 6 (control)": [
+    0.839,
+    1.485
+   ]
+  },
+  "angles": {
+   "all measured": [
+    0.9596
+   ],
+   "spike top 15 + forehead 105 (drawn)": [
+    0.96
+   ],
+   "spike underside 45": [
+    0.9477
+   ],
+   "face cuts 45": [
+    0.9589
+   ],
+   "face cuts 30": [
+    0.9567
+   ],
+   "neck lean 7.5": [
+    0.9594
+   ],
+   "eye as a circle of radius 0.089": [
+    0.9573
+   ]
+  }
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Frame and its centre lines",
+   "note": "The box that holds the mark: 0.97 x 1.84 R (ratio 1.89: near a double square, but outside the 0.03 the scan allows), with its centre lines. System chosen: NONE of the division systems passed the guard - the head is a free construction of straight cuts on measured rulings. What is drawn 'as' a clean value, each inside the guard: the spikes' upper edges and the top of the head at 15 degrees, the forehead 15 degrees off upright. Division systems tried on six positions (IoU; the drawn construction first): free construction = DRAWN 0.960; root-3 0.943; twenty-eighths (control) 0.937; sixteenths 0.908; module of 7 0.908; twenty-fourths 0.907; root-2 0.896; twentieths (control) 0.886; golden 0.868; module of 8 (control) 0.860; module of 6 (control) 0.839. Guard: at most 0.01 under the first. Angles tried: all measured 0.960; spike top 15 + forehead 105 (drawn) 0.960; spike underside 45 0.948; face cuts 45 0.959; face cuts 30 0.957; neck lean 7.5 0.959; eye as a circle of radius 0.089 0.957. One scan pixel = 0.0145 R. The old trace (102 points) scored 0.970 / 0.17, but it was the scan's own outline.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.57433,
+      -0.92083
+     ],
+     "b": [
+      0.39902,
+      -0.92083
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.39902,
+      -0.92083
+     ],
+     "b": [
+      0.39902,
+      0.92333
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.39902,
+      0.92333
+     ],
+     "b": [
+      -0.57433,
+      0.92333
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.57433,
+      0.92333
+     ],
+     "b": [
+      -0.57433,
+      -0.92083
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.08766,
+      -0.92083
+     ],
+     "b": [
+      -0.08766,
+      0.92333
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.57433,
+      0.00125
+     ],
+     "b": [
+      0.39902,
+      0.00125
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.08766,
+      0.00125
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Two uprights and three equal steps for the hair",
+   "note": "The back of the neck is one upright, +0.084 R (measured); the frame's right side carries the three spike tips. On it, three marks one pitch apart: 0.258 R (measured 0.259 and 0.257 between the tips; stepped with one compass opening). Frame height / pitch = 7.1: about seven, but a seven-part module does not hold the other positions (see the first note).",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0.0835,
+      -0.97083
+     ],
+     "b": [
+      0.0835,
+      0.92333
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.39902,
+      -0.97083
+     ],
+     "b": [
+      0.39902,
+      -0.30483
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.39902,
+      -0.92083
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.39902,
+      -0.66283
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.39902,
+      -0.40483
+     ]
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.39902,
+      -0.92083
+     ],
+     "r": 0.258,
+     "a0": 80,
+     "a1": 100
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.39902,
+      -0.66283
+     ],
+     "r": 0.258,
+     "a0": 80,
+     "a1": 100
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Spike rulings: two directions, three parallels each",
+   "note": "From each tip one ruling 15 degrees above level (drawn as 15; measured 15.3, three edges 15.6-17.9 before the tilt is taken out) and one 47.5 degrees above level (measured; 45 was tried and fails, see the first note). The top one is the top of the head. Each notch is where a lower ruling crosses the next upper one: in the drawing they fall within 0.002 R of the back upright; in the scan they sit about one pixel (0.02 R) outside it.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0.39902,
+      -0.92083
+     ],
+     "b": [
+      -0.4165,
+      -0.70231
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.39902,
+      -0.66283
+     ],
+     "b": [
+      0.0335,
+      -0.56489
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.39902,
+      -0.40483
+     ],
+     "b": [
+      0.0335,
+      -0.30689
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.39902,
+      -0.92083
+     ],
+     "b": [
+      0.0335,
+      -0.52193
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.39902,
+      -0.66283
+     ],
+     "b": [
+      0.0335,
+      -0.26393
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.39902,
+      -0.40483
+     ],
+     "b": [
+      0.0335,
+      -0.00593
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Forehead and neck",
+   "note": "Forehead: one cut 15 degrees off upright (drawn as 15; measured 15.9), from the top ruling down to the nose. Neck: the back upright, a level foot line at +0.923 R and a left side leaning 6.6 degrees off upright (measured; 7.5 and a lean of 1 in 10 score the same within the guard, so it is not named).",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.49853,
+      -0.10863
+     ],
+     "b": [
+      -0.32127,
+      -0.77018
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.41765,
+      0.97239
+     ],
+     "b": [
+      -0.33587,
+      0.26103
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.57433,
+      0.92333
+     ],
+     "b": [
+      0.39902,
+      0.92333
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Nose, lips and chin: one pair of perpendicular directions",
+   "note": "Seven short rulings, four at 38.5 degrees and three square to them (measured; the edges are 3-14 scan pixels long, so the angle is good to about 4 degrees - 45 and 30 score a shade lower but inside the guard, 36.87 and 37.5 the same: the scan cannot name the angle). Their crossings make the nose block, the lips and the chin. Their places are measured; at this size a pixel is a quarter of the nose. A one-pixel nick above the nose (nostril) is left out.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.53968,
+      -0.19671
+     ],
+     "b": [
+      -0.46629,
+      -0.13833
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.38914,
+      0.03525
+     ],
+     "b": [
+      -0.59849,
+      -0.13128
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.4316,
+      0.29322
+     ],
+     "b": [
+      -0.5967,
+      0.16189
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.31011,
+      0.33507
+     ],
+     "b": [
+      -0.47758,
+      0.20185
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.60167,
+      -0.0777
+     ],
+     "b": [
+      -0.49234,
+      -0.21515
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.57675,
+      0.22153
+     ],
+     "b": [
+      -0.39197,
+      -0.01077
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.42483,
+      0.19998
+     ],
+     "b": [
+      -0.49423,
+      0.28724
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Eye and the letter line",
+   "note": "The eye is an upright oval, 0.158 x 0.200 R (measured: 11 x 14 scan pixels) at (-0.258, -0.421). Built the draughtsman's way from four tangent arcs of two circles: a small one (radius 0.0545 R) for top and bottom, centred on the upright axis, and one of twice that radius (0.1090 R) for the sides, centred on the level axis; each joint lies on the line through the two centres (tangent). The 1 : 2 ratio is a choice that fixes the oval from its two measured axes - the scan cannot test it. As a plain circle of the same area the eye scores 0.9573 against 0.96. The letters stand between two level lines, 0.716 and 0.893 R (cap height 0.177 R = 12 scan pixels); the O is two circles on nearly one centre.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      -0.258,
+      -0.467
+     ],
+     "r": 0.0545
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.258,
+      -0.376
+     ],
+     "r": 0.0545
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.288,
+      -0.4215
+     ],
+     "r": 0.109
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.228,
+      -0.4215
+     ],
+     "r": 0.109
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.258,
+      -0.467
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.288,
+      -0.4215
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.258,
+      -0.376
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.228,
+      -0.4215
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.4,
+      0.716
+     ],
+     "b": [
+      0.1,
+      0.716
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.4,
+      0.893
+     ],
+     "b": [
+      0.1,
+      0.893
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.148,
+      0.807
+     ],
+     "r": 0.087
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.148,
+      0.807
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.15,
+      0.803
+     ],
+     "r": 0.033
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.15,
+      0.803
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Head and neck: one closed path of straight cuts",
+   "note": "17 straight edges, every corner the crossing of two ruled lines: from the top tip down the three spikes, down the back upright, along the foot, up the leaning side of the neck, jaw, chin, lips, nose, forehead and back along the top ruling. No traced point is left.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.39902,
+        -0.92083
+       ],
+       "b": [
+        0.08567,
+        -0.57887
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.08567,
+        -0.57887
+       ],
+       "b": [
+        0.39902,
+        -0.66283
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.39902,
+        -0.66283
+       ],
+       "b": [
+        0.08567,
+        -0.32087
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.08567,
+        -0.32087
+       ],
+       "b": [
+        0.39902,
+        -0.40483
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.39902,
+        -0.40483
+       ],
+       "b": [
+        0.0835,
+        -0.0605
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0835,
+        -0.0605
+       ],
+       "b": [
+        0.0835,
+        0.92333
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0835,
+        0.92333
+       ],
+       "b": [
+        -0.41201,
+        0.92333
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.41201,
+        0.92333
+       ],
+       "b": [
+        -0.34151,
+        0.31009
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.34151,
+        0.31009
+       ],
+       "b": [
+        -0.44618,
+        0.22683
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.44618,
+        0.22683
+       ],
+       "b": [
+        -0.47288,
+        0.26039
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.47288,
+        0.26039
+       ],
+       "b": [
+        -0.55543,
+        0.19472
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.55543,
+        0.19472
+       ],
+       "b": [
+        -0.41329,
+        0.01603
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.41329,
+        0.01603
+       ],
+       "b": [
+        -0.57433,
+        -0.11206
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.57433,
+        -0.11206
+       ],
+       "b": [
+        -0.51967,
+        -0.18079
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.51967,
+        -0.18079
+       ],
+       "b": [
+        -0.48631,
+        -0.15425
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.48631,
+        -0.15425
+       ],
+       "b": [
+        -0.33349,
+        -0.72455
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.33349,
+        -0.72455
+       ],
+       "b": [
+        0.39902,
+        -0.92083
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Eye",
+   "note": "The white oval, knocked out of the head: four arcs of the two guide circles, tangent at every joint.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.258,
+        -0.467
+       ],
+       "r": 0.0545,
+       "a0": -123.3985,
+       "a1": -56.6015
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.288,
+        -0.4215
+       ],
+       "r": 0.109,
+       "a0": -56.6015,
+       "a1": 56.6015
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.258,
+        -0.376
+       ],
+       "r": 0.0545,
+       "a0": 56.6015,
+       "a1": 123.3985
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.228,
+        -0.4215
+       ],
+       "r": 0.109,
+       "a0": 123.3985,
+       "a1": 236.6015
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "VOX, as simple strokes",
+   "note": "The letters are 12 scan pixels tall with strokes of 3: too small to construct. They are drawn schematically, sizes and places measured: V a notched wedge, O a white circle with a black one inside (the scan's O is an upright oval, 11 x 13 px), X two crossed bars with level ends. Their corners are rounded by the print; drawn sharp.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.367,
+        0.716
+       ],
+       "b": [
+        -0.325,
+        0.716
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.325,
+        0.716
+       ],
+       "b": [
+        -0.3,
+        0.775
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.3,
+        0.775
+       ],
+       "b": [
+        -0.277,
+        0.716
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.277,
+        0.716
+       ],
+       "b": [
+        -0.23,
+        0.716
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.23,
+        0.716
+       ],
+       "b": [
+        -0.284,
+        0.893
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.284,
+        0.893
+       ],
+       "b": [
+        -0.3,
+        0.893
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.3,
+        0.893
+       ],
+       "b": [
+        -0.367,
+        0.716
+       ]
+      }
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.148,
+      0.807
+     ],
+     "r": 0.087,
+     "fill": "paper"
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.15,
+      0.803
+     ],
+     "r": 0.033,
+     "fill": "ink"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.055,
+        0.716
+       ],
+       "b": [
+        -0.005,
+        0.716
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.005,
+        0.716
+       ],
+       "b": [
+        0.062,
+        0.893
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.062,
+        0.893
+       ],
+       "b": [
+        0.012,
+        0.893
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.012,
+        0.893
+       ],
+       "b": [
+        -0.055,
+        0.716
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.063,
+        0.716
+       ],
+       "b": [
+        0.013,
+        0.716
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.013,
+        0.716
+       ],
+       "b": [
+        -0.054,
+        0.893
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.054,
+        0.893
+       ],
+       "b": [
+        -0.004,
+        0.893
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.004,
+        0.893
+       ],
+       "b": [
+        0.063,
+        0.716
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "scale": 1.0,
+  "tilt": -1.64,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "iou": 0.96,
+  "edge_pct": 0.224,
+  "against": "scan (<id>.scan.png) at the stored pose: scale 1, tilt and centre measured once, not re-fitted per variant"
+ }
+}

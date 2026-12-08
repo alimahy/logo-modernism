@@ -1,0 +1,2007 @@
+{
+ "id": "p026-05",
+ "page": 26,
+ "pdf_image": "pages/p013.jpeg",
+ "crop": [
+  234,
+  501,
+  301,
+  564
+ ],
+ "index": 5,
+ "name": "DEGUSSA rhombus with sun and moon (Schulpig)",
+ "caption": "Designs from the 1920s by German logo pioneers Karl Schulpig (left), Johannes Molzahn (center) and Wilhelm Deffke (right)",
+ "family": "rhombus + circles, mirror unit; lettering traced",
+ "symmetry": 1,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "rebuilt": "fixer2 2026-12-06, DESIGN-RULES",
+  "rh_centre_in_scan": [
+   -0.0007,
+   -0.3706
+  ],
+  "pose": "1,0,-0.15,-81.53",
+  "half_long": 0.881,
+  "half_short": 0.6486,
+  "ratio": 1.3584,
+  "corner_miss": 0.0113,
+  "cap": 0.6318,
+  "base": 0.8909,
+  "shear_deg": 1.7,
+  "photo_pixel_R": 0.029,
+  "circle_A": 0.2662,
+  "ring_outer": 0.3001,
+  "disc": 0.157,
+  "moon_step": 0.0838,
+  "ray_step_deg": 25.714,
+  "ray_weight": 0.066,
+  "rays_measured": {
+   "blade": [
+    11.45,
+    0.515,
+    0.064
+   ],
+   "bar": [
+    36.0,
+    0.387,
+    0.062
+   ],
+   "bead": [
+    64.5,
+    0.374,
+    0.066
+   ],
+   "upright": [
+    86.6,
+    0.435,
+    0.036
+   ]
+  },
+  "variant": "drawn",
+  "before": {
+   "points": 318,
+   "iou": 0.9653,
+   "edge": 0.104
+  },
+  "scores": {
+   "free": {
+    "iou": 0.9504,
+    "edge_pct": 0.18,
+    "worst_move_photo_px": 0.0
+   },
+   "drawn": {
+    "iou": 0.9411,
+    "edge_pct": 0.242,
+    "worst_move_photo_px": 0.0
+   },
+   "drawn, moon radius free": {
+    "iou": 0.9446,
+    "edge_pct": 0.214,
+    "worst_move_photo_px": 0.0
+   },
+   "S1 quarters + eighths": {
+    "iou": 0.8983,
+    "edge_pct": 0.53,
+    "worst_move_photo_px": 1.02
+   },
+   "S2 thirds + sixths": {
+    "iou": 0.8605,
+    "edge_pct": 0.787,
+    "worst_move_photo_px": 1.73
+   },
+   "S4 root-2": {
+    "iou": 0.9183,
+    "edge_pct": 0.39,
+    "worst_move_photo_px": 1.33
+   },
+   "S5 root-3": {
+    "iou": 0.9174,
+    "edge_pct": 0.391,
+    "worst_move_photo_px": 1.61
+   },
+   "S6 golden": {
+    "iou": 0.9216,
+    "edge_pct": 0.367,
+    "worst_move_photo_px": 1.18
+   },
+   "S7 sevenths (control)": {
+    "iou": 0.9045,
+    "edge_pct": 0.46,
+    "worst_move_photo_px": 1.41
+   },
+   "arcfit.py free, tol 6.4 frame px = 1 photo px (whole mark, letters included; 18 arcs + 76 lines)": {
+    "iou": 0.9479,
+    "edge_pct": 0.208,
+    "worst_move_photo_px": 0.0
+   }
+  },
+  "passed_guard": true
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Frame: the rhombus on its two diagonals",
+   "note": "The frame is the rhombus itself: half the long diagonal 0.881 R, half the short one b = 0.649 R (both measured; ratio 1.358, side angle 36.4 degrees - nearest simple ratio 4 : 3 = 1.333, which this scan cannot tell from 1.376 or 1.4, and the ratio rests on a stretch correction borrowed from another mark). The two diagonals are its centre lines; the long one is the mirror axis of everything inside. System chosen: NO proportional system - a construction instead: one circle shared by sun and moon, the moon as that circle stepped sideways, eight rays on seven equal steps, one ray weight, mirror across the long diagonal; the radii themselves stay measured. Scores against the scan (IoU / edge % R, fixed pose): old traced outline 0.965 / 0.10; a free arc-and-line fit at one photo pixel (tools/arcfit.py) 0.948 / 0.21; this model with every number free 0.950 / 0.18; the same with only the moon's outer radius left free 0.945 / 0.21; this drawing 0.941 / 0.24 (inside the guard). Tried on top of it, seven lengths snapped to fractions of b: quarters + eighths 0.898 / 0.53 (worst move 1.0 photo px); thirds + sixths 0.861 / 0.79 (worst move 1.7 photo px); root-2 0.918 / 0.39 (worst move 1.3 photo px); root-3 0.917 / 0.39 (worst move 1.6 photo px); golden 0.922 / 0.37 (worst move 1.2 photo px); sevenths (control) 0.904 / 0.46 (worst move 1.4 photo px). The control built on sevenths scores like the others, and every system moves each length by less than about one photo pixel, so the scan cannot tell them apart: none is claimed. (A module was not tried: frame / thinnest stroke is 37, over 12.)",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.931,
+      0.0
+     ],
+     "b": [
+      0.931,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      -0.6986
+     ],
+     "b": [
+      0.0,
+      0.6986
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.88103,
+      0.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      -0.64856
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.88103,
+      0.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      0.64856
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.881,
+      0.0
+     ],
+     "b": [
+      0.0,
+      -0.6486
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      -0.6486
+     ],
+     "b": [
+      0.881,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.881,
+      0.0
+     ],
+     "b": [
+      0.0,
+      0.6486
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      0.6486
+     ],
+     "b": [
+      -0.881,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Three circles on the centre",
+   "note": "Compass on the rhombus centre. Circle A, radius 0.266 R (measured from the scan: 0.267 on the sun side, 0.265 on the moon side - one circle serves both: rule, shared centre). Outside it the ring's outer circle, 0.300 R; inside it the half-disc's circle, 0.157 R (both measured). As parts of b they are 0.24, 0.41 and 0.46: no ratio is claimed - one photo pixel is 0.045 of b.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      0.0
+     ],
+     "r": 0.157
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      0.0
+     ],
+     "r": 0.26623
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      0.0
+     ],
+     "r": 0.30014
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Moon: circle A stepped along the long diagonal",
+   "note": "The same compass opening (0.266 R), its point moved 0.084 R to the right along the long diagonal. Where the two circles cross are the horns of the moon. Measured on its own, the outer edge is a circle of 0.257 R centred 0.091 R to the right: the same size within half a photo pixel, so it is drawn as the same circle. The step is measured from the crescent's breadth (0.084 R, about a third of the radius; the scan cannot tell a third from 0.3 or 0.35).",
+   "items": [
+    {
+     "t": "dot",
+     "c": [
+      0.08377,
+      0.0
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.08377,
+      0.0
+     ],
+     "r": 0.26623
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.04189,
+      -0.26291
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.04189,
+      0.26291
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Ray axes: seven equal steps over the half circle",
+   "note": "Eight rays, so seven gaps: the left half circle is stepped into seven equal parts with dividers (180/7 = 25.71 degrees; sevenths have no exact ruler-and-compass construction - dividers by trial is how a draughtsman does it). The upright rays sit on the short diagonal and show only their left half. Measured axes: 11.45, 36.0, 64.5 degrees above the horizontal; the equal steps give 12.9, 38.6, 64.3 - at most 2.6 degrees = 0.017 R off (0.6 photo px). Controls: steps of 30 degrees miss by up to 11 degrees, steps of 22.5 by up to 11.3. So: drawn as seven equal steps; the upper quarter is drawn, then mirrored.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.29261,
+      -0.06679
+     ],
+     "b": [
+      -0.53134,
+      -0.12127
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.23466,
+      -0.18713
+     ],
+     "b": [
+      -0.32602,
+      -0.26
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.13022,
+      -0.27041
+     ],
+     "b": [
+      -0.17188,
+      -0.35691
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0,
+      -0.30014
+     ],
+     "b": [
+      -0.0,
+      -0.465
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.29261,
+      0.06679
+     ],
+     "b": [
+      -0.53134,
+      0.12127
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.23466,
+      0.18713
+     ],
+     "b": [
+      -0.32602,
+      0.26
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.13022,
+      0.27041
+     ],
+     "b": [
+      -0.17188,
+      0.35691
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0,
+      0.30014
+     ],
+     "b": [
+      -0.0,
+      0.465
+     ]
+    }
+   ],
+   "unit": 4,
+   "repeat": {
+    "mirror": 0
+   }
+  },
+  {
+   "role": "grid",
+   "label": "Ray kit: bead circle and blade edges",
+   "note": "One ray weight, 0.066 R (measured breadths 0.062, 0.066 and twice 0.036 R: two photo pixels, so one weight is drawn). Bead: a circle of that diameter, tangent to the ring's outer circle on its axis (rule: centre 0.333 R out = ring radius + bead radius). Blade: its two long edges are rays from the centre, 4.15 degrees either side of its axis (measured: the edges run at 7.3 and 15.6 degrees and point at the centre within half a degree). The dark slit along the long diagonal is what is left between the blade and its mirror image.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      -0.14454,
+      -0.30015
+     ],
+     "r": 0.033
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.14454,
+      -0.30015
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      0.0
+     ],
+     "b": [
+      -0.53872,
+      -0.0825
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      0.0
+     ],
+     "b": [
+      -0.52117,
+      -0.15941
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.14454,
+      0.30015
+     ],
+     "r": 0.033
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.14454,
+      0.30015
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      -0.0
+     ],
+     "b": [
+      -0.53872,
+      0.0825
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      -0.0
+     ],
+     "b": [
+      -0.52117,
+      0.15941
+     ]
+    }
+   ],
+   "unit": 4,
+   "repeat": {
+    "mirror": 0
+   }
+  },
+  {
+   "role": "grid",
+   "label": "Lettering band",
+   "note": "Two horizontals for the name, measured from the scan: cap line 0.632 R and base line 0.891 R below the long diagonal, a band 0.259 R high (about seven photo pixels), starting -0.017 R from the rhombus's lower corner.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.881,
+      0.6318
+     ],
+     "b": [
+      0.881,
+      0.6318
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.881,
+      0.8909
+     ],
+     "b": [
+      0.881,
+      0.8909
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Rhombus",
+   "note": "Solid, ruled through the four marks on the diagonals. The sides fitted to the scan one by one meet within 0.011 R of these corners.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.88103,
+        0.0
+       ],
+       "b": [
+        0.0,
+        -0.64856
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        -0.64856
+       ],
+       "b": [
+        0.88103,
+        0.0
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.88103,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.64856
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        0.64856
+       ],
+       "b": [
+        -0.88103,
+        0.0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Sun: upper half, then mirrored",
+   "note": "White on the rhombus, left of the short diagonal. Quarter ring between circle A and the 0.300 circle; quarter disc of 0.157 R; then four rays on the stepped axes: the half upright ray against the short diagonal (to 0.435 R), a bead, a straight bar (to 0.387 R) and the blade - a narrow sector cut off obliquely, its lower edge running to 0.515 R, its upper to 0.458 R. Ray lengths are measured. The rays are one to two photo pixels across: bead, bar and sector are the simplest shapes that agree with the scan, not a reading of their exact outline. The whole upper half is then flipped across the long diagonal.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 0.30014,
+       "a0": 179.2364,
+       "a1": 270.0
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        -0.30014
+       ],
+       "b": [
+        0.0,
+        -0.26623
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 0.26623,
+       "a0": -90.0,
+       "a1": -180.8609,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.2662,
+        0.004
+       ],
+       "b": [
+        -0.30011,
+        0.004
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 0.157,
+       "a0": 178.5401,
+       "a1": 270.0
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        -0.157
+       ],
+       "b": [
+        0.0,
+        0.004
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        0.004
+       ],
+       "b": [
+        -0.15695,
+        0.004
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.033,
+        -0.28814
+       ],
+       "b": [
+        -0.033,
+        -0.435
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.033,
+        -0.435
+       ],
+       "b": [
+        0.0,
+        -0.435
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        -0.435
+       ],
+       "b": [
+        0.0,
+        -0.28814
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        -0.28814
+       ],
+       "b": [
+        -0.033,
+        -0.28814
+       ]
+      }
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.14454,
+      -0.30015
+     ],
+     "r": 0.033,
+     "fill": "paper"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.2047,
+        -0.20545
+       ],
+       "b": [
+        -0.28199,
+        -0.26709
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.28199,
+        -0.26709
+       ],
+       "b": [
+        -0.32314,
+        -0.21549
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.32314,
+        -0.21549
+       ],
+       "b": [
+        -0.24585,
+        -0.15385
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.24585,
+        -0.15385
+       ],
+       "b": [
+        -0.2047,
+        -0.20545
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.28482,
+        -0.04362
+       ],
+       "b": [
+        -0.50906,
+        -0.07796
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.50906,
+        -0.07796
+       ],
+       "b": [
+        -0.43797,
+        -0.13396
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.43797,
+        -0.13396
+       ],
+       "b": [
+        -0.27554,
+        -0.08428
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.27554,
+        -0.08428
+       ],
+       "b": [
+        -0.28482,
+        -0.04362
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        -0.0
+       ],
+       "r": 0.30014,
+       "a0": -179.2364,
+       "a1": -270.0,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        0.30014
+       ],
+       "b": [
+        0.0,
+        0.26623
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        -0.0
+       ],
+       "r": 0.26623,
+       "a0": 90.0,
+       "a1": 180.8609
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.2662,
+        -0.004
+       ],
+       "b": [
+        -0.30011,
+        -0.004
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        -0.0
+       ],
+       "r": 0.157,
+       "a0": -178.5401,
+       "a1": -270.0,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        0.157
+       ],
+       "b": [
+        0.0,
+        -0.004
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        -0.004
+       ],
+       "b": [
+        -0.15695,
+        -0.004
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.033,
+        0.28814
+       ],
+       "b": [
+        -0.033,
+        0.435
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.033,
+        0.435
+       ],
+       "b": [
+        0.0,
+        0.435
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        0.435
+       ],
+       "b": [
+        0.0,
+        0.28814
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        0.28814
+       ],
+       "b": [
+        -0.033,
+        0.28814
+       ]
+      }
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.14454,
+      0.30015
+     ],
+     "r": 0.033,
+     "fill": "paper"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.2047,
+        0.20545
+       ],
+       "b": [
+        -0.28199,
+        0.26709
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.28199,
+        0.26709
+       ],
+       "b": [
+        -0.32314,
+        0.21549
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.32314,
+        0.21549
+       ],
+       "b": [
+        -0.24585,
+        0.15385
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.24585,
+        0.15385
+       ],
+       "b": [
+        -0.2047,
+        0.20545
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.28482,
+        0.04362
+       ],
+       "b": [
+        -0.50906,
+        0.07796
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.50906,
+        0.07796
+       ],
+       "b": [
+        -0.43797,
+        0.13396
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.43797,
+        0.13396
+       ],
+       "b": [
+        -0.27554,
+        0.08428
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.27554,
+        0.08428
+       ],
+       "b": [
+        -0.28482,
+        0.04362
+       ]
+      }
+     ]
+    }
+   ],
+   "unit": 6,
+   "repeat": {
+    "mirror": 0
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Moon: upper half, then mirrored",
+   "note": "White, right of the short diagonal: the sickle between circle A and its stepped copy, from the horn down to the long diagonal; then flipped. Two arcs, the horn is their computed crossing.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 0.26623,
+       "a0": 0.8609,
+       "a1": -80.9478,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.08377,
+        0.0
+       ],
+       "r": 0.26623,
+       "a0": -99.0522,
+       "a1": 0.8609
+      },
+      {
+       "t": "line",
+       "a": [
+        0.34997,
+        0.004
+       ],
+       "b": [
+        0.2662,
+        0.004
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        -0.0
+       ],
+       "r": 0.26623,
+       "a0": -0.8609,
+       "a1": 80.9478
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.08377,
+        -0.0
+       ],
+       "r": 0.26623,
+       "a0": 99.0522,
+       "a1": -0.8609,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.34997,
+        -0.004
+       ],
+       "b": [
+        0.2662,
+        -0.004
+       ]
+      }
+     ]
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "mirror": 0
+   }
+  },
+  {
+   "role": "shape",
+   "label": "DEGUSSA",
+   "note": "The seven letters: outline TRACED from the scan, not constructed - they are about seven photo pixels high, too small to read their arcs. In the photo the U runs into the rhombus's lower corner; it is cut off at the cap line.",
+   "items": [
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.8682,
+       0.6318
+      ],
+      [
+       -0.8864,
+       0.6545
+      ],
+      [
+       -0.8909,
+       0.8591
+      ],
+      [
+       -0.8773,
+       0.8773
+      ],
+      [
+       -0.7591,
+       0.8727
+      ],
+      [
+       -0.7227,
+       0.85
+      ],
+      [
+       -0.6864,
+       0.8045
+      ],
+      [
+       -0.6773,
+       0.7545
+      ],
+      [
+       -0.6818,
+       0.7091
+      ],
+      [
+       -0.7182,
+       0.6636
+      ],
+      [
+       -0.7545,
+       0.6409
+      ],
+      [
+       -0.8045,
+       0.6318
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.5955,
+       0.6318
+      ],
+      [
+       -0.6136,
+       0.6409
+      ],
+      [
+       -0.6227,
+       0.6545
+      ],
+      [
+       -0.6182,
+       0.6955
+      ],
+      [
+       -0.6227,
+       0.8636
+      ],
+      [
+       -0.6045,
+       0.8818
+      ],
+      [
+       -0.5045,
+       0.8818
+      ],
+      [
+       -0.4864,
+       0.8727
+      ],
+      [
+       -0.4773,
+       0.8591
+      ],
+      [
+       -0.4818,
+       0.8273
+      ],
+      [
+       -0.4909,
+       0.8182
+      ],
+      [
+       -0.5364,
+       0.8182
+      ],
+      [
+       -0.55,
+       0.8045
+      ],
+      [
+       -0.55,
+       0.7955
+      ],
+      [
+       -0.5227,
+       0.7818
+      ],
+      [
+       -0.4909,
+       0.7818
+      ],
+      [
+       -0.4818,
+       0.7727
+      ],
+      [
+       -0.4818,
+       0.7409
+      ],
+      [
+       -0.4955,
+       0.7273
+      ],
+      [
+       -0.5318,
+       0.7273
+      ],
+      [
+       -0.55,
+       0.7136
+      ],
+      [
+       -0.5318,
+       0.6955
+      ],
+      [
+       -0.4864,
+       0.6955
+      ],
+      [
+       -0.4773,
+       0.6818
+      ],
+      [
+       -0.4773,
+       0.6545
+      ],
+      [
+       -0.4909,
+       0.6364
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.3227,
+       0.6273
+      ],
+      [
+       -0.3818,
+       0.6591
+      ],
+      [
+       -0.4136,
+       0.7
+      ],
+      [
+       -0.4227,
+       0.7227
+      ],
+      [
+       -0.4227,
+       0.8
+      ],
+      [
+       -0.4,
+       0.8409
+      ],
+      [
+       -0.35,
+       0.8818
+      ],
+      [
+       -0.3136,
+       0.8909
+      ],
+      [
+       -0.2727,
+       0.8909
+      ],
+      [
+       -0.2182,
+       0.8636
+      ],
+      [
+       -0.1909,
+       0.8318
+      ],
+      [
+       -0.1773,
+       0.8045
+      ],
+      [
+       -0.1727,
+       0.7545
+      ],
+      [
+       -0.1864,
+       0.7409
+      ],
+      [
+       -0.2864,
+       0.7364
+      ],
+      [
+       -0.3,
+       0.75
+      ],
+      [
+       -0.3,
+       0.7818
+      ],
+      [
+       -0.2682,
+       0.8091
+      ],
+      [
+       -0.2682,
+       0.8182
+      ],
+      [
+       -0.2773,
+       0.8273
+      ],
+      [
+       -0.3091,
+       0.8273
+      ],
+      [
+       -0.3455,
+       0.7909
+      ],
+      [
+       -0.35,
+       0.7409
+      ],
+      [
+       -0.3136,
+       0.6955
+      ],
+      [
+       -0.2864,
+       0.6909
+      ],
+      [
+       -0.2545,
+       0.7227
+      ],
+      [
+       -0.2318,
+       0.7273
+      ],
+      [
+       -0.2091,
+       0.7182
+      ],
+      [
+       -0.1909,
+       0.6909
+      ],
+      [
+       -0.1909,
+       0.6727
+      ],
+      [
+       -0.25,
+       0.6318
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.0494,
+       0.6198
+      ],
+      [
+       -0.0455,
+       0.6227
+      ],
+      [
+       -0.05,
+       0.6409
+      ],
+      [
+       -0.1,
+       0.6364
+      ],
+      [
+       -0.1091,
+       0.6455
+      ],
+      [
+       -0.1136,
+       0.6682
+      ],
+      [
+       -0.1091,
+       0.8318
+      ],
+      [
+       -0.0773,
+       0.8727
+      ],
+      [
+       -0.05,
+       0.8864
+      ],
+      [
+       0.0273,
+       0.8864
+      ],
+      [
+       0.0591,
+       0.8727
+      ],
+      [
+       0.0864,
+       0.8409
+      ],
+      [
+       0.1,
+       0.7955
+      ],
+      [
+       0.1,
+       0.6545
+      ],
+      [
+       0.0864,
+       0.6364
+      ],
+      [
+       0.0545,
+       0.6364
+      ],
+      [
+       0.0364,
+       0.65
+      ],
+      [
+       0.0273,
+       0.6682
+      ],
+      [
+       0.0273,
+       0.7773
+      ],
+      [
+       0.0182,
+       0.8091
+      ],
+      [
+       0.0,
+       0.8227
+      ],
+      [
+       -0.0227,
+       0.8227
+      ],
+      [
+       -0.0364,
+       0.8091
+      ],
+      [
+       -0.0409,
+       0.7955
+      ],
+      [
+       -0.0364,
+       0.6409
+      ],
+      [
+       0.0136,
+       0.6364
+      ],
+      [
+       0.0302,
+       0.6198
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.2636,
+       0.6273
+      ],
+      [
+       0.2318,
+       0.6318
+      ],
+      [
+       0.1955,
+       0.65
+      ],
+      [
+       0.1682,
+       0.6909
+      ],
+      [
+       0.1636,
+       0.7273
+      ],
+      [
+       0.1727,
+       0.7545
+      ],
+      [
+       0.2136,
+       0.7818
+      ],
+      [
+       0.25,
+       0.7909
+      ],
+      [
+       0.2636,
+       0.8045
+      ],
+      [
+       0.2636,
+       0.8136
+      ],
+      [
+       0.25,
+       0.8273
+      ],
+      [
+       0.2273,
+       0.8273
+      ],
+      [
+       0.2091,
+       0.8136
+      ],
+      [
+       0.1773,
+       0.8136
+      ],
+      [
+       0.1636,
+       0.8273
+      ],
+      [
+       0.1636,
+       0.8636
+      ],
+      [
+       0.1864,
+       0.8818
+      ],
+      [
+       0.2318,
+       0.8909
+      ],
+      [
+       0.2818,
+       0.8864
+      ],
+      [
+       0.3045,
+       0.8727
+      ],
+      [
+       0.3364,
+       0.8318
+      ],
+      [
+       0.3318,
+       0.7636
+      ],
+      [
+       0.3091,
+       0.7409
+      ],
+      [
+       0.2682,
+       0.7318
+      ],
+      [
+       0.25,
+       0.7136
+      ],
+      [
+       0.2591,
+       0.6955
+      ],
+      [
+       0.3045,
+       0.7
+      ],
+      [
+       0.3227,
+       0.6773
+      ],
+      [
+       0.3227,
+       0.6591
+      ],
+      [
+       0.3091,
+       0.6409
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.5091,
+       0.6318
+      ],
+      [
+       0.4682,
+       0.6318
+      ],
+      [
+       0.4364,
+       0.6455
+      ],
+      [
+       0.4,
+       0.6909
+      ],
+      [
+       0.4,
+       0.75
+      ],
+      [
+       0.4455,
+       0.7864
+      ],
+      [
+       0.4818,
+       0.7909
+      ],
+      [
+       0.4955,
+       0.8091
+      ],
+      [
+       0.4727,
+       0.8318
+      ],
+      [
+       0.4364,
+       0.8136
+      ],
+      [
+       0.4091,
+       0.8136
+      ],
+      [
+       0.4,
+       0.8227
+      ],
+      [
+       0.3955,
+       0.8682
+      ],
+      [
+       0.4409,
+       0.8909
+      ],
+      [
+       0.4773,
+       0.8955
+      ],
+      [
+       0.5409,
+       0.8727
+      ],
+      [
+       0.5727,
+       0.8227
+      ],
+      [
+       0.5682,
+       0.7727
+      ],
+      [
+       0.5591,
+       0.7591
+      ],
+      [
+       0.5227,
+       0.7364
+      ],
+      [
+       0.4909,
+       0.7273
+      ],
+      [
+       0.4773,
+       0.7091
+      ],
+      [
+       0.4864,
+       0.6955
+      ],
+      [
+       0.5409,
+       0.7
+      ],
+      [
+       0.5545,
+       0.6727
+      ],
+      [
+       0.55,
+       0.65
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.7091,
+       0.6455
+      ],
+      [
+       0.6909,
+       0.6636
+      ],
+      [
+       0.6818,
+       0.7045
+      ],
+      [
+       0.6364,
+       0.8
+      ],
+      [
+       0.6182,
+       0.85
+      ],
+      [
+       0.6182,
+       0.8773
+      ],
+      [
+       0.6318,
+       0.8909
+      ],
+      [
+       0.6591,
+       0.8909
+      ],
+      [
+       0.6864,
+       0.8727
+      ],
+      [
+       0.7045,
+       0.8455
+      ],
+      [
+       0.7182,
+       0.8409
+      ],
+      [
+       0.7682,
+       0.8455
+      ],
+      [
+       0.8,
+       0.8864
+      ],
+      [
+       0.8136,
+       0.8909
+      ],
+      [
+       0.85,
+       0.8864
+      ],
+      [
+       0.8591,
+       0.8591
+      ],
+      [
+       0.7818,
+       0.6545
+      ],
+      [
+       0.7636,
+       0.6409
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.8045,
+       0.6955
+      ],
+      [
+       -0.7773,
+       0.7045
+      ],
+      [
+       -0.7545,
+       0.7273
+      ],
+      [
+       -0.75,
+       0.7409
+      ],
+      [
+       -0.75,
+       0.7636
+      ],
+      [
+       -0.7636,
+       0.7909
+      ],
+      [
+       -0.7909,
+       0.8136
+      ],
+      [
+       -0.8091,
+       0.8136
+      ],
+      [
+       -0.8227,
+       0.8
+      ],
+      [
+       -0.8227,
+       0.7682
+      ],
+      [
+       -0.8182,
+       0.7636
+      ],
+      [
+       -0.8227,
+       0.7182
+      ],
+      [
+       -0.8182,
+       0.7045
+      ]
+     ],
+     "fill": "paper"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.7409,
+       0.7409
+      ],
+      [
+       0.7545,
+       0.7545
+      ],
+      [
+       0.7545,
+       0.7773
+      ],
+      [
+       0.7364,
+       0.7909
+      ],
+      [
+       0.7227,
+       0.7818
+      ],
+      [
+       0.7182,
+       0.7682
+      ],
+      [
+       0.7227,
+       0.7545
+      ]
+     ],
+     "fill": "paper"
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "scale": 1.0,
+  "tilt": 0.0,
+  "shift": [
+   -0.1,
+   -81.5
+  ],
+  "iou": 0.9411,
+  "edge_pct": 0.242,
+  "against": "the levelled scan, fixed pose (spec centred on the rhombus centre); lettering is traced so its share of the score is circular"
+ }
+}

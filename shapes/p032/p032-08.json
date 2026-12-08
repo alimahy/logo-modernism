@@ -1,0 +1,856 @@
+{
+ "id": "p032-08",
+ "page": 32,
+ "pdf_image": "pages/p016.jpeg",
+ "crop": [
+  294,
+  143,
+  347,
+  200
+ ],
+ "index": 8,
+ "name": "Holzäpfel H, 4 x 4 modules",
+ "caption": "Karl Gerstner's 1960 modular logo system for the German furniture manufacturer Holzäpfel",
+ "family": "modular H (Gerstner)",
+ "symmetry": 2,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "module_R": 0.3,
+  "cols": 4,
+  "rows": 4,
+  "width_modules": 4,
+  "height_modules": 4,
+  "weight_modules": 0.27,
+  "hairline_modules": 0.076,
+  "slit_modules": 0.076,
+  "stub_modules": 1.25,
+  "crossbar_modules": 1.5,
+  "piece_modules": 1.27,
+  "stub_read_modules": 1.27,
+  "changes_along_row": "width +1 module per step (2,3,4,5,6); top/bottom pieces +0.5 module each; weight, hairline, slit, stubs constant",
+  "changes_down_page": "height +1 module per row (3,4,5,6); stubs +0.25 module, crossbar +0.5 module; widths and weights constant",
+  "scan_note": "outer frame and centre given by tools/builderD_rectify.py (corner warp); verifier checks the inside only"
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Module frame",
+   "note": "A frame four modules wide and four modules high, ruled in square modules, with both axes and the centre marked. This is column 3 of 5 in row 2 of 4. Along the row only the width changes, one module per step (2, 3, 4, 5, 6); down the page only the height changes, one module per row (3, 4, 5, 6). Measured from the scan: the frame is 4 x 4 modules of one size within the bend of the page (the module reads 9.5 to 10.6 px across all twenty marks).",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.6,
+      -0.66
+     ],
+     "b": [
+      -0.6,
+      0.66
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.3,
+      -0.66
+     ],
+     "b": [
+      -0.3,
+      0.66
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      -0.66
+     ],
+     "b": [
+      0.0,
+      0.66
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.3,
+      -0.66
+     ],
+     "b": [
+      0.3,
+      0.66
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.6,
+      -0.66
+     ],
+     "b": [
+      0.6,
+      0.66
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.66,
+      -0.6
+     ],
+     "b": [
+      0.66,
+      -0.6
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.66,
+      -0.3
+     ],
+     "b": [
+      0.66,
+      -0.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.66,
+      0.0
+     ],
+     "b": [
+      0.66,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.66,
+      0.3
+     ],
+     "b": [
+      0.66,
+      0.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.66,
+      0.6
+     ],
+     "b": [
+      0.66,
+      0.6
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -0.7
+     ],
+     "b": [
+      0,
+      0.7
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.7,
+      0
+     ],
+     "b": [
+      0.7,
+      0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Bar weight",
+   "note": "One weight for every bar, measured from the scan: 0.27 module (0.26 by the amount of ink, 0.28 at half level; a quarter module is close, but at 1 px = 0.1 module the photo cannot settle it). It is stepped in from the left side and from the top of the frame; the half turn about the centre gives the right side and the bottom. The weight is the same in all twenty marks.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.519,
+      -0.64
+     ],
+     "b": [
+      -0.519,
+      -0.56
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.519,
+      -0.66
+     ],
+     "b": [
+      -0.519,
+      0.66
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.66,
+      -0.519
+     ],
+     "b": [
+      0.66,
+      -0.519
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.519,
+      0.64
+     ],
+     "b": [
+      0.519,
+      0.56
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.519,
+      0.66
+     ],
+     "b": [
+      0.519,
+      -0.66
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.66,
+      0.519
+     ],
+     "b": [
+      -0.66,
+      0.519
+     ]
+    }
+   ],
+   "unit": 3,
+   "repeat": {
+    "n": 2
+   }
+  },
+  {
+   "role": "grid",
+   "label": "Hairlines and centre slit",
+   "note": "The bars do not touch: a hairline separates them, and the same hairline is the slit on the axis. In the two-module marks a side bar, a square dot and a stub (three weights) with two and a half hairlines fill exactly one module; the hairline is drawn from that packing: (module - 3 weights) / 2.5 = 0.08 module (drawn as; at 1 px = 0.1 module the scan only shows that it is there). Half a hairline either side of the axis, then one weight, then a hairline: the edges of the stubs and the inner ends of the top and bottom pieces. One hairline inside each side bar: their outer ends.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.0114,
+      -0.63
+     ],
+     "b": [
+      -0.0114,
+      -0.175
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0114,
+      -0.63
+     ],
+     "b": [
+      0.0114,
+      -0.175
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0924,
+      -0.63
+     ],
+     "b": [
+      -0.0924,
+      -0.175
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0924,
+      -0.63
+     ],
+     "b": [
+      0.0924,
+      -0.175
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.1152,
+      -0.63
+     ],
+     "b": [
+      -0.1152,
+      -0.175
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.1152,
+      -0.63
+     ],
+     "b": [
+      0.1152,
+      -0.175
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.4962,
+      -0.65
+     ],
+     "b": [
+      -0.4962,
+      -0.55
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.4962,
+      -0.65
+     ],
+     "b": [
+      0.4962,
+      -0.55
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0114,
+      0.63
+     ],
+     "b": [
+      0.0114,
+      0.175
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0114,
+      0.63
+     ],
+     "b": [
+      -0.0114,
+      0.175
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0924,
+      0.63
+     ],
+     "b": [
+      0.0924,
+      0.175
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0924,
+      0.63
+     ],
+     "b": [
+      -0.0924,
+      0.175
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.1152,
+      0.63
+     ],
+     "b": [
+      0.1152,
+      0.175
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.1152,
+      0.63
+     ],
+     "b": [
+      -0.1152,
+      0.175
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.4962,
+      0.65
+     ],
+     "b": [
+      0.4962,
+      0.55
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.4962,
+      0.65
+     ],
+     "b": [
+      -0.4962,
+      0.55
+     ]
+    }
+   ],
+   "unit": 8,
+   "repeat": {
+    "n": 2
+   }
+  },
+  {
+   "role": "grid",
+   "label": "Stub length",
+   "note": "The module is quartered on the axis. The stubs end 5 quarter modules from the top of the frame (and, turned half a turn, from the bottom): drawn as (rows + 1) / 4 module = 1.25; measured from the scan: 1.27 module in this row. The stubs grow a quarter module per row (0.98, 1.27, 1.48, 1.78), so the white crossbar of the H is 1.5 modules high here.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.02,
+      -0.525
+     ],
+     "b": [
+      0.02,
+      -0.525
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.02,
+      -0.45
+     ],
+     "b": [
+      0.02,
+      -0.45
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.02,
+      -0.375
+     ],
+     "b": [
+      0.02,
+      -0.375
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.02,
+      -0.3
+     ],
+     "b": [
+      0.02,
+      -0.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.02,
+      -0.225
+     ],
+     "b": [
+      0.02,
+      -0.225
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.1652,
+      -0.225
+     ],
+     "b": [
+      0.1652,
+      -0.225
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.02,
+      0.525
+     ],
+     "b": [
+      -0.02,
+      0.525
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.02,
+      0.45
+     ],
+     "b": [
+      -0.02,
+      0.45
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.02,
+      0.375
+     ],
+     "b": [
+      -0.02,
+      0.375
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.02,
+      0.3
+     ],
+     "b": [
+      -0.02,
+      0.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.02,
+      0.225
+     ],
+     "b": [
+      -0.02,
+      0.225
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.1652,
+      0.225
+     ],
+     "b": [
+      -0.1652,
+      0.225
+     ]
+    }
+   ],
+   "unit": 6,
+   "repeat": {
+    "n": 2
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Side bars",
+   "note": "The full height of the frame, one weight wide. The right bar is the left one turned half a turn about the centre.",
+   "items": [
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.6,
+       -0.6
+      ],
+      [
+       -0.519,
+       -0.6
+      ],
+      [
+       -0.519,
+       0.6
+      ],
+      [
+       -0.6,
+       0.6
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.6,
+       0.6
+      ],
+      [
+       0.519,
+       0.6
+      ],
+      [
+       0.519,
+       -0.6
+      ],
+      [
+       0.6,
+       -0.6
+      ]
+     ],
+     "fill": "ink"
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "n": 2
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Top and bottom pieces",
+   "note": "Between the hairline inside the side bar and the hairline outside the stub: 1.27 module long, one weight high. This is the only part that gets longer along the row, one half module per side for every module of width. The bottom pair is the top pair turned half a turn.",
+   "items": [
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.4962,
+       -0.6
+      ],
+      [
+       -0.1152,
+       -0.6
+      ],
+      [
+       -0.1152,
+       -0.519
+      ],
+      [
+       -0.4962,
+       -0.519
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.1152,
+       -0.6
+      ],
+      [
+       0.4962,
+       -0.6
+      ],
+      [
+       0.4962,
+       -0.519
+      ],
+      [
+       0.1152,
+       -0.519
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.4962,
+       0.6
+      ],
+      [
+       0.1152,
+       0.6
+      ],
+      [
+       0.1152,
+       0.519
+      ],
+      [
+       0.4962,
+       0.519
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.1152,
+       0.6
+      ],
+      [
+       -0.4962,
+       0.6
+      ],
+      [
+       -0.4962,
+       0.519
+      ],
+      [
+       -0.1152,
+       0.519
+      ]
+     ],
+     "fill": "ink"
+    }
+   ],
+   "unit": 2,
+   "repeat": {
+    "n": 2
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Centre stubs",
+   "note": "Two stubs hang from the top either side of the slit, 1.25 module long; turned half a turn they stand on the bottom. What is left white between the bars is the H.",
+   "items": [
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.0924,
+       -0.6
+      ],
+      [
+       -0.0114,
+       -0.6
+      ],
+      [
+       -0.0114,
+       -0.225
+      ],
+      [
+       -0.0924,
+       -0.225
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.0114,
+       -0.6
+      ],
+      [
+       0.0924,
+       -0.6
+      ],
+      [
+       0.0924,
+       -0.225
+      ],
+      [
+       0.0114,
+       -0.225
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.0924,
+       0.6
+      ],
+      [
+       0.0114,
+       0.6
+      ],
+      [
+       0.0114,
+       0.225
+      ],
+      [
+       0.0924,
+       0.225
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.0114,
+       0.6
+      ],
+      [
+       -0.0924,
+       0.6
+      ],
+      [
+       -0.0924,
+       0.225
+      ],
+      [
+       -0.0114,
+       0.225
+      ]
+     ],
+     "fill": "ink"
+    }
+   ],
+   "unit": 2,
+   "repeat": {
+    "n": 2
+   }
+  }
+ ],
+ "fit": {
+  "scale": 1.01,
+  "tilt": 0.0,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "iou": 0.8942,
+  "edge_pct": 0.294
+ }
+}

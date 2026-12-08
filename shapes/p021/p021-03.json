@@ -1,0 +1,567 @@
+{
+ "id": "p021-03",
+ "page": 21,
+ "pdf_image": "pages/p010.jpeg",
+ "crop": [
+  732,
+  72,
+  824,
+  155
+ ],
+ "index": 3,
+ "name": "Three notched petals (katabami-style)",
+ "caption": "Example of Japanese mon — family crests dating back to the 12th century",
+ "family": "circles",
+ "symmetry": 3,
+ "style": {
+  "stroke": 0.018,
+  "fill": false
+ },
+ "status": "confirmed",
+ "params": {
+  "dp": 0.529,
+  "rn": 0.3,
+  "rc_k": 1.0,
+  "sw": 0.018,
+  "dn_fit": 1.06,
+  "rn_fit": 0.293,
+  "petal_radius": 0.471,
+  "centre_radius": 0.3739,
+  "notch_centre": 1.058
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Guide circle and axis",
+   "note": "R = 1, its centre marked, with a vertical through the centre.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -1
+     ],
+     "b": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Three directions",
+   "note": "Step the radius round the guide circle from the top (six steps) and keep every second mark: three directions 120° apart.",
+   "items": [
+    {
+     "t": "arc",
+     "c": [
+      0.0,
+      -1.0
+     ],
+     "r": 1,
+     "a0": 23,
+     "a1": 37
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.86603,
+      -0.5
+     ],
+     "r": 1,
+     "a0": 83,
+     "a1": 97
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.86603,
+      0.5
+     ],
+     "r": 1,
+     "a0": 143,
+     "a1": 157
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.0,
+      1.0
+     ],
+     "r": 1,
+     "a0": 203,
+     "a1": 217
+    },
+    {
+     "t": "arc",
+     "c": [
+      -0.86603,
+      0.5
+     ],
+     "r": 1,
+     "a0": 263,
+     "a1": 277
+    },
+    {
+     "t": "arc",
+     "c": [
+      -0.86603,
+      -0.5
+     ],
+     "r": 1,
+     "a0": 323,
+     "a1": 337
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0.0,
+      -1.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0.86603,
+      0.5
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      -0.86603,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Petal centres",
+   "note": "Measured from the scan: 0.529 R from the middle (1/2 R tested, worse). Mark it on the axis; a circle through the mark cuts the other two directions.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 0.529
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      -0.529
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.45813,
+      0.2645
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.45813,
+      0.2645
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Petal circles",
+   "note": "Open the compass from a petal centre to the guide circle along its direction, 1 − 0.529 = 0.471 R, so each petal circle touches the guide.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      -0.529
+     ],
+     "r": 0.471
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.45813,
+      0.2645
+     ],
+     "r": 0.471
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.45813,
+      0.2645
+     ],
+     "r": 0.471
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "n": 3
+   }
+  },
+  {
+   "role": "grid",
+   "label": "Centre circle",
+   "note": "Neighbouring petal circles cross twice; the outer crossings lie 0.374 R from the middle and the centre circle runs through them.",
+   "items": [
+    {
+     "t": "dot",
+     "c": [
+      -0.32377,
+      -0.18693
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.32377,
+      -0.18693
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      0.37386
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 0.37386
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Notch centres",
+   "note": "Step the petal-centre opening once more along each direction: the notch centre is drawn as 2 × 0.529 = 1.058 R out, just beyond the guide (the scan cannot tell 1.058 from 1.06; it fixes only the gap between this centre and the notch radius).",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      -1.0
+     ],
+     "b": [
+      0.0,
+      -1.058
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      -1.058
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.86603,
+      0.5
+     ],
+     "b": [
+      0.91625,
+      0.529
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.91625,
+      0.529
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.86603,
+      0.5
+     ],
+     "b": [
+      -0.91625,
+      0.529
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.91625,
+      0.529
+     ]
+    }
+   ],
+   "unit": 2,
+   "repeat": {
+    "n": 3
+   }
+  },
+  {
+   "role": "grid",
+   "label": "Notch circles",
+   "note": "Radius drawn as 3/10 R (the scan cannot tell 3/10 from 0.293; 1/3 and 1/4 tested with this centre, worse). Where each notch circle crosses its petal circle are the two horn tips.",
+   "items": [
+    {
+     "t": "arc",
+     "c": [
+      0.0,
+      -1.058
+     ],
+     "r": 0.3,
+     "a0": -19.0062,
+     "a1": 199.0062
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.26539,
+      -0.91811
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.26539,
+      -0.91811
+     ]
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.91625,
+      0.529
+     ],
+     "r": 0.3,
+     "a0": 100.9938,
+     "a1": 319.0062
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.9278,
+      0.22922
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.66241,
+      0.68889
+     ]
+    },
+    {
+     "t": "arc",
+     "c": [
+      -0.91625,
+      0.529
+     ],
+     "r": 0.3,
+     "a0": 220.9938,
+     "a1": 439.0062
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.66241,
+      0.68889
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.9278,
+      0.22922
+     ]
+    }
+   ],
+   "unit": 3,
+   "repeat": {
+    "n": 3
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Centre circle",
+   "note": "The circle through the three crossings.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 0.37386
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Three petals",
+   "note": "Side, notch, side: one line per petal, starting and ending on the centre circle. One petal, turned three times.",
+   "items": [
+    {
+     "t": "path",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        -0.529
+       ],
+       "r": 0.471,
+       "a0": 133.426,
+       "a1": 235.7046
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        -1.058
+       ],
+       "r": 0.3,
+       "a0": 152.2064,
+       "a1": 27.7936,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        -0.529
+       ],
+       "r": 0.471,
+       "a0": -55.7046,
+       "a1": 46.574
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.45813,
+        0.2645
+       ],
+       "r": 0.471,
+       "a0": 253.426,
+       "a1": 355.7046
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.91625,
+        0.529
+       ],
+       "r": 0.3,
+       "a0": 272.2064,
+       "a1": 147.7936,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.45813,
+        0.2645
+       ],
+       "r": 0.471,
+       "a0": 64.2954,
+       "a1": 166.574
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.45813,
+        0.2645
+       ],
+       "r": 0.471,
+       "a0": 373.426,
+       "a1": 475.7046
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.91625,
+        0.529
+       ],
+       "r": 0.3,
+       "a0": 392.2064,
+       "a1": 267.7936,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.45813,
+        0.2645
+       ],
+       "r": 0.471,
+       "a0": 184.2954,
+       "a1": 286.574
+      }
+     ]
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "n": 3
+   }
+  }
+ ],
+ "fit": {
+  "scale": 1.012,
+  "tilt": -1.9,
+  "shift": [
+   -0.5,
+   -6.5
+  ],
+  "chamfer": 0.691,
+  "extra": 0.064,
+  "missed": 0.103
+ }
+}

@@ -1,0 +1,1361 @@
+{
+ "id": "p026-04",
+ "page": 26,
+ "pdf_image": "pages/p013.jpeg",
+ "crop": [
+  237,
+  403,
+  300,
+  470
+ ],
+ "index": 4,
+ "name": "Ring with figure group (Schulpig)",
+ "caption": "Designs from the 1920s by German logo pioneers Karl Schulpig (left), Johannes Molzahn (center) and Wilhelm Deffke (right)",
+ "family": "ring + figures as free lines and arcs",
+ "symmetry": 1,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "kind": "ring constructed; figures as free lines and arcs (DESIGN-RULES guard case)",
+  "arc_joints": {
+   "total": 52,
+   "tangent_within_3deg": 0,
+   "corners_over_30deg": 46
+  },
+  "photo_pixel_R": 0.035,
+  "ring_inner": 0.85403,
+  "centre_gap": 0.0017,
+  "outer_px_radius": 1.0019,
+  "move_R": 0.861,
+  "system": "none for the figures (free tangent arcs kept); ring measured; one repeat by translation",
+  "passed_guard": false,
+  "unit_repeat_within_guard": true,
+  "plumb_level_within_guard": true,
+  "edges_set_plumb_or_level": 30,
+  "ring_ratio_within_guard": [
+   "S4 root-2 0.8536",
+   "S6 golden 0.8541",
+   "S7 sevenths 6/7 (control)"
+  ],
+  "arcfit": {
+   "tol_frame_px": 3.85,
+   "used": "([(3.85, 8, 45)], [(3.85, 6, 45), (3.85, 8, 30), (3.85, 8, 45)])",
+   "coarse": "([(7.7, 8, 45)], [(7.7, 6, 45), (7.7, 8, 30), (7.7, 8, 45)])"
+  },
+  "scores": {
+   "free: three figures fitted separately, half a photo pixel": {
+    "iou": 0.9608,
+    "edge_pct": 0.171
+   },
+   "one outer figure used twice (moved 0.861 R), half a photo pixel": {
+    "iou": 0.9551,
+    "edge_pct": 0.212
+   },
+   "one outer figure used twice, edges set plumb and level": {
+    "iou": 0.9557,
+    "edge_pct": 0.212
+   },
+   "one outer figure used twice, a whole photo pixel": {
+    "iou": 0.9445,
+    "edge_pct": 0.296
+   },
+   "S1 eighths 7/8": {
+    "iou": 0.9106,
+    "edge_pct": 0.648
+   },
+   "S2 sixths 5/6": {
+    "iou": 0.933,
+    "edge_pct": 0.4
+   },
+   "S4 root-2 0.8536": {
+    "iou": 0.9558,
+    "edge_pct": 0.208
+   },
+   "S5 root-3 0.8660": {
+    "iou": 0.9305,
+    "edge_pct": 0.442
+   },
+   "S6 golden 0.8541": {
+    "iou": 0.955,
+    "edge_pct": 0.212
+   },
+   "S7 sevenths 6/7 (control)": {
+    "iou": 0.9491,
+    "edge_pct": 0.259
+   }
+  },
+  "before": "5 steps, 235 traced points; IoU 0.9787, edge 0.079",
+  "arcs": 33,
+  "lines": 54,
+  "traced_points_left": 0
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Circle and axes",
+   "note": "The outer edge of the ring, R = 1, with its centre and both centre lines. What is constructed here: the ring, and one repeat (step 3). The figures inside are NOT constructed: their strokes are 2-3 photo pixels wide (one pixel = 0.035 R), so their outline is a free fit of the fewest straight lines and arcs that follow the scan within half a photo pixel - no proportional system can be tested on them, and none is claimed. Scores (IoU / edge % R against the scan, fixed pose): three figures fitted separately 0.961 / 0.17 (32 arcs, 71 lines); one outer figure used twice 0.955 / 0.21 (33 arcs, 54 lines) - within the guard (IoU at most 0.01 lower, edge at most 0.15 higher), so this is drawn; with every straight edge that lies within 8 degrees of plumb or level SET plumb or level (30 edges; designer rule - the strokes of the print are upright, and a 2-pixel edge fixes its own angle no better than that) 0.956 / 0.21 - within the guard as well: drawn; the same fit at a whole photo pixel 0.945 / 0.30 (23 arcs, 50 lines) - the honest grain of the photo, at which the one-pixel light lines between the strokes start to close. The old traced outline (235 points) scored 0.979 / 0.08 against the scan it was traced from.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      0.0
+     ],
+     "r": 1.0
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      -1.0
+     ],
+     "b": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1.0,
+      0.0
+     ],
+     "b": [
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Ring weight",
+   "note": "The inner edge of the ring, measured: 0.854 R (least-squares circle; the two fitted centres lie 0.002 R apart, drawn on one centre). The ring is 0.146 R thick. Six systems offer a value for this ONE ratio, scored with the figures unchanged: S1 eighths 7/8 0.911 / 0.65; S2 sixths 5/6 0.933 / 0.40; S4 root-2 0.8536 0.956 / 0.21; S5 root-3 0.8660 0.930 / 0.44; S6 golden 0.8541 0.955 / 0.21; S7 sevenths 6/7 (control) 0.949 / 0.26. Within the guard of the measured ratio (0.955 / 0.21): S4 root-2 0.8536, S6 golden 0.8541, S7 sevenths 6/7. Root-2, golden and the sevenths control all land within a tenth of a pixel of the measured edge, so the scan cannot tell them apart and a single ratio proves nothing: the ring is drawn as measured.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      0.0
+     ],
+     "r": 0.85403
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "One figure, used twice",
+   "note": "Logic found: the right-hand figure is the left-hand figure moved 0.861 R to the right - moved, not mirrored (laid over each other, the two share 0.91 of their ink when moved and 0.79 when mirrored). So the outer figure is drawn once, in the left box (0.39 R wide, from 0.59 R above the centre to 0.82 R below), and the box is moved along the level line to its second place. The middle figure stands between them: its box is centred -0.001 R from the axis, the outer boxes -0.439 and +0.422 R; half the move is 0.430 R. The move measures 0.861 R; the ring's inner radius is 0.854 - 0.2 pixel apart, noted, not used.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.63427,
+      -0.59275
+     ],
+     "b": [
+      -0.24384,
+      -0.59275
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.24384,
+      -0.59275
+     ],
+     "b": [
+      -0.24384,
+      0.81603
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.24384,
+      0.81603
+     ],
+     "b": [
+      -0.63427,
+      0.81603
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.63427,
+      0.81603
+     ],
+     "b": [
+      -0.63427,
+      -0.59275
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.22673,
+      -0.59275
+     ],
+     "b": [
+      0.61716,
+      -0.59275
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.61716,
+      -0.59275
+     ],
+     "b": [
+      0.61716,
+      0.81603
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.61716,
+      0.81603
+     ],
+     "b": [
+      0.22673,
+      0.81603
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.22673,
+      0.81603
+     ],
+     "b": [
+      0.22673,
+      -0.59275
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.43905,
+      -0.63275
+     ],
+     "b": [
+      0.42195,
+      -0.63275
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.43905,
+      -0.63275
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.42195,
+      -0.63275
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Round parts of the figures",
+   "note": "The only round parts large enough to read: 4 arcs that turn more than 110 degrees, radii 0.088, 0.094, 0.147, 0.095 R (2.5, 2.7, 4.2, 2.7 photo pixels). They are the round heads of the upright strokes and the light channels round them; shown whole, with their centres. Their radii are fitted, 2-4 pixels each, so no ratio between them is read. Every other curve of the outline is a short fitted arc, not a kit circle.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      -0.48493,
+      -0.38151
+     ],
+     "r": 0.08802
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.35334,
+      -0.0349
+     ],
+     "r": 0.09357
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.33509,
+      -0.02092
+     ],
+     "r": 0.14722
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.08195,
+      -0.23836
+     ],
+     "r": 0.09516
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.48493,
+      -0.38151
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.35334,
+      -0.0349
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.33509,
+      -0.02092
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.08195,
+      -0.23836
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Ring",
+   "note": "Solid between the two circles.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      0.0
+     ],
+     "r": 1.0,
+     "fill": "ink"
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      0.0
+     ],
+     "r": 0.85403,
+     "fill": "paper"
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Outer figure, drawn once",
+   "note": "Closed paths of straight lines and arcs (tools/arcfit.py, tolerance half a photo pixel), fitted to the AVERAGE of the left-hand and right-hand figures after one is moved onto the other; the light openings inside are cut out. Edges within 8 degrees of plumb or level are set plumb or level; the arcs are re-spanned between the moved corners. Of the 52 joints of the three figures that touch an arc, 0 are tangent within 3 degrees, 46 are corners (more than 30 degrees) and 6 lie between: after the edges were set plumb the arcs are no longer tangent by construction, so this is NOT a tangent-arc drawing in the strict sense. The figure joins the ring at its foot. No construction is claimed for these strokes: this is a free fit, said plainly.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.004340217174313543,
+        0.06283163097708204
+       ],
+       "r": 0.637002124340675,
+       "a0": -158.94419556535973,
+       "a1": -192.82919556535975,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.61676,
+        0.20427
+       ],
+       "b": [
+        -0.46792,
+        0.20427
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.46792,
+        0.20427
+       ],
+       "b": [
+        -0.46786,
+        0.23458
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.46786,
+        0.23458
+       ],
+       "b": [
+        -0.61592,
+        0.23458
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.36267880491329096,
+        0.32716097889638485
+       ],
+       "r": 0.2696326885895415,
+       "a0": -159.91943793690385,
+       "a1": -207.58543793690384,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.60166,
+        0.45202
+       ],
+       "b": [
+        -0.63427,
+        0.57775
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.5597083448419574,
+        0.5495434986358771
+       ],
+       "r": 0.07971776134914112,
+       "a0": 159.2745580718259,
+       "a1": 84.69655807182592,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.55234,
+        0.62892
+       ],
+       "b": [
+        -0.40022,
+        0.62892
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.40022,
+        0.62892
+       ],
+       "b": [
+        -0.47961,
+        0.42669
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.47961,
+        0.42669
+       ],
+       "b": [
+        -0.3935,
+        0.42669
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.3935,
+        0.42669
+       ],
+       "b": [
+        -0.3935,
+        0.65867
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.3935,
+        0.65867
+       ],
+       "b": [
+        -0.52761,
+        0.65867
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.52761,
+        0.65867
+       ],
+       "b": [
+        -0.52761,
+        0.79047
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.43036561234697573,
+        0.9284714162219672
+       ],
+       "r": 0.16882041324129748,
+       "a0": -125.17128292432272,
+       "a1": -41.76228292432273
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.30444,
+        0.81603
+       ],
+       "b": [
+        -0.26797,
+        0.70522
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.26797,
+        0.70522
+       ],
+       "b": [
+        -0.26796,
+        0.70518
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -4.67496885387122,
+        0.2848678570944175
+       ],
+       "r": 4.427009152847401,
+       "a0": 5.448053592708963,
+       "a1": -4.231946407291037,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.26003,
+        -0.04182
+       ],
+       "b": [
+        -0.26003,
+        -0.0418
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.3533367785038371,
+        -0.034897293022264055
+       ],
+       "r": 0.0935669598094776,
+       "a0": -4.233346789079024,
+       "a1": -190.35434678907905,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.44538,
+        -0.01808
+       ],
+       "b": [
+        -0.47769,
+        0.01573
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.3350947088093279,
+        -0.020917626140173805
+       ],
+       "r": 0.14722453376418554,
+       "a0": 165.58740734765013,
+       "a1": 287.6264073476501
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.79765621263303,
+        -0.38817850329208503
+       ],
+       "r": 0.5556068895306979,
+       "a0": 24.108714885772347,
+       "a1": -4.601285114227654,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.24384,
+        -0.43275
+       ],
+       "b": [
+        -0.24385,
+        -0.43275
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.43963137836520094,
+        -0.41700459329014716
+       ],
+       "r": 0.19641100568620085,
+       "a0": -4.597632148533019,
+       "a1": -124.18563214853302,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.54999,
+        -0.57948
+       ],
+       "b": [
+        -0.58664,
+        -0.59275
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.04285633622619489,
+        -0.3749220770040007
+       ],
+       "r": 0.5857856301633726,
+       "a0": -158.16977758756963,
+       "a1": -200.89177758756963,
+       "ccw": true
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.48493016968002883,
+        -0.3815059809040527
+       ],
+       "r": 0.08802337603897649,
+       "a0": -54.64442377522841,
+       "a1": 59.7445762247716
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.3613419673132819,
+        -0.3760017779206279
+       ],
+       "r": 0.10607971255405534,
+       "a0": 138.3275762247716,
+       "a1": 226.7725762247716
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "The same figure again, moved to the right",
+   "note": "The same paths, moved 0.861 R to the right: one drawing, used twice.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.8653402171743135,
+        0.06283163097708204
+       ],
+       "r": 0.637002124340675,
+       "a0": -158.94419556535973,
+       "a1": -192.82919556535975,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.24424,
+        0.20427
+       ],
+       "b": [
+        0.39308,
+        0.20427
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.39308,
+        0.20427
+       ],
+       "b": [
+        0.39314,
+        0.23458
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.39314,
+        0.23458
+       ],
+       "b": [
+        0.24507999999999996,
+        0.23458
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.498321195086709,
+        0.32716097889638485
+       ],
+       "r": 0.2696326885895415,
+       "a0": -159.91943793690385,
+       "a1": -207.58543793690384,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.25934,
+        0.45202
+       ],
+       "b": [
+        0.22673,
+        0.57775
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.30129165515804257,
+        0.5495434986358771
+       ],
+       "r": 0.07971776134914112,
+       "a0": 159.2745580718259,
+       "a1": 84.69655807182592,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.30865999999999993,
+        0.62892
+       ],
+       "b": [
+        0.46077999999999997,
+        0.62892
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.46077999999999997,
+        0.62892
+       ],
+       "b": [
+        0.38139,
+        0.42669
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.38139,
+        0.42669
+       ],
+       "b": [
+        0.46749999999999997,
+        0.42669
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.46749999999999997,
+        0.42669
+       ],
+       "b": [
+        0.46749999999999997,
+        0.65867
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.46749999999999997,
+        0.65867
+       ],
+       "b": [
+        0.33338999999999996,
+        0.65867
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.33338999999999996,
+        0.65867
+       ],
+       "b": [
+        0.33338999999999996,
+        0.79047
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.43063438765302425,
+        0.9284714162219672
+       ],
+       "r": 0.16882041324129748,
+       "a0": -125.17128292432272,
+       "a1": -41.76228292432273
+      },
+      {
+       "t": "line",
+       "a": [
+        0.5565599999999999,
+        0.81603
+       ],
+       "b": [
+        0.59303,
+        0.70522
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.59303,
+        0.70522
+       ],
+       "b": [
+        0.59304,
+        0.70518
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -3.81396885387122,
+        0.2848678570944175
+       ],
+       "r": 4.427009152847401,
+       "a0": 5.448053592708963,
+       "a1": -4.231946407291037,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.60097,
+        -0.04182
+       ],
+       "b": [
+        0.60097,
+        -0.0418
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.5076632214961629,
+        -0.034897293022264055
+       ],
+       "r": 0.0935669598094776,
+       "a0": -4.233346789079024,
+       "a1": -190.35434678907905,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.41562,
+        -0.01808
+       ],
+       "b": [
+        0.38331,
+        0.01573
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.5259052911906721,
+        -0.020917626140173805
+       ],
+       "r": 0.14722453376418554,
+       "a0": 165.58740734765013,
+       "a1": 287.6264073476501
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.06334378736697,
+        -0.38817850329208503
+       ],
+       "r": 0.5556068895306979,
+       "a0": 24.108714885772347,
+       "a1": -4.601285114227654,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.6171599999999999,
+        -0.43275
+       ],
+       "b": [
+        0.61715,
+        -0.43275
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.42136862163479905,
+        -0.41700459329014716
+       ],
+       "r": 0.19641100568620085,
+       "a0": -4.597632148533019,
+       "a1": -124.18563214853302,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        0.31101,
+        -0.57948
+       ],
+       "b": [
+        0.27435999999999994,
+        -0.59275
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.8181436637738051,
+        -0.3749220770040007
+       ],
+       "r": 0.5857856301633726,
+       "a0": -158.16977758756963,
+       "a1": -200.89177758756963,
+       "ccw": true
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.37606983031997115,
+        -0.3815059809040527
+       ],
+       "r": 0.08802337603897649,
+       "a0": -54.64442377522841,
+       "a1": 59.7445762247716
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.4996580326867181,
+        -0.3760017779206279
+       ],
+       "r": 0.10607971255405534,
+       "a0": 138.3275762247716,
+       "a1": 226.7725762247716
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Middle figure with the 1",
+   "note": "The middle figure, with the 1 on the axis, joined to the ring at the top: fitted on its own, the same way. Free fit, no construction claimed.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.006171873810100745,
+        -0.7063367123919874
+       ],
+       "r": 0.1727828766571606,
+       "a0": -113.34901176667823,
+       "a1": -210.52801176667822,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.14266,
+        -0.61857
+       ],
+       "b": [
+        -0.07726,
+        -0.69333
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.07726,
+        -0.69333
+       ],
+       "b": [
+        -0.07726,
+        -0.52094
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.07726,
+        -0.52094
+       ],
+       "b": [
+        -0.17612,
+        -0.52094
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.006808405155518338,
+        -0.43879097126253686
+       ],
+       "r": 0.18818707586933936,
+       "a0": -154.1190950743405,
+       "a1": -207.3460950743405,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.9129723122692082,
+        -0.12233974177692299
+       ],
+       "r": 1.1110064559424198,
+       "a0": -168.05200257629136,
+       "a1": -186.36300257629136,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.19119,
+        0.00079
+       ],
+       "b": [
+        -0.19118,
+        0.0002
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.19118,
+        0.0002
+       ],
+       "b": [
+        -0.03712,
+        0.0002
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.03712,
+        0.0002
+       ],
+       "b": [
+        -0.03462,
+        0.03103
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.03462,
+        0.03103
+       ],
+       "b": [
+        -0.18745,
+        0.03103
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.14375614750500793,
+        0.12032591715548224
+       ],
+       "r": 0.3430357948132842,
+       "a0": -164.91063120881438,
+       "a1": -206.8616312088144,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.05160408192122788,
+        0.37608672005183963
+       ],
+       "r": 0.14966484726700469,
+       "a0": -137.68028471479482,
+       "a1": -207.02228471479484,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.18493,
+        0.44409
+       ],
+       "b": [
+        0.03121,
+        0.44409
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.03121,
+        0.44409
+       ],
+       "b": [
+        -0.05115,
+        0.2049
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.05115,
+        0.2049
+       ],
+       "b": [
+        0.03914,
+        0.2049
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.03914,
+        0.2049
+       ],
+       "b": [
+        0.03914,
+        0.48445
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.03914,
+        0.48445
+       ],
+       "b": [
+        -0.11039,
+        0.48445
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.11039,
+        0.48445
+       ],
+       "b": [
+        -0.11039,
+        0.64735
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.11039,
+        0.64735
+       ],
+       "b": [
+        0.18549,
+        0.64735
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.18549,
+        0.64735
+       ],
+       "b": [
+        0.18549,
+        -0.17372
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.18549,
+        -0.17372
+       ],
+       "b": [
+        0.17206,
+        -0.20776
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.08195120783309182,
+        -0.23835690131168327
+       ],
+       "r": 0.09515785990432274,
+       "a0": 18.75646720268755,
+       "a1": -203.52153279731246,
+       "ccw": true
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.0053,
+        -0.20038
+       ],
+       "b": [
+        -0.04209,
+        -0.18899
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.1040441542932901,
+        -0.2278255151701743
+       ],
+       "r": 0.1512024984692514,
+       "a0": 165.1163139059442,
+       "a1": 241.2943139059442
+      },
+      {
+       "t": "line",
+       "a": [
+        0.03142,
+        -0.36045
+       ],
+       "b": [
+        0.18821,
+        -0.36045
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.18821,
+        -0.36045
+       ],
+       "b": [
+        0.18821,
+        -0.51897
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.18821,
+        -0.51897
+       ],
+       "b": [
+        0.07412,
+        -0.51897
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.07412,
+        -0.51897
+       ],
+       "b": [
+        0.07412,
+        -0.86497
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.07412,
+        -0.86497
+       ],
+       "b": [
+        -0.06231,
+        -0.86497
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "scale": 1.002,
+  "tilt": 0.0,
+  "shift": [
+   0.1,
+   0.2
+  ],
+  "iou": 0.9557,
+  "edge_pct": 0.212,
+  "against": "the scan on disk, fixed pose = the ring's fitted centre and radius"
+ }
+}

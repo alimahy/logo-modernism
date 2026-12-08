@@ -1,0 +1,1692 @@
+{
+ "id": "p026-12",
+ "page": 26,
+ "pdf_image": "pages/p013.jpeg",
+ "crop": [
+  436,
+  136,
+  516,
+  210
+ ],
+ "index": 12,
+ "name": "Insect (Deffke)",
+ "caption": "Designs from the 1920s by German logo pioneers Karl Schulpig (left), Johannes Molzahn (center) and Wilhelm Deffke (right)",
+ "family": "pictorial, straight-edged; body mirrored on its axis",
+ "symmetry": 1,
+ "style": {
+  "stroke": 0.012,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "kind": "straight lines on ruled lines + one tangent arc (DESIGN-RULES rebuild by fixer3)",
+  "system": "module n = 13 (= stroke weight) with half modules for uprights and levels; slanted rulings measured",
+  "passed_guard": true,
+  "measured_numbers": 24,
+  "pose": "1,0,-38.5,-0.5",
+  "scan_pixel_R": 0.025,
+  "body_axis_x_in_scan_R": -0.173,
+  "geometry": {
+   "D": 48.5,
+   "alpha": 4.9,
+   "yE": -0.339,
+   "yC": -0.193,
+   "yB": 0.0,
+   "yD": 0.239,
+   "yA": 0.44,
+   "w": 0.13846153846153847,
+   "x4l": 0.13846153846153847,
+   "x4r": 0.27692307692307694,
+   "xfe": 0.4153846153846154,
+   "yg": 0.3253846153846154,
+   "yf": 0.6715384615384616,
+   "yb": 0.81,
+   "head": 0.44,
+   "l1a": -0.5538461538461539,
+   "l1b": -0.4153846153846154,
+   "l1y": 0.5330769230769231,
+   "top": [
+    0.418,
+    -0.245
+   ],
+   "bot": [
+    0.428,
+    0.277
+   ],
+   "back": [
+    1.037,
+    0.036
+   ],
+   "xr": 1.039,
+   "xl": 0.928,
+   "tail": [
+    0.985,
+    0.455
+   ],
+   "rs": 0.137,
+   "w1": [
+    140.1,
+    0.732,
+    -0.8
+   ],
+   "w2": [
+    140.1,
+    0.723,
+    -0.75
+   ],
+   "w3": [
+    143.1,
+    0.841,
+    -0.718
+   ],
+   "tip1": [
+    0.593,
+    -0.845
+   ],
+   "tip2": [
+    0.813,
+    -0.752
+   ]
+  },
+  "arcs": 1,
+  "lines": 53,
+  "traced_points": 0,
+  "before": "7 steps, 1 polygon of 56 points, 35 measured rulings in 5 directions; IoU 0.9712 edge 0.161 (circular)",
+  "scores": {
+   "free construction (all measured)": [
+    0.9551,
+    0.294
+   ],
+   "module of 13, half modules = DRAWN": [
+    0.948,
+    0.347
+   ],
+   "golden": [
+    0.9269,
+    0.561
+   ],
+   "twenty-fourths": [
+    0.9241,
+    0.546
+   ],
+   "twenty-eighths (control)": [
+    0.9174,
+    0.604
+   ],
+   "root-2": [
+    0.9109,
+    0.658
+   ],
+   "root-3": [
+    0.9,
+    0.757
+   ],
+   "twentieths (control)": [
+    0.8885,
+    0.847
+   ],
+   "sixteenths": [
+    0.8781,
+    1.737
+   ],
+   "module of 11 (control)": [
+    0.9065,
+    0.694
+   ],
+   "module of 12 (control)": [
+    0.9208,
+    0.581
+   ],
+   "module of 14 (control)": [
+    0.918,
+    0.602
+   ],
+   "module of 15 (control)": [
+    0.9242,
+    0.546
+   ]
+  },
+  "slant": {
+   "48.5 measured": [
+    0.9551
+   ],
+   "rise 9 on 8": [
+    0.954
+   ],
+   "rise 6 on 5": [
+    0.9479
+   ],
+   "45": [
+    0.9087
+   ],
+   "54": [
+    0.8946
+   ]
+  },
+  "shoulder_radius": {
+   "0 (sharp corner)": [
+    0.9549
+   ],
+   "0.07": [
+    0.9551
+   ],
+   "0.137": [
+    0.9551
+   ],
+   "0.20": [
+    0.9551
+   ],
+   "0.30": [
+    0.9544
+   ]
+  },
+  "mirror_iou_whole_mark": 0.48
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Frame and the body's axis",
+   "note": "The box that holds the mark (1.80 x 1.67 R, measured; no clean ratio: 1.08) and one upright: the centre line of the middle leg. The body and its three legs are mirror-symmetric about that line (the whole insect is not: mirror IoU 0.48), so the drawing's origin is put on it. System chosen: a square MODULE of one thirteenth of the frame width = the stroke weight (0.1385 R; n = 13 picked before scoring from frame width / leg thickness = 13.1), with half modules, for every upright and level of legs, feet and front leg. It is inside the guard (IoU 0.007 under the all-measured construction) and beats its neighbours 11, 12, 14, 15 and the other systems. The slanted rulings keep one measured slant and measured heights. Scores against the scan, one fixed pose (IoU): free construction (all measured) 0.955; module of 13, half modules = DRAWN 0.948; golden 0.927; twenty-fourths 0.924; twenty-eighths (control) 0.917; root-2 0.911; root-3 0.900; twentieths (control) 0.888; sixteenths 0.878; module of 11 (control) 0.906; module of 12 (control) 0.921; module of 14 (control) 0.918; module of 15 (control) 0.924. Guard: at most 0.01 under the first. One scan pixel = 0.025 R. The old snapped trace scored 0.971 / 0.16, but it was the scan's own outline (56 points).",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.762,
+      -0.86
+     ],
+     "b": [
+      1.039,
+      -0.86
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      1.039,
+      -0.86
+     ],
+     "b": [
+      1.039,
+      0.81
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      1.039,
+      0.81
+     ],
+     "b": [
+      -0.762,
+      0.81
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.762,
+      0.81
+     ],
+     "b": [
+      -0.762,
+      -0.86
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -0.86
+     ],
+     "b": [
+      0,
+      0.81
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Module: the frame width cut in thirteen",
+   "note": "Ruler and compass: step thirteen equal openings along a slanted ray from the frame's lower-left corner, join the last mark to the lower-right corner, draw parallels - thirteen equal parts of 0.1385 R, the thickness of one leg. Counted from the body's axis the frame's sides fall at 5 1/2 modules to the left and 7 1/2 to the right (measured -0.762 and +1.039 R; the module gives -0.762 and +1.038), so the half-module lines carry the legs. Why thirteen: frame width / leg thickness = 1.80 / 0.137 = 13.1, decided before any position was compared.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.762,
+      0.81
+     ],
+     "b": [
+      -0.762,
+      0.88
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.62354,
+      0.81
+     ],
+     "b": [
+      -0.62354,
+      0.85
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.48508,
+      0.81
+     ],
+     "b": [
+      -0.48508,
+      0.85
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.34662,
+      0.81
+     ],
+     "b": [
+      -0.34662,
+      0.85
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.20815,
+      0.81
+     ],
+     "b": [
+      -0.20815,
+      0.85
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.06969,
+      0.81
+     ],
+     "b": [
+      -0.06969,
+      0.85
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.06877,
+      0.81
+     ],
+     "b": [
+      0.06877,
+      0.85
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.20723,
+      0.81
+     ],
+     "b": [
+      0.20723,
+      0.85
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.34569,
+      0.81
+     ],
+     "b": [
+      0.34569,
+      0.85
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.48415,
+      0.81
+     ],
+     "b": [
+      0.48415,
+      0.85
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.62262,
+      0.81
+     ],
+     "b": [
+      0.62262,
+      0.85
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.76108,
+      0.81
+     ],
+     "b": [
+      0.76108,
+      0.85
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.89954,
+      0.81
+     ],
+     "b": [
+      0.89954,
+      0.85
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      1.038,
+      0.81
+     ],
+     "b": [
+      1.038,
+      0.88
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Body: five slanted rulings from the axis, then mirrored",
+   "note": "All at ONE slant, 48.5 degrees from level (measured on eight long edges, 47.6-49.6; not 45 - tried on the same model, IoU: 48.5 measured 0.955; rise 9 on 8 0.954; rise 6 on 5 0.948; 45 0.909; 54 0.895). Three fall away from the axis like a roof, from -0.339, -0.193 and +0.000 R; two rise away from it like a V, from +0.239 and +0.440 R (measured heights; in the scan each left/right pair agrees within 0.02 R). Their crossings are every corner of the body: the roof, the two side notches, the peaks between the legs and the knees. The slant is close to a rise of 9 on 8; the scan cannot tell that from 48.5 or from 6 on 5.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0,
+      -0.339
+     ],
+     "b": [
+      0.62,
+      0.36178
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -0.193
+     ],
+     "b": [
+      0.62,
+      0.50778
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      0.62,
+      0.70078
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      0.239
+     ],
+     "b": [
+      0.62,
+      -0.46178
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      0.44
+     ],
+     "b": [
+      0.62,
+      -0.26078
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      -0.339
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      -0.193
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0.239
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0.44
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -0.339
+     ],
+     "b": [
+      -0.62,
+      0.36178
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -0.193
+     ],
+     "b": [
+      -0.62,
+      0.50778
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      0.0
+     ],
+     "b": [
+      -0.62,
+      0.70078
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      0.239
+     ],
+     "b": [
+      -0.62,
+      -0.46178
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      0.44
+     ],
+     "b": [
+      -0.62,
+      -0.26078
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      -0.339
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      -0.193
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0.239
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0.44
+     ]
+    }
+   ],
+   "unit": 10,
+   "repeat": {
+    "mirror": 90
+   }
+  },
+  {
+   "role": "grid",
+   "label": "Legs and feet: uprights and levels, then mirrored",
+   "note": "On the module u = 0.1385 R (drawn as; measured values in brackets): middle leg on the axis, 1 u thick (0.137); a gap of 1/2 u; the next leg from 1 to 2 u off the axis (0.146-0.282), so the leg pitch is 1 1/2 u; the foot reaches 3 u (0.417). Levels counted up from the ground line (+0.81 R, measured): top of the foot 1 u (0.125 R measured), top of the gaps 3 1/2 u (0.480). Every value is within 0.6 scan pixel of the measurement. One weight for legs and feet, one pitch.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0.06923,
+      0.26538
+     ],
+     "b": [
+      0.06923,
+      0.81
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.13846,
+      0.26538
+     ],
+     "b": [
+      0.13846,
+      0.81
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.27692,
+      0.26538
+     ],
+     "b": [
+      0.27692,
+      0.81
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      0.32538
+     ],
+     "b": [
+      0.41538,
+      0.32538
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      0.67154
+     ],
+     "b": [
+      0.41538,
+      0.67154
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      0.81
+     ],
+     "b": [
+      0.41538,
+      0.81
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.41538,
+      0.62154
+     ],
+     "b": [
+      0.41538,
+      0.81
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.06923,
+      0.26538
+     ],
+     "b": [
+      -0.06923,
+      0.81
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.13846,
+      0.26538
+     ],
+     "b": [
+      -0.13846,
+      0.81
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.27692,
+      0.26538
+     ],
+     "b": [
+      -0.27692,
+      0.81
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0,
+      0.32538
+     ],
+     "b": [
+      -0.41538,
+      0.32538
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0,
+      0.67154
+     ],
+     "b": [
+      -0.41538,
+      0.67154
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0,
+      0.81
+     ],
+     "b": [
+      -0.41538,
+      0.81
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.41538,
+      0.62154
+     ],
+     "b": [
+      -0.41538,
+      0.81
+     ]
+    }
+   ],
+   "unit": 7,
+   "repeat": {
+    "mirror": 90
+   }
+  },
+  {
+   "role": "grid",
+   "label": "Head: a lozenge on its corner, and the front leg",
+   "note": "Two of the head's sides are body rulings carried on to the left (the V from +0.239 and the roof from -0.193); the other two are parallels 0.44 R away (measured 0.44 and 0.43: equal sides, about three stroke weights). Because the slant is 48.5 and not 45 degrees the sides meet at 83 and 97 degrees: a lozenge, not a true square. The front leg on the module: uprights 3 and 4 u left of the axis (measured -0.407 and -0.555 R: it prints 0.148 thick, a little fatter than 1 u), ending 2 u above the ground (measured 0.255 R).",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.44959,
+      -0.34886
+     ],
+     "b": [
+      -0.81384,
+      0.06284
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.81384,
+      -0.01684
+     ],
+     "b": [
+      -0.44959,
+      0.39486
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.1911,
+      0.023
+     ],
+     "b": [
+      -0.48484,
+      -0.30902
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.1911,
+      0.023
+     ],
+     "b": [
+      -0.48484,
+      0.35502
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.55385,
+      0.15
+     ],
+     "b": [
+      -0.55385,
+      0.53308
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.41538,
+      0.15
+     ],
+     "b": [
+      -0.41538,
+      0.53308
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.60385,
+      0.53308
+     ],
+     "b": [
+      -0.36538,
+      0.53308
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Abdomen: a slab tilted 4.9 degrees, one rounded shoulder",
+   "note": "Top and bottom edges are parallel, both tilted 4.9 degrees (measured 4.9 and 4.9), 0.519 R apart. The back edge runs at 53.4 degrees - the body's slant turned by the same tilt (measured 53.7). Two uprights make the hanging tip, 0.111 R wide, cut off on the same tilt. The shoulder between top and back is rounded: a circle of radius 0.137 R tangent to both lines (centre 0.137 R from each). Radius tried on the same model (IoU): 0 (sharp corner) 0.955; 0.07 0.955; 0.137 0.955; 0.20 0.955; 0.30 0.954 - the score does not decide between a sharp corner and a round one. The traced outline shows the corner cut over 3.6 scan pixels where the other corners lose 1, so it is drawn round, radius = one module; that radius is a choice, not a measurement.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0.25,
+      -0.2594
+     ],
+     "b": [
+      1.1,
+      -0.18653
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.3,
+      0.26603
+     ],
+     "b": [
+      1.1,
+      0.33461
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.85,
+      0.44343
+     ],
+     "b": [
+      1.1,
+      0.46486
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.81051,
+      -0.26896
+     ],
+     "b": [
+      1.0847,
+      0.10022
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      1.039,
+      -0.1
+     ],
+     "b": [
+      1.039,
+      0.55
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.928,
+      0.25
+     ],
+     "b": [
+      0.928,
+      0.55
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.78302,
+      -0.0762
+     ],
+     "r": 0.137
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.78302,
+      -0.0762
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Wings: three rulings fanned from the body's roof",
+   "note": "The upper wing's top edge is already there: the left roof line of the body carried on upward. Three more rulings: 140.1 degrees (underside of the upper wing), a parallel 0.033 R below it (top of the lower wing; the white gap is about 1.5 scan pixels) and 143.1 degrees (underside of the lower wing). Both tips are cut on the abdomen's 4.9-degree tilt (traced 2-10 degrees on edges 3-6 pixels long). All measured; the fan angles (8.6 and 3 degrees) match no kit angle.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0.03535,
+      -0.21751
+     ],
+     "b": [
+      0.80935,
+      -0.86468
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.06031,
+      -0.1959
+     ],
+     "b": [
+      0.77165,
+      -0.79068
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.08952,
+      -0.15377
+     ],
+     "b": [
+      0.92345,
+      -0.7799
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.36493,
+      -0.86455
+     ],
+     "b": [
+      0.86088,
+      -0.82203
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.61735,
+      -0.76877
+     ],
+     "b": [
+      0.99496,
+      -0.7364
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Half the body with its legs, then its mirror image",
+   "note": "Right half, one closed path of 13 straight edges: from the roof's top down the roof line to the side notch, on to the peak, back along the V to the knee, down the outer leg, round the foot, up the leg, across the gap, down and up the middle leg's half. Every corner is the crossing of two ruled lines. The left half is its mirror image. The tops of the two white gaps are drawn square; the scan shows them slightly pointed (one pixel).",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        -0.339
+       ],
+       "b": [
+        0.25569,
+        -0.05
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.25569,
+        -0.05
+       ],
+       "b": [
+        0.28002,
+        0.1235
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.28002,
+        0.1235
+       ],
+       "b": [
+        0.19464,
+        0.22
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.19464,
+        0.22
+       ],
+       "b": [
+        0.27692,
+        0.313
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.27692,
+        0.313
+       ],
+       "b": [
+        0.27692,
+        0.67154
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.27692,
+        0.67154
+       ],
+       "b": [
+        0.41538,
+        0.67154
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.41538,
+        0.67154
+       ],
+       "b": [
+        0.41538,
+        0.81
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.41538,
+        0.81
+       ],
+       "b": [
+        0.13846,
+        0.81
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.13846,
+        0.81
+       ],
+       "b": [
+        0.13846,
+        0.32538
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.13846,
+        0.32538
+       ],
+       "b": [
+        0.06923,
+        0.32538
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.06923,
+        0.32538
+       ],
+       "b": [
+        0.06923,
+        0.81
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.06923,
+        0.81
+       ],
+       "b": [
+        0.0,
+        0.81
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        0.81
+       ],
+       "b": [
+        0.0,
+        -0.339
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.0,
+        -0.339
+       ],
+       "b": [
+        -0.25569,
+        -0.05
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.25569,
+        -0.05
+       ],
+       "b": [
+        -0.28002,
+        0.1235
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.28002,
+        0.1235
+       ],
+       "b": [
+        -0.19464,
+        0.22
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.19464,
+        0.22
+       ],
+       "b": [
+        -0.27692,
+        0.313
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.27692,
+        0.313
+       ],
+       "b": [
+        -0.27692,
+        0.67154
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.27692,
+        0.67154
+       ],
+       "b": [
+        -0.41538,
+        0.67154
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.41538,
+        0.67154
+       ],
+       "b": [
+        -0.41538,
+        0.81
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.41538,
+        0.81
+       ],
+       "b": [
+        -0.13846,
+        0.81
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.13846,
+        0.81
+       ],
+       "b": [
+        -0.13846,
+        0.32538
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.13846,
+        0.32538
+       ],
+       "b": [
+        -0.06923,
+        0.32538
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.06923,
+        0.32538
+       ],
+       "b": [
+        -0.06923,
+        0.81
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.06923,
+        0.81
+       ],
+       "b": [
+        -0.0,
+        0.81
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.0,
+        0.81
+       ],
+       "b": [
+        -0.0,
+        -0.339
+       ]
+      }
+     ]
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "mirror": 90
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Head and front leg",
+   "note": "The head: the lozenge between its four rulings (it overlaps the body's left notch, as in the print). The front leg: a bar from inside the head down to its foot line.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.1911,
+        0.023
+       ],
+       "b": [
+        -0.48484,
+        -0.30902
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.48484,
+        -0.30902
+       ],
+       "b": [
+        -0.77859,
+        0.023
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.77859,
+        0.023
+       ],
+       "b": [
+        -0.48484,
+        0.35502
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.48484,
+        0.35502
+       ],
+       "b": [
+        -0.1911,
+        0.023
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.55385,
+        0.023
+       ],
+       "b": [
+        -0.41538,
+        0.023
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.41538,
+        0.023
+       ],
+       "b": [
+        -0.41538,
+        0.53308
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.41538,
+        0.53308
+       ],
+       "b": [
+        -0.55385,
+        0.53308
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.55385,
+        0.53308
+       ],
+       "b": [
+        -0.55385,
+        0.023
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Abdomen",
+   "note": "From the body's right notch up the V line to the tilted top edge, along it, round the shoulder arc (tangent at both ends), down the back edge, the upright, round the hanging tip, back along the tilted underside and up the roof line to the peak. Small corners rounded by blur in the scan are drawn sharp.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.25569,
+        -0.05
+       ],
+       "b": [
+        0.42749,
+        -0.24419
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.42749,
+        -0.24419
+       ],
+       "b": [
+        0.79472,
+        -0.2127
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.78302,
+        -0.0762
+       ],
+       "r": 0.137,
+       "a0": -85.1,
+       "a1": -36.6
+      },
+      {
+       "t": "line",
+       "a": [
+        0.89301,
+        -0.15789
+       ],
+       "b": [
+        1.039,
+        0.03869
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        1.039,
+        0.03869
+       ],
+       "b": [
+        1.039,
+        0.45963
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        1.039,
+        0.45963
+       ],
+       "b": [
+        0.928,
+        0.45011
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.928,
+        0.45011
+       ],
+       "b": [
+        0.928,
+        0.31987
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.928,
+        0.31987
+       ],
+       "b": [
+        0.41482,
+        0.27587
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.41482,
+        0.27587
+       ],
+       "b": [
+        0.28002,
+        0.1235
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.28002,
+        0.1235
+       ],
+       "b": [
+        0.0,
+        0.1235
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        0.1235
+       ],
+       "b": [
+        0.0,
+        -0.05
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        -0.05
+       ],
+       "b": [
+        0.25569,
+        -0.05
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Wings",
+   "note": "Upper wing: between the roof line and the first fan ruling, from the body to the tilted tip cut. Lower wing: between the parallel and the third ruling. Both start on the body's right roof line.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.0,
+        -0.339
+       ],
+       "b": [
+        0.45792,
+        -0.85658
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.45792,
+        -0.85658
+       ],
+       "b": [
+        0.76789,
+        -0.83001
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.76789,
+        -0.83001
+       ],
+       "b": [
+        0.07681,
+        -0.25218
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.07681,
+        -0.25218
+       ],
+       "b": [
+        0.0,
+        -0.339
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.09841,
+        -0.22776
+       ],
+       "b": [
+        0.73354,
+        -0.75881
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.73354,
+        -0.75881
+       ],
+       "b": [
+        0.87877,
+        -0.74636
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.87877,
+        -0.74636
+       ],
+       "b": [
+        0.1342,
+        -0.18732
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.1342,
+        -0.18732
+       ],
+       "b": [
+        0.09841,
+        -0.22776
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "scale": 1.0,
+  "tilt": 0.0,
+  "shift": [
+   -38.5,
+   -0.5
+  ],
+  "iou": 0.948,
+  "edge_pct": 0.347,
+  "against": "scan (<id>.scan.png) at the stored pose: scale 1, tilt and centre measured once, not re-fitted per variant"
+ }
+}

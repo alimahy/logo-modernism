@@ -1,0 +1,14 @@
+# The book itself and photos of its pages: copyrighted, never published
+logo-modernism.pdf
+pages/
+# Crops, masks and overlays made from the book photos
+shapes/**/*.png
+# Trademarked logo files fetched for study (see sources/README.md)
+sources/
+# Working files
+backup/
+logs/
+reviews/
+.claude/
+__pycache__/
+*.pyc

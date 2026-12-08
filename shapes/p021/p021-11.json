@@ -1,0 +1,994 @@
+{
+ "id": "p021-11",
+ "page": 21,
+ "pdf_image": "pages/p010.jpeg",
+ "crop": [
+  644,
+  341,
+  742,
+  439
+ ],
+ "index": 11,
+ "name": "Frame and cross in a ring",
+ "caption": "Example of Japanese mon — family crests dating back to the 12th century",
+ "family": "ring + bars",
+ "symmetry": 4,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "confirmed",
+ "params": {
+  "u": 0.089,
+  "g": 0.027,
+  "ri": 0.822,
+  "cw": 0.089,
+  "q1": 0.267,
+  "q2": 0.445,
+  "L": 0.445,
+  "b1": 0.472,
+  "b2": 0.65
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Outer circle and axes",
+   "note": "R = 1, its centre marked, with a vertical and a horizontal through the centre.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -1
+     ],
+     "b": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1,
+      0
+     ],
+     "b": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "The module",
+   "note": "Measured from the scan: one module u = 0.089 R, half the weight of every line (1/11 R tested, worse). Step it up the axis from the centre seven times, and twice down from the top of the circle.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.03,
+      -0.089
+     ],
+     "b": [
+      0.03,
+      -0.089
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.03,
+      -0.178
+     ],
+     "b": [
+      0.03,
+      -0.178
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.03,
+      -0.267
+     ],
+     "b": [
+      0.03,
+      -0.267
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.03,
+      -0.356
+     ],
+     "b": [
+      0.03,
+      -0.356
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.03,
+      -0.44499999999999995
+     ],
+     "b": [
+      0.03,
+      -0.44499999999999995
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.03,
+      -0.534
+     ],
+     "b": [
+      0.03,
+      -0.534
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.03,
+      -0.623
+     ],
+     "b": [
+      0.03,
+      -0.623
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.03,
+      -0.911
+     ],
+     "b": [
+      0.03,
+      -0.911
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.03,
+      -0.8220000000000001
+     ],
+     "b": [
+      0.03,
+      -0.8220000000000001
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      -0.089
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      -0.267
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      -0.44499999999999995
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      -0.8220000000000001
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Ring",
+   "note": "Through the second mark from the top: the ring is two modules thick, so its inner edge falls at 0.822 R (5/6 R tested: clearly worse).",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 0.822
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Cross",
+   "note": "Parallels one module either side of each axis: the cross is two modules (0.178 R) wide.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.089,
+      -0.8171676694534605
+     ],
+     "b": [
+      -0.089,
+      0.8171676694534605
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.089,
+      -0.8171676694534605
+     ],
+     "b": [
+      0.089,
+      0.8171676694534605
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.8171676694534605,
+      -0.089
+     ],
+     "b": [
+      0.8171676694534605,
+      -0.089
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.8171676694534605,
+      0.089
+     ],
+     "b": [
+      0.8171676694534605,
+      0.089
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Channel",
+   "note": "Measured from the scan: a clear channel 0.027 R wide beside the cross (a third of the module tested, worse). Rule a second parallel that far outside each cross line.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.11599999999999999,
+      -0.623
+     ],
+     "b": [
+      -0.11599999999999999,
+      0.623
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.11599999999999999,
+      -0.623
+     ],
+     "b": [
+      0.11599999999999999,
+      0.623
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.623,
+      -0.11599999999999999
+     ],
+     "b": [
+      0.623,
+      -0.11599999999999999
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.623,
+      0.11599999999999999
+     ],
+     "b": [
+      0.623,
+      0.11599999999999999
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Small ring",
+   "note": "Circles through the third and fifth marks: 0.267 and 0.445 R. The channel lines cut them into four pieces.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 0.267
+    },
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 0.445
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Frame",
+   "note": "A square one channel outside the small ring (half-side 0.472 R) and a second one two modules further out (0.650 R): the four bars lie between them.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.472,
+      -0.472
+     ],
+     "b": [
+      0.472,
+      -0.472
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.65,
+      -0.65
+     ],
+     "b": [
+      0.65,
+      -0.65
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.472,
+      -0.472
+     ],
+     "b": [
+      0.472,
+      0.472
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.65,
+      -0.65
+     ],
+     "b": [
+      0.65,
+      0.65
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.472,
+      0.472
+     ],
+     "b": [
+      -0.472,
+      0.472
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.65,
+      0.65
+     ],
+     "b": [
+      -0.65,
+      0.65
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.472,
+      0.472
+     ],
+     "b": [
+      -0.472,
+      -0.472
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.65,
+      0.65
+     ],
+     "b": [
+      -0.65,
+      -0.65
+     ]
+    }
+   ],
+   "unit": 2,
+   "repeat": {
+    "n": 4
+   }
+  },
+  {
+   "role": "grid",
+   "label": "Bar ends",
+   "note": "Each bar is as long as the small ring is wide: it stops on the verticals that touch the fifth-mark circle, 0.445 R either side of the axis. The corners stay open.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.445,
+      -0.65
+     ],
+     "b": [
+      -0.445,
+      -0.472
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.445,
+      -0.65
+     ],
+     "b": [
+      0.445,
+      -0.472
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.65,
+      -0.445
+     ],
+     "b": [
+      0.472,
+      -0.445
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.65,
+      0.445
+     ],
+     "b": [
+      0.472,
+      0.445
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.445,
+      0.65
+     ],
+     "b": [
+      0.445,
+      0.472
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.445,
+      0.65
+     ],
+     "b": [
+      -0.445,
+      0.472
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.65,
+      0.445
+     ],
+     "b": [
+      -0.472,
+      0.445
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.65,
+      -0.445
+     ],
+     "b": [
+      -0.472,
+      -0.445
+     ]
+    }
+   ],
+   "unit": 2,
+   "repeat": {
+    "n": 4
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Ring",
+   "note": "Solid between the outer circle and the ring edge.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 1,
+     "fill": "ink"
+    },
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 0.822,
+     "fill": "paper"
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Four bars",
+   "note": "One bar between the two squares and the bar-end lines, turned four times.",
+   "items": [
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.445,
+       -0.65
+      ],
+      [
+       0.445,
+       -0.65
+      ],
+      [
+       0.445,
+       -0.472
+      ],
+      [
+       -0.445,
+       -0.472
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.65,
+       -0.445
+      ],
+      [
+       0.65,
+       0.445
+      ],
+      [
+       0.472,
+       0.445
+      ],
+      [
+       0.472,
+       -0.445
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.445,
+       0.65
+      ],
+      [
+       -0.445,
+       0.65
+      ],
+      [
+       -0.445,
+       0.472
+      ],
+      [
+       0.445,
+       0.472
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.65,
+       0.445
+      ],
+      [
+       -0.65,
+       -0.445
+      ],
+      [
+       -0.472,
+       -0.445
+      ],
+      [
+       -0.472,
+       0.445
+      ]
+     ],
+     "fill": "ink"
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "n": 4
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Cross",
+   "note": "One arm from the centre out to its bar, between the cross lines, turned four times.",
+   "items": [
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.089,
+       -0.472
+      ],
+      [
+       0.089,
+       -0.472
+      ],
+      [
+       0.089,
+       0.0
+      ],
+      [
+       -0.089,
+       0.0
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.472,
+       -0.089
+      ],
+      [
+       0.472,
+       0.089
+      ],
+      [
+       0.0,
+       0.089
+      ],
+      [
+       -0.0,
+       -0.089
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.089,
+       0.472
+      ],
+      [
+       -0.089,
+       0.472
+      ],
+      [
+       -0.089,
+       0.0
+      ],
+      [
+       0.089,
+       -0.0
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.472,
+       0.089
+      ],
+      [
+       -0.472,
+       -0.089
+      ],
+      [
+       -0.0,
+       -0.089
+      ],
+      [
+       0.0,
+       0.089
+      ]
+     ],
+     "fill": "ink"
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "n": 4
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Broken ring",
+   "note": "Four quarter pieces of the small ring, each ending on the channel lines.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.116,
+        -0.24048
+       ],
+       "b": [
+        0.116,
+        -0.42961
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 0.445,
+       "a0": -74.8899,
+       "a1": -15.1101
+      },
+      {
+       "t": "line",
+       "a": [
+        0.42961,
+        -0.116
+       ],
+       "b": [
+        0.24048,
+        -0.116
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 0.267,
+       "a0": -25.7507,
+       "a1": -64.2493,
+       "ccw": true
+      }
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.24048,
+        0.116
+       ],
+       "b": [
+        0.42961,
+        0.116
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 0.445,
+       "a0": 15.1101,
+       "a1": 74.8899
+      },
+      {
+       "t": "line",
+       "a": [
+        0.116,
+        0.42961
+       ],
+       "b": [
+        0.116,
+        0.24048
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 0.267,
+       "a0": 64.2493,
+       "a1": 25.7507,
+       "ccw": true
+      }
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.116,
+        0.24048
+       ],
+       "b": [
+        -0.116,
+        0.42961
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.0,
+        0.0
+       ],
+       "r": 0.445,
+       "a0": 105.1101,
+       "a1": 164.8899
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.42961,
+        0.116
+       ],
+       "b": [
+        -0.24048,
+        0.116
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.0,
+        0.0
+       ],
+       "r": 0.267,
+       "a0": 154.2493,
+       "a1": 115.7507,
+       "ccw": true
+      }
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.24048,
+        -0.116
+       ],
+       "b": [
+        -0.42961,
+        -0.116
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        -0.0
+       ],
+       "r": 0.445,
+       "a0": 195.1101,
+       "a1": 254.8899
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.116,
+        -0.42961
+       ],
+       "b": [
+        -0.116,
+        -0.24048
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        -0.0
+       ],
+       "r": 0.267,
+       "a0": 244.2493,
+       "a1": 205.7507,
+       "ccw": true
+      }
+     ],
+     "fill": "ink"
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "n": 4
+   }
+  }
+ ],
+ "fit": {
+  "scale": 0.997,
+  "tilt": -1.26,
+  "shift": [
+   0.3,
+   -0.3
+  ],
+  "iou": 0.9422,
+  "edge_pct": 0.343
+ }
+}

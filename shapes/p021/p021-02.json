@@ -1,0 +1,426 @@
+{
+ "id": "p021-02",
+ "page": 21,
+ "pdf_image": "pages/p010.jpeg",
+ "crop": [
+  636,
+  64,
+  728,
+  160
+ ],
+ "index": 2,
+ "name": "Four squares in a ring (yotsume)",
+ "caption": "Example of Japanese mon — family crests dating back to the 12th century",
+ "family": "ring + square",
+ "symmetry": 4,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "confirmed",
+ "params": {
+  "ring_inner": 0.83,
+  "square_half_diagonal": 0.83,
+  "channel": 0.03,
+  "eye_radius": 0.016
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Outer circle",
+   "note": "R = 1.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 1
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Inner circle",
+   "note": "Radius 0.83 R: the ring is 0.17 R thick.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 0.83
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Axes",
+   "note": "Vertical and horizontal through the centre.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -1,
+      0
+     ],
+     "b": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -1
+     ],
+     "b": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Square on its corner",
+   "note": "Join the four points where the axes meet the inner circle.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0.83,
+      0
+     ],
+     "b": [
+      0,
+      0.83
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      0.83
+     ],
+     "b": [
+      -0.83,
+      0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.83,
+      0
+     ],
+     "b": [
+      0,
+      -0.83
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -0.83
+     ],
+     "b": [
+      0.83,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Diagonal cross",
+   "note": "Two 45° lines through the centre quarter the square; a channel 0.030 R wide runs along each.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.415,
+      -0.415
+     ],
+     "b": [
+      0.415,
+      0.415
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.415,
+      0.415
+     ],
+     "b": [
+      0.415,
+      -0.415
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.4256066017177982,
+      -0.4043933982822017
+     ],
+     "b": [
+      0.4043933982822017,
+      0.4256066017177982
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.4043933982822017,
+      -0.4256066017177982
+     ],
+     "b": [
+      0.4256066017177982,
+      0.4043933982822017
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.4256066017177982,
+      0.4043933982822017
+     ],
+     "b": [
+      0.4043933982822017,
+      -0.4256066017177982
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.4043933982822017,
+      0.4256066017177982
+     ],
+     "b": [
+      0.4256066017177982,
+      -0.4043933982822017
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Eyes",
+   "note": "The centre of each small square.",
+   "items": [
+    {
+     "t": "dot",
+     "c": [
+      0.4256066017177982,
+      0.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      0.4256066017177982
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.4256066017177982,
+      0.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      -0.4256066017177982
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Ring",
+   "note": "",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 1,
+     "fill": "ink"
+    },
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 0.83,
+     "fill": "paper"
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Four squares",
+   "note": "",
+   "items": [
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.02121,
+       0.0
+      ],
+      [
+       0.42561,
+       0.40439
+      ],
+      [
+       0.83,
+       0.0
+      ],
+      [
+       0.42561,
+       -0.40439
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.0,
+       0.02121
+      ],
+      [
+       0.40439,
+       0.42561
+      ],
+      [
+       0.0,
+       0.83
+      ],
+      [
+       -0.40439,
+       0.42561
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.02121,
+       0.0
+      ],
+      [
+       -0.42561,
+       -0.40439
+      ],
+      [
+       -0.83,
+       0.0
+      ],
+      [
+       -0.42561,
+       0.40439
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.0,
+       -0.02121
+      ],
+      [
+       -0.40439,
+       -0.42561
+      ],
+      [
+       0.0,
+       -0.83
+      ],
+      [
+       0.40439,
+       -0.42561
+      ]
+     ],
+     "fill": "ink"
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "n": 4
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Eyes",
+   "note": "A dot of radius 0.016 R knocked out of each square.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.42561,
+      0.0
+     ],
+     "r": 0.016,
+     "fill": "paper"
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      0.42561
+     ],
+     "r": 0.016,
+     "fill": "paper"
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.42561,
+      0.0
+     ],
+     "r": 0.016,
+     "fill": "paper"
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      -0.42561
+     ],
+     "r": 0.016,
+     "fill": "paper"
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "n": 4
+   }
+  }
+ ],
+ "fit": {
+  "scale": 0.985,
+  "tilt": -1.0,
+  "shift": [
+   0,
+   -1
+  ]
+ }
+}

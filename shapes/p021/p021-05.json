@@ -1,0 +1,335 @@
+{
+ "id": "p021-05",
+ "page": 21,
+ "pdf_image": "pages/p010.jpeg",
+ "crop": [
+  640,
+  152,
+  732,
+  250
+ ],
+ "index": 5,
+ "name": "Seven interlaced circles (shippo)",
+ "caption": "Example of Japanese mon — family crests dating back to the 12th century",
+ "family": "circles",
+ "symmetry": 6,
+ "style": {
+  "stroke": 0.018,
+  "fill": false
+ },
+ "status": "confirmed",
+ "params": {
+  "r": 0.5,
+  "sw": 0.018
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "First circle",
+   "note": "Any compass opening will do: it is the only one used and is never changed, and the finished mark comes out four times as wide (here 1/2, so that the mark's full radius is 1).",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 0.5
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Starting point",
+   "note": "Any point on the circle - here the top.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0.0,
+      -0.5
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Step around",
+   "note": "Keep the opening, put the point on the last mark, cut the circle: exactly six steps close the round (the side of a hexagon equals its radius).",
+   "items": [
+    {
+     "t": "arc",
+     "c": [
+      0.0,
+      -0.5
+     ],
+     "r": 0.5,
+     "a0": 16.0002,
+     "a1": 44.0002
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.43301,
+      -0.25
+     ]
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.43301,
+      -0.25
+     ],
+     "r": 0.5,
+     "a0": 76.0,
+     "a1": 104.0
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.43301,
+      0.25
+     ]
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.43301,
+      0.25
+     ],
+     "r": 0.5,
+     "a0": 135.9998,
+     "a1": 163.9998
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      0.5
+     ]
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.0,
+      0.5
+     ],
+     "r": 0.5,
+     "a0": -163.9998,
+     "a1": -135.9998
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.43301,
+      0.25
+     ]
+    },
+    {
+     "t": "arc",
+     "c": [
+      -0.43301,
+      0.25
+     ],
+     "r": 0.5,
+     "a0": -104.0,
+     "a1": -76.0
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.43301,
+      -0.25
+     ]
+    },
+    {
+     "t": "arc",
+     "c": [
+      -0.43301,
+      -0.25
+     ],
+     "r": 0.5,
+     "a0": -44.0002,
+     "a1": -16.0002
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Second circle",
+   "note": "Same opening, point on the top mark. It passes through the middle and through the two marks next to it.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      -0.5
+     ],
+     "r": 0.5
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "The other five",
+   "note": "The same circle on each of the other marks in turn: six circles round the first, each through the middle and both neighbours.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      -0.5
+     ],
+     "r": 0.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.43301,
+      -0.25
+     ],
+     "r": 0.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.43301,
+      0.25
+     ],
+     "r": 0.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      0.5
+     ],
+     "r": 0.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.43301,
+      0.25
+     ],
+     "r": 0.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.43301,
+      -0.25
+     ],
+     "r": 0.5
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "n": 6
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Centre circle",
+   "note": "Radius 1/2.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 0.5
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Six circles",
+   "note": "Radius 1/2 on the six marks: one circle, turned six times.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      -0.5
+     ],
+     "r": 0.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.43301,
+      -0.25
+     ],
+     "r": 0.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.43301,
+      0.25
+     ],
+     "r": 0.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      0.5
+     ],
+     "r": 0.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.43301,
+      0.25
+     ],
+     "r": 0.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.43301,
+      -0.25
+     ],
+     "r": 0.5
+    }
+   ],
+   "unit": 1,
+   "repeat": {
+    "n": 6
+   }
+  }
+ ],
+ "fit": {
+  "scale": 0.995,
+  "tilt": -0.95,
+  "shift": [
+   2.3,
+   -1.3
+  ],
+  "chamfer": 0.431,
+  "extra": 0.0,
+  "missed": 0.015
+ }
+}

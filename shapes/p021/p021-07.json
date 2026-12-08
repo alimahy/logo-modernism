@@ -1,0 +1,386 @@
+{
+ "id": "p021-07",
+ "page": 21,
+ "pdf_image": "pages/p010.jpeg",
+ "crop": [
+  545,
+  245,
+  642,
+  340
+ ],
+ "index": 7,
+ "name": "Two-comma swirl (futatsu-domoe)",
+ "caption": "Example of Japanese mon — family crests dating back to the 12th century",
+ "family": "arcs",
+ "symmetry": 2,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "confirmed",
+ "params": {
+  "hx": 0.01,
+  "hy": -0.445,
+  "rh": 0.427,
+  "kx": 0.0,
+  "ky": -0.216,
+  "rk": 0.597,
+  "gamma": -159.0,
+  "rg": 0.846,
+  "w": 0.028
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Outer circle",
+   "note": "R = 1. The mark has half-turn symmetry: everything is drawn once and turned 180°.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 1
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Two heads",
+   "note": "Radius 0.43 R, centred 0.45 R either side of the middle - they miss each other by 0.04 R.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0.01,
+      -0.445
+     ],
+     "b": [
+      -0.01,
+      0.445
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.01,
+      -0.445
+     ],
+     "r": 0.427
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.01,
+      0.445
+     ],
+     "r": 0.427
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.01,
+      -0.445
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.01,
+      0.445
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Belly circles",
+   "note": "Radius 0.60 R: each hollows out the inside of a tail around the other head.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.0,
+      -0.216
+     ],
+     "r": 0.597
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.0,
+      0.216
+     ],
+     "r": 0.597
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      -0.216
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.0,
+      0.216
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Tail circles",
+   "note": "Radius 0.85 R, touching the belly circle from outside-in, so the tail thins smoothly until it meets the rim in a point.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.23246,
+      -0.12677
+     ],
+     "r": 0.846
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.23246,
+      0.12677
+     ],
+     "r": 0.846
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.55735,
+      -0.42995
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.55735,
+      0.42995
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Back circles",
+   "note": "Same centres, 0.028 R smaller: the hairline between one comma's back and the other's tail.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0.23246,
+      -0.12677
+     ],
+     "r": 0.818
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.23246,
+      0.12677
+     ],
+     "r": 0.818
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Key points",
+   "note": "Tail tip, inner tip, head-to-back joint - and their twins.",
+   "items": [
+    {
+     "t": "dot",
+     "c": [
+      -0.23179,
+      0.97277
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.23179,
+      -0.97277
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.38481,
+      -0.24043
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.38481,
+      0.24043
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.23792,
+      -0.79966
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.23792,
+      0.79966
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "First comma",
+   "note": "Back, head, belly, tail, rim: five arcs, one closed line.",
+   "items": [
+    {
+     "t": "path",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        0.23246,
+        -0.12677
+       ],
+       "r": 0.818,
+       "a0": -81.5923,
+       "a1": -124.9555,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.01,
+        -0.445
+       ],
+       "r": 0.427,
+       "a0": -124.9555,
+       "a1": -331.3747,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.0,
+        0.216
+       ],
+       "r": 0.597,
+       "a0": -49.8665,
+       "a1": 21.0
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.23246,
+        0.12677
+       ],
+       "r": 0.846,
+       "a0": 21.0,
+       "a1": 89.9544
+      },
+      {
+       "t": "arc",
+       "c": [
+        0,
+        0
+       ],
+       "r": 1,
+       "a0": 103.4024,
+       "a1": -69.3862,
+       "ccw": true
+      }
+     ],
+     "closed": true,
+     "fill": "ink"
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Second comma",
+   "note": "The same shape turned 180°.",
+   "items": [
+    {
+     "t": "path",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.23246,
+        0.12677
+       ],
+       "r": 0.818,
+       "a0": 98.4077,
+       "a1": 55.0445,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.01,
+        0.445
+       ],
+       "r": 0.427,
+       "a0": 55.0445,
+       "a1": -151.37470000000002,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.0,
+        -0.216
+       ],
+       "r": 0.597,
+       "a0": 130.1335,
+       "a1": 201.0
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.23246,
+        -0.12677
+       ],
+       "r": 0.846,
+       "a0": 201.0,
+       "a1": 269.9544
+      },
+      {
+       "t": "arc",
+       "c": [
+        0,
+        0
+       ],
+       "r": 1,
+       "a0": 283.4024,
+       "a1": 110.6138,
+       "ccw": true
+      }
+     ],
+     "closed": true,
+     "fill": "ink"
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "scale": 1.0,
+  "tilt": 0.5,
+  "shift": [
+   0,
+   0
+  ],
+  "iou": 0.968
+ }
+}

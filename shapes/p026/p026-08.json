@@ -1,0 +1,401 @@
+{
+ "id": "p026-08",
+ "page": 26,
+ "pdf_image": "pages/p013.jpeg",
+ "crop": [
+  332,
+  262,
+  408,
+  342
+ ],
+ "index": 8,
+ "name": "Two hexagon rings on a bar (Molzahn)",
+ "caption": "Designs from the 1920s by German logo pioneers Karl Schulpig (left), Johannes Molzahn (center) and Wilhelm Deffke (right)",
+ "family": "hexagons + bar",
+ "symmetry": 2,
+ "style": {
+  "stroke": 0.012,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "h": 0.4535,
+  "t": 0.21,
+  "d": 0.1717,
+  "L": 0.7835
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Circle and axes",
+   "note": "Guide circle R = 1 with its centre marked, the vertical axis and the horizontal.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -1
+     ],
+     "b": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1,
+      0
+     ],
+     "b": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Bar axis",
+   "note": "The radius stepped round the circle from the right end of the horizontal gives the sixths; halving the first sixth gives the 30 degree slope. The bar's centre line runs through the centre on that slope.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.95263,
+      -0.55
+     ],
+     "b": [
+      0.95263,
+      0.55
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.485,
+      0.84004
+     ],
+     "b": [
+      0.515,
+      0.89201
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.84004,
+      0.485
+     ],
+     "b": [
+      0.89201,
+      0.515
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.84004,
+      -0.485
+     ],
+     "b": [
+      -0.89201,
+      -0.515
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Hexagon centre",
+   "note": "Slide along the bar axis from the centre, measured from the scan: 0.172 R; from there a perpendicular of the hexagon's apothem, measured from the scan: 0.454 R, gives the centre. The circle through the corners has radius 0.524 R; its radius stepped round it six times, starting on the vertical through the centre, gives the corners.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0.1487,
+      0.08585
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.1487,
+      0.08585
+     ],
+     "b": [
+      0.37545,
+      -0.30689
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.37545,
+      -0.30689
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      0.37545,
+      -0.30689
+     ],
+     "r": 0.52366
+    },
+    {
+     "t": "line",
+     "a": [
+      0.37545,
+      -0.83055
+     ],
+     "b": [
+      0.37545,
+      0.21677
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.0,
+      0.0
+     ],
+     "b": [
+      -0.1487,
+      -0.08585
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.1487,
+      -0.08585
+     ],
+     "b": [
+      -0.37545,
+      0.30689
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.37545,
+      0.30689
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.37545,
+      0.30689
+     ],
+     "r": 0.52366
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.37545,
+      -0.21677
+     ],
+     "b": [
+      -0.37545,
+      0.83055
+     ]
+    }
+   ],
+   "unit": 5,
+   "repeat": {
+    "n": 2
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Hexagon ring",
+   "note": "The hexagon with one side on the bar axis, and a second hexagon inside it, set in by the weight, measured from the scan: 0.210 R. The ring is turned half round the centre for the second one.",
+   "items": [
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.82895,
+       -0.04506
+      ],
+      [
+       0.37545,
+       0.21676
+      ],
+      [
+       -0.07805,
+       -0.04506
+      ],
+      [
+       -0.07805,
+       -0.56872
+      ],
+      [
+       0.37545,
+       -0.83055
+      ],
+      [
+       0.82895,
+       -0.56872
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       0.61895,
+       -0.16631
+      ],
+      [
+       0.37545,
+       -0.02572
+      ],
+      [
+       0.13195,
+       -0.16631
+      ],
+      [
+       0.13195,
+       -0.44748
+      ],
+      [
+       0.37545,
+       -0.58806
+      ],
+      [
+       0.61895,
+       -0.44748
+      ]
+     ],
+     "fill": "paper"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.82895,
+       0.04506
+      ],
+      [
+       -0.37545,
+       -0.21676
+      ],
+      [
+       0.07805,
+       0.04506
+      ],
+      [
+       0.07805,
+       0.56872
+      ],
+      [
+       -0.37545,
+       0.83055
+      ],
+      [
+       -0.82895,
+       0.56872
+      ]
+     ],
+     "fill": "ink"
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.61895,
+       0.16631
+      ],
+      [
+       -0.37545,
+       0.02572
+      ],
+      [
+       -0.13195,
+       0.16631
+      ],
+      [
+       -0.13195,
+       0.44748
+      ],
+      [
+       -0.37545,
+       0.58806
+      ],
+      [
+       -0.61895,
+       0.44748
+      ]
+     ],
+     "fill": "paper"
+    }
+   ],
+   "unit": 2,
+   "repeat": {
+    "n": 2
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Bar",
+   "note": "The bar has the same weight (0.210 R, tied to the rings), centred on its axis, so it covers the outer half of each ring's side. Its ends are cut vertically, measured from the scan: 0.783 R left and right of the centre.",
+   "items": [
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.7835,
+       -0.5736
+      ],
+      [
+       0.7835,
+       0.33111
+      ],
+      [
+       0.7835,
+       0.5736
+      ],
+      [
+       -0.7835,
+       -0.33111
+      ]
+     ],
+     "fill": "ink"
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "scale": 0.992,
+  "tilt": -1.92,
+  "shift": [
+   -0.0,
+   0.8
+  ],
+  "iou": 0.9285,
+  "edge_pct": 0.562
+ }
+}

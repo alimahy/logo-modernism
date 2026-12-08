@@ -1,0 +1,1009 @@
+{
+ "id": "p026-01",
+ "page": 26,
+ "pdf_image": "pages/p013.jpeg",
+ "crop": [
+  247,
+  67,
+  301,
+  157
+ ],
+ "index": 1,
+ "name": "Twin spires over a wave (Schulpig)",
+ "caption": "Designs from the 1920s by German logo pioneers Karl Schulpig (left), Johannes Molzahn (center) and Wilhelm Deffke (right)",
+ "family": "lines + tangent arcs, mirror unit",
+ "symmetry": 2,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "kind": "rebuilt as lines and tangent arcs (DESIGN-RULES)",
+  "photo_pixel_R": 0.023,
+  "axis_offset": 0.0364,
+  "shear_deg_builderA": -1.3,
+  "residual_shear_deg": -2.5,
+  "system": "one stroke weight (11 measured numbers)",
+  "passed_guard": true,
+  "guard_note": "marginal: inside on the stored scan, see first grid note for the levelled copy",
+  "spire_axes_on_thirds": false,
+  "systems_within_guard": [],
+  "logic": {
+   "W2": 0.5676,
+   "yb1": 0.559,
+   "a": 0.185,
+   "xi": 0.276,
+   "t": 0.205,
+   "tan": 0.326,
+   "H": 1.559,
+   "gm": 0.181,
+   "rm": 0.5825,
+   "phi": 63.2,
+   "mx": 0.011
+  },
+  "free": {
+   "W2": 0.568,
+   "yb0": 0.357,
+   "yb1": 0.559,
+   "xo": 0.494,
+   "yso": -0.022,
+   "xi": 0.276,
+   "ysi": -0.013,
+   "apex": [
+    0.185,
+    -1.0
+   ],
+   "notch": -0.452,
+   "peak": [
+    0.181,
+    -0.333
+   ],
+   "vy": 0.205,
+   "floor": 0.36,
+   "C1": [
+    -0.253,
+    0.243
+   ],
+   "C2": [
+    0.273,
+    1.287
+   ],
+   "r1": 0.459,
+   "tw": 0.203,
+   "r2i": 0.507,
+   "xl": -0.573,
+   "xr": 0.56
+  },
+  "scores": {
+   "free fit (lines and arcs, 25 measured numbers)": {
+    "iou": 0.9262,
+    "edge_pct": 0.508,
+    "iou_levelled": 0.9609,
+    "edge_levelled": 0.228
+   },
+   "one stroke weight (11 measured numbers)": {
+    "iou": 0.9222,
+    "edge_pct": 0.569,
+    "iou_levelled": 0.9505,
+    "edge_levelled": 0.322
+   },
+   "one stroke weight, spire axes on the thirds (10 numbers)": {
+    "iou": 0.9133,
+    "edge_pct": 0.659,
+    "iou_levelled": 0.9394,
+    "edge_levelled": 0.426
+   },
+   "S1 quarters and eighths": {
+    "iou": 0.6126,
+    "edge_pct": 4.092,
+    "iou_levelled": 0.6258,
+    "edge_levelled": 3.969
+   },
+   "S2 thirds and sixths": {
+    "iou": 0.7622,
+    "edge_pct": 2.183,
+    "iou_levelled": 0.7913,
+    "edge_levelled": 1.903
+   },
+   "S3 module n = 12": {
+    "iou": 0.8847,
+    "edge_pct": 0.871,
+    "iou_levelled": 0.9191,
+    "edge_levelled": 0.582
+   },
+   "S4 root-2": {
+    "iou": 0.7894,
+    "edge_pct": 2.359,
+    "iou_levelled": 0.8077,
+    "edge_levelled": 2.145
+   },
+   "S5 root-3": {
+    "iou": 0.7098,
+    "edge_pct": 2.94,
+    "iou_levelled": 0.709,
+    "edge_levelled": 2.963
+   },
+   "S6 golden": {
+    "iou": 0.7072,
+    "edge_pct": 2.918,
+    "iou_levelled": 0.7312,
+    "edge_levelled": 2.724
+   },
+   "S7 sevenths (control)": {
+    "iou": 0.7613,
+    "edge_pct": 2.432,
+    "iou_levelled": 0.7564,
+    "edge_levelled": 2.509
+   }
+  },
+  "snapped": {
+   "S1 quarters and eighths": {
+    "a": 0.125,
+    "xi": 0.25,
+    "t": 0.125,
+    "H": 1.375,
+    "gm": 0.125,
+    "rm": 0.5,
+    "tan": 0.375,
+    "phi": 63.4349
+   },
+   "S2 thirds and sixths": {
+    "a": 0.1667,
+    "xi": 0.1667,
+    "t": 0.1667,
+    "H": 1.3333,
+    "gm": 0.1667,
+    "rm": 0.5,
+    "tan": 0.3333,
+    "phi": 63.4349
+   },
+   "S3 module n = 12": {
+    "a": 0.1667,
+    "xi": 0.25,
+    "t": 0.1667,
+    "H": 1.3333,
+    "gm": 0.1667,
+    "rm": 0.5,
+    "tan": 0.3333,
+    "phi": 63.4349
+   },
+   "S4 root-2": {
+    "a": 0.1464,
+    "xi": 0.2071,
+    "t": 0.2071,
+    "H": 1.3536,
+    "gm": 0.1464,
+    "rm": 0.5,
+    "tan": 0.4142,
+    "phi": 67.5
+   },
+   "S5 root-3": {
+    "a": 0.134,
+    "xi": 0.2887,
+    "t": 0.134,
+    "H": 1.433,
+    "gm": 0.134,
+    "rm": 0.5,
+    "tan": 0.2679,
+    "phi": 60
+   },
+   "S6 golden": {
+    "a": 0.1459,
+    "xi": 0.2361,
+    "t": 0.1459,
+    "H": 1.382,
+    "gm": 0.1459,
+    "rm": 0.5,
+    "tan": 0.3249,
+    "phi": 72
+   },
+   "S7 sevenths (control)": {
+    "a": 0.1429,
+    "xi": 0.2857,
+    "t": 0.1429,
+    "H": 1.4286,
+    "gm": 0.1429,
+    "rm": 0.5714,
+    "tan": 0.2857,
+    "phi": 60.2551
+   }
+  },
+  "before": "5 steps, 5 polygons, 53 traced points; IoU 0.9494, edge 0.312",
+  "arcs": 4,
+  "lines": 26,
+  "traced_points_left": 0
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Frame and mirror axis",
+   "note": "The frame is the box of the whole mark: the bar's width W = 1.135 R across, from the spire tips down to the foot of the wave, 1.91 R high (ratio 1.68; the scan's stretch is borrowed from a neighbour, so this is known to about 3 % and cannot be told from root-3, 1.73, or 5 : 3). The spires mirror across the vertical axis. System chosen: ONE STROKE WEIGHT, every other place measured - no full proportional system passes the guard. Scores (IoU / edge % R against the scan, fixed pose): free fit of lines and arcs 0.926 / 0.51; one stroke weight 0.922 / 0.57; the same with the spire axes moved onto the thirds 0.913 / 0.66; then six systems and a control, each snapping the six lengths and two angles to its own values: S1 quarters and eighths 0.613 / 4.09; S2 thirds and sixths 0.762 / 2.18; S3 module n = 12 0.885 / 0.87; S4 root-2 0.789 / 2.36; S5 root-3 0.710 / 2.94; S6 golden 0.707 / 2.92; S7 sevenths 0.761 / 2.43. Guard: IoU at most 0.01 below and edge at most 0.15 above the free fit. None is within it. The sevenths control scores inside the range of the six systems. The scan on disk still leans: its horizontals slope 2.5 degrees, and the level drawing does not follow that. On a levelled copy the free fit scores 0.961 / 0.23 and the drawn version 0.951 / 0.32: 0.010 lower, against 0.004 lower on the scan on disk. So the guard verdict is MARGINAL: inside on the scan as stored, just outside on the levelled copy. The old traced outline scored 0.949 / 0.31. One photo pixel = 0.023 R.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.5676,
+      -1.0
+     ],
+     "b": [
+      0.5676,
+      -1.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.5676,
+      -1.0
+     ],
+     "b": [
+      0.5676,
+      0.90507
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.5676,
+      0.90507
+     ],
+     "b": [
+      -0.5676,
+      0.90507
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.5676,
+      0.90507
+     ],
+     "b": [
+      -0.5676,
+      -1.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      -1.06
+     ],
+     "b": [
+      0.0,
+      0.96507
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Spire axes",
+   "note": "Two plumb lines 0.185 R each side of the axis, measured: the spire tips stand on them. A third of the width would be 0.189 R (0.2 photo pixel away); with the tips moved there the drawing scores 0.913 / 0.66, outside the guard, so the thirds are not drawn.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.185,
+      -1.05
+     ],
+     "b": [
+      -0.185,
+      0.90507
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.185,
+      -1.05
+     ],
+     "b": [
+      0.185,
+      0.90507
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.185,
+      -1.0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.185,
+      -1.0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Slopes of one spire, and the same lines one stroke lower",
+   "note": "From the apex two rules fall away at the same slope, 18.1 degrees off the plumb (measured on four edges: 17.5, 18.6, 18.6, 16.5; a slope of 1 in 3 is 18.4 and a 36-degree point is 18 - the scan cannot tell these apart, and its borrowed stretch adds a degree of doubt). The window's edges are the same two rules moved straight down by 0.661 R, which leaves a slanted stroke 0.205 R thick measured square across. The inner rules meet on the axis in the notch and the V.",
+   "items": [
+    {
+     "t": "dot",
+     "c": [
+      -0.185,
+      -1.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.15892,
+      -1.08
+     ],
+     "b": [
+      -0.49162,
+      -0.05945
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.21108,
+      -1.08
+     ],
+     "b": [
+      0.0,
+      -0.43252
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.185,
+      -0.33859
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.15892,
+      -0.41859
+     ],
+     "b": [
+      -0.276,
+      -0.05945
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.21108,
+      -0.41859
+     ],
+     "b": [
+      0.0,
+      0.22889
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.185,
+      -1.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.15892,
+      -1.08
+     ],
+     "b": [
+      0.49162,
+      -0.05945
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.21108,
+      -1.08
+     ],
+     "b": [
+      -0.0,
+      -0.43252
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.185,
+      -0.33859
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.15892,
+      -0.41859
+     ],
+     "b": [
+      0.276,
+      -0.05945
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.21108,
+      -0.41859
+     ],
+     "b": [
+      -0.0,
+      0.22889
+     ]
+    }
+   ],
+   "unit": 6,
+   "repeat": {
+    "mirror": 90
+   }
+  },
+  {
+   "role": "grid",
+   "label": "Walls and bar: one stroke weight",
+   "note": "Logic found: ONE stroke weight, 0.205 R (about 9 photo pixels). Measured: bar 0.202, wave 0.203, slanted strokes 0.207 square across, walls 0.218 - the walls are the slanted strokes cut level, 0.205 / cos 18 = 0.216. So both shoulders sit on one level (-0.059 R; measured -0.022 and -0.013). The inner wall face stands 0.276 R from the axis, measured (0.243 W; a quarter of the width is within 0.3 pixel - drawn as measured). The bar is the full width, one stroke high; its top is also the floor of the window.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.276,
+      -0.15945
+     ],
+     "b": [
+      -0.276,
+      0.559
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.49162,
+      -0.15945
+     ],
+     "b": [
+      -0.49162,
+      0.559
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.276,
+      -0.15945
+     ],
+     "b": [
+      0.276,
+      0.559
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.49162,
+      -0.15945
+     ],
+     "b": [
+      0.49162,
+      0.559
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.6176,
+      -0.05945
+     ],
+     "b": [
+      0.6176,
+      -0.05945
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.6176,
+      0.354
+     ],
+     "b": [
+      0.6176,
+      0.354
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.6176,
+      0.559
+     ],
+     "b": [
+      0.6176,
+      0.559
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Wave: two pairs of circles on two centres",
+   "note": "The wave is a band of the same stroke weight between concentric circles: radii 0.480 and 0.685 R about a centre up on the left, the same two radii about a centre down on the right. The two centres are 1.165 R apart - a small circle plus a large one - so each small circle touches the other centre's large circle, and the two touching points lie on the line of centres (rule: tangent arcs). That line slopes 63.2 degrees and its middle lies 0.011 R (half a pixel) beside the axis, 0.181 R under the bar: the wave is its own half-turn (edge points of the scan leave 0.003 R, an eighth of a pixel, with or without that symmetry). The circle through the middle of the band has radius 0.583 R; half the bar width is 0.568 (0.6 pixel less): drawn as measured.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      -0.25164,
+      0.22007
+     ],
+     "r": 0.48
+    },
+    {
+     "t": "circle",
+     "c": [
+      -0.25164,
+      0.22007
+     ],
+     "r": 0.685
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.27364,
+      1.25993
+     ],
+     "r": 0.48,
+     "a0": 190,
+     "a1": 350
+    },
+    {
+     "t": "arc",
+     "c": [
+      0.27364,
+      1.25993
+     ],
+     "r": 0.685,
+     "a0": 190,
+     "a1": 350
+    },
+    {
+     "t": "dot",
+     "c": [
+      -0.25164,
+      0.22007
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.27364,
+      1.25993
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.25164,
+      0.22007
+     ],
+     "b": [
+      0.27364,
+      1.25993
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0.011,
+      0.74
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Half of the spires",
+   "note": "The left half as one closed outline of straight lines: up the notch to the apex, down the slanted edge to the shoulder, down the wall, round the bar. The window is cut out with the same slopes. The right half is the mirror image across the axis. The apex is drawn sharp; in the print it is blunt by about one pixel.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.004,
+        -0.43252
+       ],
+       "b": [
+        -0.185,
+        -1.0
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.185,
+        -1.0
+       ],
+       "b": [
+        -0.49162,
+        -0.05945
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.49162,
+        -0.05945
+       ],
+       "b": [
+        -0.49162,
+        0.354
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.49162,
+        0.354
+       ],
+       "b": [
+        -0.5676,
+        0.354
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.5676,
+        0.354
+       ],
+       "b": [
+        -0.5676,
+        0.559
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.5676,
+        0.559
+       ],
+       "b": [
+        0.004,
+        0.559
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.004,
+        0.559
+       ],
+       "b": [
+        0.004,
+        -0.43252
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        0.004,
+        0.22889
+       ],
+       "b": [
+        0.004,
+        0.354
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.004,
+        0.354
+       ],
+       "b": [
+        -0.276,
+        0.354
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.276,
+        0.354
+       ],
+       "b": [
+        -0.276,
+        -0.05945
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.276,
+        -0.05945
+       ],
+       "b": [
+        -0.185,
+        -0.33859
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.185,
+        -0.33859
+       ],
+       "b": [
+        0.004,
+        0.22889
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.004,
+        -0.43252
+       ],
+       "b": [
+        0.185,
+        -1.0
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.185,
+        -1.0
+       ],
+       "b": [
+        0.49162,
+        -0.05945
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.49162,
+        -0.05945
+       ],
+       "b": [
+        0.49162,
+        0.354
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.49162,
+        0.354
+       ],
+       "b": [
+        0.5676,
+        0.354
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.5676,
+        0.354
+       ],
+       "b": [
+        0.5676,
+        0.559
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.5676,
+        0.559
+       ],
+       "b": [
+        -0.004,
+        0.559
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.004,
+        0.559
+       ],
+       "b": [
+        -0.004,
+        -0.43252
+       ]
+      }
+     ]
+    },
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "paper",
+     "segs": [
+      {
+       "t": "line",
+       "a": [
+        -0.004,
+        0.22889
+       ],
+       "b": [
+        -0.004,
+        0.354
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.004,
+        0.354
+       ],
+       "b": [
+        0.276,
+        0.354
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.276,
+        0.354
+       ],
+       "b": [
+        0.276,
+        -0.05945
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.276,
+        -0.05945
+       ],
+       "b": [
+        0.185,
+        -0.33859
+       ]
+      },
+      {
+       "t": "line",
+       "a": [
+        0.185,
+        -0.33859
+       ],
+       "b": [
+        -0.004,
+        0.22889
+       ]
+      }
+     ]
+    }
+   ],
+   "unit": 2,
+   "repeat": {
+    "mirror": 90
+   }
+  },
+  {
+   "role": "shape",
+   "label": "Wave",
+   "note": "One closed path of four arcs and two short verticals: the upper edge runs on the inner circle of the left pair and the outer circle of the right pair, the lower edge the other way round. The joints lie on the line of centres, so the arcs meet without a kink. The ends are cut plumb under the ends of the bar.",
+   "items": [
+    {
+     "t": "path",
+     "closed": true,
+     "fill": "ink",
+     "segs": [
+      {
+       "t": "arc",
+       "c": [
+        -0.25164,
+        0.22007
+       ],
+       "r": 0.48,
+       "a0": 131.1672,
+       "a1": 63.2,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.27364,
+        1.25993
+       ],
+       "r": 0.685,
+       "a0": -116.8,
+       "a1": -64.5867
+      },
+      {
+       "t": "line",
+       "a": [
+        0.5676,
+        0.64121
+       ],
+       "b": [
+        0.5676,
+        0.88048
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        0.27364,
+        1.25993
+       ],
+       "r": 0.48,
+       "a0": -52.235,
+       "a1": -116.8,
+       "ccw": true
+      },
+      {
+       "t": "arc",
+       "c": [
+        -0.25164,
+        0.22007
+       ],
+       "r": 0.685,
+       "a0": 63.2,
+       "a1": 117.4685
+      },
+      {
+       "t": "line",
+       "a": [
+        -0.5676,
+        0.82784
+       ],
+       "b": [
+        -0.5676,
+        0.58141
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "scale": 1.0,
+  "tilt": 0.0,
+  "shift": [
+   8.0,
+   0.0
+  ],
+  "iou": 0.9222,
+  "edge_pct": 0.569,
+  "against": "the scan on disk at a fixed pose (axis shift only); the scan keeps a residual shear of -2.5 deg that the level drawing does not follow"
+ }
+}

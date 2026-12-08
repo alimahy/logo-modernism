@@ -1,0 +1,378 @@
+{
+ "id": "p035-02",
+ "page": 35,
+ "pdf_image": "pages/p017.jpeg",
+ "crop": [
+  718,
+  86,
+  792,
+  162
+ ],
+ "index": 2,
+ "name": "DC Comics peel (flat study)",
+ "caption": "Three-dimensional logos, used chiefly or almost exclusively in color applications. Flat single-colour study of the symbol's silhouette; the logo itself is shaded and full-colour, and the wordmark is left out.",
+ "family": "flat study of a shaded colour logo (traced)",
+ "symmetry": 1,
+ "style": {
+  "stroke": 0.008,
+  "fill": true
+ },
+ "status": "pending",
+ "params": {
+  "kind": "flat study of a shaded colour logo",
+  "prep": "tools/builderD_silhouette.py pages/p017.jpeg 718 86 792 162 shapes/p035/p035-02 any 8",
+  "trace": "tools/trace.py <id>.mask.png 1.5 150",
+  "box_w": 1.5591,
+  "box_h": 1.6818,
+  "outline_points": 51,
+  "ink_outlines": 1,
+  "paper_outlines": 0
+ },
+ "steps": [
+  {
+   "role": "grid",
+   "label": "Enclosing circle and axes",
+   "note": "The circle is the smallest circle that encloses the silhouette. It only sets the scale (R = 1); nothing in the logo is claimed to be drawn on it. Its centre is marked and both axes are ruled through it.",
+   "items": [
+    {
+     "t": "circle",
+     "c": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "t": "line",
+     "a": [
+      0,
+      -1
+     ],
+     "b": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1,
+      0
+     ],
+     "b": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "dot",
+     "c": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "role": "grid",
+   "label": "Frame",
+   "note": "The box that just holds the silhouette, measured from the scan: 1.56 R wide and 1.68 R high (width : height = 0.93), with its own centre lines. This is a frame for the tracing, not a construction: the form is a free, shaded drawing.",
+   "items": [
+    {
+     "t": "line",
+     "a": [
+      -0.5955,
+      -0.8782
+     ],
+     "b": [
+      -0.5955,
+      0.9236
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.9636,
+      -0.8782
+     ],
+     "b": [
+      0.9636,
+      0.9236
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.6555,
+      -0.8182
+     ],
+     "b": [
+      1.0236,
+      -0.8182
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.6555,
+      0.8636
+     ],
+     "b": [
+      1.0236,
+      0.8636
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.184,
+      -0.8782
+     ],
+     "b": [
+      0.184,
+      0.9236
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -0.6555,
+      0.0227
+     ],
+     "b": [
+      1.0236,
+      0.0227
+     ]
+    }
+   ]
+  },
+  {
+   "role": "shape",
+   "label": "Outline, traced from the scan",
+   "note": "Flat single-colour study of the symbol's silhouette; the logo itself is shaded and full-colour, and the wordmark is left out. The outline of the DC Comics symbol (a D peeling back from a C) is traced from the scan as 1 ink outline (51 points, corners every 1.5 px of the 512 px scan or more). The D and the C are one ink shape here, with the white gap between the peeled sheet and the C kept; the lighter underside of the peel is shading and is not separated.",
+   "items": [
+    {
+     "t": "poly",
+     "pts": [
+      [
+       -0.5818,
+       -0.8136
+      ],
+      [
+       -0.5955,
+       -0.7909
+      ],
+      [
+       -0.5955,
+       -0.6636
+      ],
+      [
+       -0.5727,
+       -0.2818
+      ],
+      [
+       -0.5636,
+       0.2091
+      ],
+      [
+       -0.55,
+       0.35
+      ],
+      [
+       -0.5455,
+       0.7545
+      ],
+      [
+       -0.5318,
+       0.8409
+      ],
+      [
+       -0.4955,
+       0.8591
+      ],
+      [
+       0.2182,
+       0.8636
+      ],
+      [
+       0.3909,
+       0.8318
+      ],
+      [
+       0.5273,
+       0.7818
+      ],
+      [
+       0.55,
+       0.7636
+      ],
+      [
+       0.5727,
+       0.7636
+      ],
+      [
+       0.7682,
+       0.5955
+      ],
+      [
+       0.8727,
+       0.4545
+      ],
+      [
+       0.9136,
+       0.3591
+      ],
+      [
+       0.9364,
+       0.3455
+      ],
+      [
+       0.9273,
+       0.3182
+      ],
+      [
+       0.95,
+       0.2636
+      ],
+      [
+       0.9636,
+       0.1364
+      ],
+      [
+       0.9455,
+       0.1136
+      ],
+      [
+       0.9227,
+       0.1091
+      ],
+      [
+       0.5091,
+       0.1136
+      ],
+      [
+       0.4909,
+       0.1318
+      ],
+      [
+       0.4773,
+       0.1955
+      ],
+      [
+       0.4227,
+       0.2909
+      ],
+      [
+       0.4091,
+       0.2909
+      ],
+      [
+       0.3364,
+       0.15
+      ],
+      [
+       0.2545,
+       -0.05
+      ],
+      [
+       0.2273,
+       -0.0864
+      ],
+      [
+       0.1545,
+       -0.2727
+      ],
+      [
+       0.1,
+       -0.3727
+      ],
+      [
+       0.1091,
+       -0.3818
+      ],
+      [
+       0.1818,
+       -0.3773
+      ],
+      [
+       0.2545,
+       -0.35
+      ],
+      [
+       0.3455,
+       -0.2909
+      ],
+      [
+       0.4227,
+       -0.2045
+      ],
+      [
+       0.5,
+       -0.0409
+      ],
+      [
+       0.9273,
+       -0.0318
+      ],
+      [
+       0.9545,
+       -0.05
+      ],
+      [
+       0.95,
+       -0.1227
+      ],
+      [
+       0.9,
+       -0.2682
+      ],
+      [
+       0.8182,
+       -0.4045
+      ],
+      [
+       0.7318,
+       -0.5136
+      ],
+      [
+       0.5818,
+       -0.6409
+      ],
+      [
+       0.45,
+       -0.7182
+      ],
+      [
+       0.3227,
+       -0.7682
+      ],
+      [
+       0.2318,
+       -0.7909
+      ],
+      [
+       0.1091,
+       -0.8045
+      ],
+      [
+       -0.4045,
+       -0.8182
+      ]
+     ],
+     "fill": "ink"
+    }
+   ]
+  }
+ ],
+ "fit": {
+  "scale": 1.0,
+  "tilt": 0.0,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "iou": 0.9938,
+  "edge_pct": 0.188,
+  "against": "silhouette mask (<id>.mask.png) the outline was traced from"
+ }
+}
