@@ -43,6 +43,51 @@ Then open `index.html` in a browser. No build step, no server, no dependencies.
 Each mark is one JSON file in `shapes/p<page>/`: a list of grid steps and shape steps (lines, arcs, circles, paths)
 in unit-circle coordinates. `shapes/shapes.js` is the same data bundled for the viewer.
 
+## How it is made
+
+The drawings are made with [Claude Code](https://claude.com/claude-code). One main chat talks to the person running
+the project and hands the work to a small crew of agents, each with a written brief in `agents/`. The agents never
+talk to each other directly: they read and write files, and the files are the message bus.
+
+```mermaid
+flowchart TD
+    U["You<br/>confirm every mark, give notes"] --> M["Claude, main chat<br/>edits index.html, shows each mark"]
+    M --> O["Operator<br/>reads crew state, starts whichever agent is needed"]
+    O --> B["Builder<br/>one mark per run"]
+    O --> R["Reviewer<br/>grid, final, scan vs final"]
+    O --> F["Fixer<br/>applies review and user notes"]
+    O --> S["Researcher<br/>one topic per run"]
+    O --> C["Coach<br/>turns findings into rules"]
+    B --> B1["tools/builders/&lt;id&gt;.py"]
+    B --> B2["shapes/&lt;page&gt;/&lt;id&gt;.json"]
+    B --> B3["LOG.md row"]
+    R --> R1["reviews/&lt;id&gt;.json<br/>verdict: pass or fix"]
+    F --> F1["same builder and spec, rebuilt"]
+    F --> F2["review set to fixed-awaiting-review"]
+    S --> S1["RESEARCH.md"]
+    C --> C1["METHOD.md, the playbook"]
+    C --> C2["new files in tools/"]
+```
+
+One mark moves through this loop, one at a time and in book order:
+
+```mermaid
+flowchart LR
+    A["Measure the mark<br/>in the book photo"] --> B["Build<br/>grid, then shape"] --> V["Verify<br/>overlay score"] --> R{"Review"}
+    R -- fix --> F["Fix"] --> V
+    R -- pass --> U{"You confirm?"}
+    U -- yes --> D["confirmed"]
+    U -- notes --> F
+```
+
+The rules that keep it honest:
+
+- Only the person running the project sets a mark to *confirmed*. Agents leave it *pending*.
+- Only the main chat edits `index.html`.
+- An agent never changes a tool another agent may be running. It adds a new file and describes it in `METHOD.md`.
+- No number is claimed unless it came from a verifier run, and anything approximate is said to be approximate.
+- The grid must be a real construction a designer could follow with compass and ruler, with every point's origin shown.
+
 ## Make it better
 
 Fixes and new marks are welcome. Open an issue or a pull request.
