@@ -9,6 +9,12 @@ you can see where every point comes from.
 69 marks so far, from book pages 21 to 35. Marks listed as *pending* are still being checked against the book and
 may change.
 
+[![A two-comma swirl built from circles, with the list of construction steps](screenshots/tomoe.png)](https://alimahy.github.io/logo-modernism/)
+
+| Grid being stepped out with a compass | Finished mark over its grid | Presentation mode |
+|---|---|---|
+| ![Seven interlaced circles, halfway through the grid](screenshots/seven-circles.png) | ![Sixteen-petal chrysanthemum crest](screenshots/chrysanthemum.png) | ![Four-point star being repeated around the centre](screenshots/present.png) |
+
 ## Use it
 
 Open the live index, pick a mark, and watch it build.
